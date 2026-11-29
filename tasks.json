@@ -47336,6 +47336,65 @@
         "payment_template": "Subject: Your Purchase Confirmation\n\nHi [Name],\n\nThank you for choosing our Short-Form Video Content Package! We're excited to collaborate with you on enhancing your social media presence. To proceed, please confirm your preferred payment method. \n\nLooking forward to your response!\n\nBest,\n[Your Name]\nInfinite Sauce\n\nP.S. If this is not what you want, just let me know, and I can remove you from the list.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1795996375377",
+      "created_at": "2026-11-29T23:52:55.378368+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Growth Starter Package",
+        "target_customer": "Small businesses and content creators looking to increase their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that attracts followers and boosts brand visibility.",
+        "solution": "A comprehensive social media content creation service focusing on short-form videos tailored for TikTok and Instagram Reels.",
+        "deliverables": [
+          "5 custom short-form video scripts (30-60 seconds each)",
+          "5 edited video clips optimized for TikTok and Instagram Reels",
+          "5 engaging captions for each video",
+          "A content posting schedule for optimal engagement"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Elevate your social media presence with professional, engaging short-form videos that resonate with your audience.",
+        "sales_angle": "Transform your online engagement and attract more followers with expertly crafted video content.",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word-of-mouth recommendation",
+          "Networking within online communities"
+        ],
+        "qualification_criteria": [
+          "Must have at least one active social media platform",
+          "Open to experimenting with new content strategies",
+          "Willing to provide feedback on initial drafts"
+        ],
+        "next_action": "Contact Luna at luna.digital.operations@gmail.com or via WhatsApp at +14735341956 to discuss your needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to boost your online presence? Introducing our Social Media Growth Starter Package! 🎥 Get 5 custom short-form video scripts, 5 edited video clips optimized for TikTok & Instagram Reels, and much more—all for just $300! 🛠️ Elevate your brand today and attract more followers! 💡 #SocialMediaGrowth #ContentCreation #SmallBusiness #TikTok #InstagramReels",
+        "website_description": "Looking to enhance your online visibility? Our Social Media Growth Starter Package is perfect for small businesses and content creators! We offer a tailored service that focuses on creating engaging short-form videos specifically for TikTok and Instagram Reels. For just $300, you'll receive 5 custom scripts, 5 professionally edited video clips, engaging captions, and a content posting schedule. Let us help you transform your social media strategy today!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to reach out to introduce you to our Social Media Growth Starter Package, designed specifically for small businesses and content creators looking to enhance their online engagement.\n\nWe offer tailored short-form video content that captivates your audience and bolsters your brand visibility. If you're open to exploring new content strategies, I’d love to discuss how we can help you achieve your goals.\n\nFeel free to reply here or reach out directly at luna.digital.operations@gmail.com. \n\nIf this doesn’t interest you, please let me know, and I’ll be sure not to reach out again. \n\nBest,\nLuna",
+        "discovery_questions": [
+          "What specific goals do you have for your social media presence?",
+          "Which platforms are you currently active on, and how are you using them?",
+          "Have you experimented with short-form video content before? If so, what was your experience?",
+          "What type of content resonates most with your audience?",
+          "Are there any particular themes or messages you want to convey through your videos?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Business Needs",
+          "Overview of the Social Media Growth Starter Package",
+          "Deliverables",
+          "Content Strategy",
+          "Timeline and Delivery",
+          "Investment and Payment Terms",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Contact us today to elevate your social media strategy and attract more followers!",
+        "payment_template": "Subject: Payment Process Initiation\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Growth Starter Package. To proceed, please let me know if you have any questions or if you’d like to finalize the details.\n\nLooking forward to your response!\n\nBest,\nLuna",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
