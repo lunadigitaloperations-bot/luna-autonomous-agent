@@ -47223,6 +47223,64 @@
         "payment_template": "Subject: Payment Details\n\nHi [Name],\n\nThank you for your interest in our Social Media Content Boost Package! To facilitate the next steps, could you please let me know your preferred payment method? We can proceed as soon as you're ready.\n\nIf you have any questions or need further assistance, feel free to reach out.\n\nBest,\nLuna\n\nP.S. If this offer isn't what you need right now, please let me know, and I won’t follow up.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1795941025790",
+      "created_at": "2026-11-29T08:30:25.790413+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Kickstart Package",
+        "target_customer": "Small businesses or content creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging and consistent content for social media platforms, leading to low engagement and visibility.",
+        "solution": "A tailored content strategy and creation service that provides small businesses and creators with engaging short-form video scripts and visuals for TikTok and Instagram Reels, designed to capture attention and foster engagement.",
+        "deliverables": [
+          "5 short-form video scripts for TikTok",
+          "5 short-form video scripts for Instagram Reels",
+          "Week-by-week content calendar",
+          "5 caption suggestions for each video",
+          "Guidelines for best posting times and engagement strategies"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Elevate your online presence with engaging, ready-to-post content tailored to your brand, saving you time and effort while driving engagement.",
+        "sales_angle": "Kickstart your social media strategy—stand out with professional, engaging content that speaks to your audience and builds your brand.",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word of mouth",
+          "Networking in local business forums"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or content creator with an existing social media account",
+          "Open to implementing new strategies and formats"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com or WhatsApp +14735341956 to schedule a quick consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Introducing our **30-Day Social Media Kickstart Package**! Perfect for small businesses & content creators, this package includes tailored video scripts, a content calendar, and engagement strategies to boost your online presence. 📈💡 Don't let your content fall flat—let's create a buzz together! Contact us today! #SocialMedia #ContentCreators #SmallBusiness #TikTok #InstagramReels",
+        "website_description": "Transform your social media presence with our **30-Day Social Media Kickstart Package**! Designed for small businesses and content creators, this package provides 5 engaging short-form video scripts for TikTok and Instagram Reels, a comprehensive content calendar, caption suggestions, and posting guidelines. Save time and drive engagement with professional content tailored to your brand's voice. Let's get started!",
+        "outreach_template": "Subject: Transform Your Social Media Presence!\n\nHello [Name],\n\nI hope this message finds you well. I wanted to reach out to share an exciting opportunity that could enhance your social media strategy. Our **30-Day Social Media Kickstart Package** is designed specifically for small businesses and content creators who are looking to boost engagement and visibility online.\n\nThis package includes tailored video scripts, a content calendar, and strategies to help you stand out. If you're interested in learning more, I would love to schedule a quick consultation!\n\nBest regards,\n[Your Name]\n\nP.S. If this isn’t relevant to you, please feel free to opt-out!",
+        "discovery_questions": [
+          "What types of content do you currently post on your social media platforms?",
+          "What specific goals do you have for your social media presence?",
+          "Have you tried video content before? If so, what was your experience?",
+          "How often do you post on social media, and what challenges do you face?",
+          "Are you open to experimenting with new content formats and strategies?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer Needs",
+          "Proposed Solution: 30-Day Social Media Kickstart Package",
+          "Deliverables Breakdown",
+          "Timeline for Deliverables",
+          "Investment and Payment Options",
+          "Next Steps",
+          "Closing Remarks"
+        ],
+        "call_to_action": "Contact us today at luna.digital.operations@gmail.com or WhatsApp +14735341956 to book your consultation and kickstart your social media presence!",
+        "payment_template": "Subject: Next Steps for Your Service\n\nHello [Name],\n\nThank you for considering our **30-Day Social Media Kickstart Package**! To proceed, we can discuss payment options that work best for you. Please let me know when you're available to set up a time to chat.\n\nBest,\n[Your Name]\n\nP.S. If you would prefer not to receive further communications, feel free to opt-out.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
