@@ -47395,6 +47395,63 @@
         "payment_template": "Subject: Payment Process Initiation\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Growth Starter Package. To proceed, please let me know if you have any questions or if you’d like to finalize the details.\n\nLooking forward to your response!\n\nBest,\nLuna",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796023867453",
+      "created_at": "2026-11-30T07:31:07.453959+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Starter Pack for Creators",
+        "target_customer": "Small business owners and content creators looking to grow their online presence",
+        "customer_problem": "Struggling to create engaging video content consistently for social media platforms.",
+        "solution": "A comprehensive content package that includes a mix of short-form video scripts tailored for TikTok and Instagram Reels, along with content strategy guidance.",
+        "deliverables": [
+          "5 short-form video scripts (30-60 seconds each)",
+          "1 content strategy outline for social media growth",
+          "3 engaging captions for each video script",
+          "Basic tips for filming and editing videos"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Equip yourself with effective video content ideas and strategies to boost your social media engagement and reach.",
+        "sales_angle": "Take the guesswork out of content creation and start connecting with your audience authentically and effectively.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Networking within creator communities",
+          "Word-of-mouth referrals"
+        ],
+        "qualification_criteria": [
+          "Must be a small business owner or content creator",
+          "Active on at least one social media platform (TikTok or Instagram)",
+          "Open to exploring creative video content strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Are you a small business owner or content creator struggling to keep up with social media? Our Social Media Starter Pack for Creators will help you craft engaging videos that connect with your audience! ✨ Get 5 tailored short-form video scripts, content strategy guidance, and more—all for just $150. Let’s boost your online presence together! 🎥💪 #ContentCreation #SocialMediaGrowth",
+        "website_description": "Introducing our Social Media Starter Pack for Creators: a comprehensive solution for small business owners and content creators looking to enhance their online presence. This package includes 5 tailor-made short-form video scripts designed for TikTok and Instagram Reels, a content strategy outline, engaging captions, and basic filming and editing tips. All this for just $150, delivered within 7 days. Equip yourself with the tools you need to effectively engage your audience and grow your social media reach.",
+        "outreach_template": "Subject: Enhance Your Social Media Presence\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I'm reaching out to share an exciting opportunity for small business owners and content creators. Our Social Media Starter Pack offers customized video scripts and a content strategy to help you consistently engage your audience and grow your presence on platforms like TikTok and Instagram.\n\nIf this resonates with you, I would love to discuss it further. \n\nBest regards,\n[Your Name]\n[Your Position]\n\nP.S. If this isn’t of interest, feel free to let me know, and I can remove you from my outreach list.",
+        "discovery_questions": [
+          "What specific challenges are you facing in creating video content?",
+          "Which social media platforms do you currently use for your business?",
+          "Have you experimented with short-form videos before? If so, what was your experience?",
+          "How often do you currently post on social media, and what types of content do you usually share?",
+          "What are your primary goals for your social media presence in the next 3 to 6 months?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer Needs",
+          "Proposed Solution: Social Media Starter Pack",
+          "Deliverables",
+          "Timeline and Next Steps",
+          "Investment Breakdown",
+          "Wrap-up and Call to Action"
+        ],
+        "call_to_action": "Ready to elevate your social media game? Contact us via email or WhatsApp to start your journey today!",
+        "payment_template": "Subject: Payment Information\n\nHi [Recipient's Name],\n\nThank you for your interest in our Social Media Starter Pack! To proceed, please let us know your preferred payment method, and we can provide you with the necessary details.\n\nWe're looking forward to helping you enhance your social media presence!\n\nBest, \n[Your Name]\n[Your Position]\n\nP.S. If you'd prefer not to receive further updates, please let me know, and I’ll ensure you’re unsubscribed.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
