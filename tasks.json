@@ -47562,6 +47562,64 @@
         "payment_template": "Subject: Next Steps for Your Order\n\nHi [Recipient's Name],\n\nThank you for your interest in our **Social Media Content Jumpstart Package**! To proceed, please confirm your readiness, and I will share the payment details for the $150 package. If you have any questions or need adjustments, feel free to reach out.\n\nLooking forward to helping you enhance your social media presence!\n\nBest,\n[Your Name]\n\nLuna Digital Operations",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796200637127",
+      "created_at": "2026-12-02T08:37:17.128407+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Content Package",
+        "target_customer": "Small business owners and content creators looking to boost their online presence",
+        "customer_problem": "Many small businesses lack engaging video content that can effectively showcase their products or services on social media platforms.",
+        "solution": "A comprehensive video content package that provides short-form video scripts and tailored video content suitable for TikTok, Instagram Reels, and YouTube Shorts, enhancing brand visibility and audience engagement.",
+        "deliverables": [
+          "5 short-form video scripts (30-60 seconds each)",
+          "2 custom video edits for TikTok and Instagram Reels",
+          "1 YouTube Short video edit",
+          "Social media captions for each video",
+          "Content posting strategy guide"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Elevate your brand's visibility with professional video content designed to engage your audience and drive traffic.",
+        "sales_angle": "Stand out in the crowded digital space with high-quality, engaging video content tailored to your brand's unique voice.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Content collaborations"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Must provide information about their brand and target audience"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your brand's online presence? Introducing our Social Media Video Content Package! 🎥✨ Get tailored video scripts and edits for TikTok, Instagram Reels, and YouTube Shorts, all designed to engage your audience. Stand out in the crowded digital space for just $300! DM us to start your video journey today! 📩 #SmallBusiness #VideoContent #SocialMediaMarketing",
+        "website_description": "Boost your online visibility with our Social Media Video Content Package, specially designed for small business owners and content creators. Receive 5 engaging short-form video scripts, tailored video edits for TikTok and Instagram, a YouTube Short, social media captions, and a comprehensive posting strategy. All for just $300! Transform your social media presence and captivate your audience with professional video content in just 10 days.",
+        "outreach_template": "Subject: Elevate Your Brand with Engaging Video Content\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to discuss an exciting opportunity that can enhance your brand’s online engagement. Our Social Media Video Content Package is designed specifically for small business owners like yourself, providing you with tailored scripts and video edits for platforms such as TikTok and Instagram.\n\nIf you’re interested in learning more, feel free to reach out or let me know a convenient time to chat!\n\nBest regards,\n[Your Name]\n\nP.S. If this doesn't resonate, feel free to opt-out of future messages.",
+        "discovery_questions": [
+          "What specific products or services do you want to showcase through video content?",
+          "Who is your target audience, and what platforms do they engage with most?",
+          "Have you previously used video content in your marketing efforts? If so, what were the results?",
+          "What tone or voice do you want your brand's videos to portray?",
+          "Are there any existing video examples that you admire and would like to emulate?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Social Media Video Content Package",
+          "Deliverables Breakdown",
+          "Timeline and Estimated Delivery",
+          "Pricing",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Ready to get started? Contact us via email or WhatsApp today!",
+        "payment_template": "Subject: Payment Information for Your Video Content Package\n\nHi [Name],\n\nThank you for moving forward with the Social Media Video Content Package! To proceed, please find the payment details outlined below. Once the payment is processed, we’ll get started on your project right away.\n\n[Payment Instructions]\n\nIf you have any questions or need further assistance, feel free to ask. We’re excited to work with you!\n\nBest,\n[Your Name]\n\nP.S. If you'd prefer not to receive further communication, just let us know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
