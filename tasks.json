@@ -47795,6 +47795,61 @@
         "payment_template": "Subject: Quick Note Regarding Your Recent Inquiry\n\nHi [Recipient's Name],\n\nThank you for your interest in our Engaging Short-Form Video Content Package! We can proceed with the arrangements once you're ready. Please let me know if you have any questions or if you'd like to take the next step.\n\nLooking forward to hearing from you soon!\n\nBest,\n[Your Name]\n[Your Position]\nInfinite Sauce\n\nIf you would prefer not to receive further communications, please feel free to let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796427779250",
+      "created_at": "2026-12-04T23:42:59.251242+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Content Package for Small Businesses",
+        "target_customer": "Local small businesses looking to improve their social media presence",
+        "customer_problem": "Struggling to create engaging content consistently to attract and retain customers on social media platforms.",
+        "solution": "A tailored content package that includes short-form video scripts and optimized captions to boost social media engagement.",
+        "deliverables": [
+          "3 short-form video scripts (TikTok/Instagram Reels style)",
+          "3 optimized captions for social media posts",
+          "Content strategy outline for one month"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Enhance your social media engagement with targeted content that speaks directly to your audience.",
+        "sales_angle": "Boost your online presence and connect with customers through compelling video content without the hassle.",
+        "organic_discovery_methods": [
+          "Social media ads",
+          "Word of mouth",
+          "Online community forums"
+        ],
+        "qualification_criteria": [
+          "Business has an active social media account",
+          "Willingness to implement suggestions and engage with audience"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss how we can elevate your social media strategy."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Local Small Business Owners! Are you struggling to create engaging content for your social media? Our Engaging Content Package is here to help! 🎥 Get 3 customized short-form video scripts, optimized captions, and a one-month content strategy—all for just $150. Let’s boost your online presence together! 🛍️✨ #SmallBusiness #SocialMedia #ContentCreation #Engagement",
+        "website_description": "Unlock the potential of your social media with our Engaging Content Package tailored for local small businesses. For just $150, receive 3 short-form video scripts, optimized captions for your posts, and a comprehensive one-month content strategy. Enhance your engagement and connect with your audience through compelling content without the stress. Delivery in just 7 days!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to introduce you to our Engaging Content Package designed specifically for local small businesses like yours. Our package includes tailored short-form video scripts and optimized social media captions to help you attract and retain customers effectively.\n\nIf this sounds like something you could benefit from, I’d love to discuss it further. Please feel free to reach out!\n\nBest regards,\n[Your Name]\n\nP.S. If this doesn’t interest you, just let me know and I won’t reach out again.",
+        "discovery_questions": [
+          "What social media platforms are you currently using?",
+          "How often do you post content on your social media channels?",
+          "What kind of engagement are you currently seeing from your audience?",
+          "Are there specific challenges you face when creating content?",
+          "What goals do you hope to achieve with your social media presence?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Current Social Media Presence",
+          "Identified Challenges and Opportunities",
+          "Proposed Solution: Engaging Content Package",
+          "Deliverables and Timeline",
+          "Investment",
+          "Next Steps"
+        ],
+        "call_to_action": "Ready to elevate your social media strategy? Contact us via email or WhatsApp today!",
+        "payment_template": "Subject: Payment Details for Your Order\n\nHi [Recipient's Name],\n\nThank you for choosing our Engaging Content Package! We are excited to get started. Please let us know if you have any questions regarding the payment process or need further assistance.\n\nLooking forward to working together! \n\nBest regards,\n[Your Name]\n\nP.S. If you prefer not to proceed, just let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
