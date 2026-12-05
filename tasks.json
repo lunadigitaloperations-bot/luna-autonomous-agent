@@ -47906,6 +47906,61 @@
         "payment_template": "Subject: Next Steps for Your Order\n\nDear [Name],\n\nThank you for considering our Social Media Boost Package! Once you're ready to proceed, we'll send you the next steps to finalize your order and get started on creating engaging content for you. Please let me know if you have any questions.\n\nLooking forward to hearing from you soon!\n\nBest regards,\n[Your Name] \n[Your Company] \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796489799795",
+      "created_at": "2026-12-05T16:56:39.795765+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day TikTok Growth Strategy Package",
+        "target_customer": "Small businesses and content creators looking to enhance their TikTok presence",
+        "customer_problem": "Struggling to attract organic followers and create engaging content that resonates with a TikTok audience.",
+        "solution": "A customized, in-depth TikTok growth strategy tailored to the customer's niche, including content ideas, posting schedules, and audience engagement tactics.",
+        "deliverables": [
+          "Personalized TikTok content calendar for 30 days",
+          "5 short-form video scripts tailored to the target audience",
+          "Engagement strategy outline (responding to comments, duet ideas, etc.)",
+          "Weekly performance tracking template"
+        ],
+        "suggested_price_usd": 200,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your TikTok engagement with a tailored strategy that focuses on creating content your audience will love.",
+        "sales_angle": "Transform your TikTok presence with expert guidance and actionable strategies designed specifically for your brand.",
+        "organic_discovery_methods": [
+          "Social media posts highlighting success stories from previous clients",
+          "Engaging TikTok videos demonstrating snippets of the strategies"
+        ],
+        "qualification_criteria": [
+          "Small business or creator with at least 100 followers on TikTok",
+          "Willingness to actively engage with their audience"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a free consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to skyrocket your TikTok presence? Our 30-Day TikTok Growth Strategy Package is designed for small businesses and content creators who want to attract organic followers and create engaging content! 🌟 Get a personalized content calendar, video scripts, and a tailored engagement strategy all for just $200. Contact us today to get started! 📩 #TikTokGrowth #ContentCreation #SocialMediaStrategy",
+        "website_description": "Transform your TikTok presence with our 30-Day TikTok Growth Strategy Package. Tailored specifically for small businesses and content creators, this package offers an in-depth strategy to enhance your TikTok engagement. Receive personalized content calendars, video scripts, and audience engagement tactics designed to resonate with your target audience. Get started today and boost your TikTok engagement for just $200!",
+        "outreach_template": "Subject: TikTok Growth Strategy Inquiry\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to reach out because we have a fantastic opportunity for small businesses and content creators looking to enhance their TikTok presence. Our 30-Day TikTok Growth Strategy Package could be just what you need to attract organic followers and create compelling content.\n\nWould you be available for a quick consultation? I’d love to discuss how we can help you achieve your TikTok goals.\n\nBest Regards,\n[Your Name]  \nInfinite Sauce\n\nP.S. If you're not interested, please let me know, and I'll make sure to avoid future emails.",
+        "discovery_questions": [
+          "What specific challenges are you facing in growing your TikTok followers?",
+          "What type of content resonates best with your existing audience?",
+          "How often do you currently post on TikTok?",
+          "Are there any specific brands or creators on TikTok that inspire you?",
+          "What are your main objectives for using TikTok—brand awareness, lead generation, or something else?"
+        ],
+        "proposal_outline": [
+          "Introduction to the 30-Day TikTok Growth Strategy Package",
+          "Overview of the customer's current TikTok performance",
+          "Detailed description of deliverables",
+          "Personalized engagement strategy tailored to the customer's niche",
+          "Performance tracking and measurement methods",
+          "Investment details and payment options",
+          "Next steps and call to action"
+        ],
+        "call_to_action": "Contact us today via email or WhatsApp to schedule your free consultation!",
+        "payment_template": "Subject: Payment Details for Your TikTok Growth Strategy Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day TikTok Growth Strategy Package! To get started, I’d be happy to provide you with the payment details at your convenience. Once the payment is processed, we can kick off your personalized growth strategy.\n\nPlease let me know how you’d like to proceed, and feel free to reach out if you have any questions!\n\nBest,\n[Your Name]  \nInfinite Sauce\n\nP.S. If this isn't the right time for you, just let me know, and I’ll avoid following up.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
