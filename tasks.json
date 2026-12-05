@@ -47961,6 +47961,63 @@
         "payment_template": "Subject: Payment Details for Your TikTok Growth Strategy Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day TikTok Growth Strategy Package! To get started, I’d be happy to provide you with the payment details at your convenience. Once the payment is processed, we can kick off your personalized growth strategy.\n\nPlease let me know how you’d like to proceed, and feel free to reach out if you have any questions!\n\nBest,\n[Your Name]  \nInfinite Sauce\n\nP.S. If this isn't the right time for you, just let me know, and I’ll avoid following up.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796511668594",
+      "created_at": "2026-12-05T23:01:08.594491+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Boost Package",
+        "target_customer": "Small businesses and content creators looking to increase their online visibility",
+        "customer_problem": "Struggling to create engaging short-form video content for social media that resonates with their audience.",
+        "solution": "A tailored service to create captivating short-form video scripts and content strategy, designed specifically to enhance engagement and brand awareness.",
+        "deliverables": [
+          "3 Short-form video scripts (up to 60 seconds each)",
+          "Content strategy outline for implementation",
+          "Captions for each video",
+          "1 hour of consultation for content brainstorming"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Professional video scripts and strategy designed to captivate your audience without the need for extensive time or resources.",
+        "sales_angle": "Unlock the potential of social media with engaging video content that reflects your brand and connects with your audience.",
+        "organic_discovery_methods": [
+          "Social media",
+          "Networking within local business communities",
+          "Referrals from previous clients"
+        ],
+        "qualification_criteria": [
+          "Must have a minimum of 1,000 followers on any platform",
+          "Must be actively creating content or planning to start"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to schedule a consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your brand's online presence? Our Social Media Boost Package offers tailored short-form video scripts and a strategic content outline to engage your audience and enhance your visibility! Perfect for small businesses and content creators looking to shine. 🌟 Contact us today to learn more! #SocialMediaMarketing #VideoContent #BrandGrowth",
+        "website_description": "Struggling to create engaging video content for your social media? Our Social Media Boost Package is designed for small businesses and content creators like you! For just $300, receive 3 captivating short-form video scripts, a content strategy outline, and a consultation to brainstorm your unique approach. Transform your online presence in just 10 days with professional guidance tailored to your brand.",
+        "outreach_template": "Subject: Grow Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well. I'm reaching out to introduce our Social Media Boost Package, specifically designed for small businesses and content creators looking to enhance their online visibility. If you're interested in captivating video content that resonates with your audience, I would love to discuss how we can assist you.\n\nIf this doesn’t align with your current goals, please feel free to let me know.\n\nBest regards,\n[Your Name]\n[Your Position]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What platforms are you currently using for social media?",
+          "What type of content has worked best for you in the past?",
+          "How do you engage with your audience right now?",
+          "What is your target audience's primary demographic?",
+          "What goals do you have for your social media presence in the next 6 months?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Social Media Boost Package",
+          "Deliverables Breakdown",
+          "Timeline and Estimated Delivery",
+          "Investment Details",
+          "Next Steps",
+          "Questions and Answers"
+        ],
+        "call_to_action": "Contact us at luna.digital.operations@gmail.com to schedule a consultation today!",
+        "payment_template": "Subject: Next Steps for Your Social Media Boost Package\n\nHi [Name],\n\nI hope you're doing well! I wanted to touch base regarding the Social Media Boost Package we discussed. Please let me know your preferred method of payment, and we can finalize the details together.\n\nIf you have any questions or need further information, feel free to reach out. \n\nLooking forward to hearing from you!\n\nBest,\n[Your Name]\n[Your Position]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
