@@ -47850,6 +47850,62 @@
         "payment_template": "Subject: Payment Details for Your Order\n\nHi [Recipient's Name],\n\nThank you for choosing our Engaging Content Package! We are excited to get started. Please let us know if you have any questions regarding the payment process or need further assistance.\n\nLooking forward to working together! \n\nBest regards,\n[Your Name]\n\nP.S. If you prefer not to proceed, just let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796454219729",
+      "created_at": "2026-12-05T07:03:39.730220+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Boost Package for Local Creators",
+        "target_customer": "Small business owners or content creators looking to enhance online presence",
+        "customer_problem": "Struggling to create engaging short-form video content tailored to their audience, leading to low engagement and poor brand visibility.",
+        "solution": "A tailored short-form video content creation service that provides high-quality scripts, video ideas, and post captions designed specifically for TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "Three short-form video scripts (up to 60 seconds each)",
+          "Three unique video ideas for future content",
+          "Three engaging captions tailored for each platform"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your online presence with captivating short-form video content that resonates with your audience and drives engagement.",
+        "sales_angle": "Transform your social media strategy without the hassle. Let us craft compelling video content that stands out.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Online communities and forums related to small business growth"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or creator actively seeking to enhance online engagement",
+          "Willingness to collaborate and provide feedback"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your content needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Attention Local Creators and Small Business Owners! Are you struggling with engaging short-form videos? Our Social Media Boost Package is here to help! 🎥✨ Get tailored scripts, innovative video ideas, and catchy captions for TikTok, Instagram Reels, and YouTube Shorts! Let's transform your online presence together! 🌟💬 Contact us to find out more! #SocialMediaBoost #ContentCreation #LocalCreators",
+        "website_description": "Unlock your online potential with our Social Media Boost Package! Specifically designed for small business owners and content creators, this package offers tailored short-form video scripts, unique video ideas, and engaging captions for TikTok, Instagram Reels, and YouTube Shorts. Get ready to enhance your brand visibility and connect with your audience like never before! Start turning heads and boosting engagement today!",
+        "outreach_template": "Subject: Enhance Your Online Presence\n\nDear [Name],\n\nI hope this message finds you well. I'm reaching out to introduce our Social Media Boost Package, specifically tailored for small business owners and content creators like you. It’s designed to help enhance your online presence with engaging short-form video content that resonates with your audience.\n\nIf you're looking to uplift your social media strategy and drive better engagement, I’d love to discuss how we can help you achieve your goals.\n\nFeel free to reply to this email or reach out via WhatsApp. Also, if this isn't of interest to you, please let me know, and I will respect your decision.\n\nBest regards,\n[Your Name] \n[Your Company] \n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media content?",
+          "Which platforms do you primarily use for your content, and how satisfied are you with the engagement?",
+          "Are there any particular themes or messages you want your videos to convey?",
+          "How would you describe your target audience, and what do they engage with most?",
+          "What is your timeline for enhancing your social media presence?"
+        ],
+        "proposal_outline": [
+          "1. Introduction",
+          "2. Understanding Your Needs",
+          "3. Proposed Solution: Social Media Boost Package",
+          "4. Deliverables Overview",
+          "5. Pricing and Payment Terms",
+          "6. Timeline for Delivery",
+          "7. Next Steps",
+          "8. Q&A"
+        ],
+        "call_to_action": "Ready to elevate your social media presence? Contact us today to discuss your content needs and start transforming your online strategy!",
+        "payment_template": "Subject: Next Steps for Your Order\n\nDear [Name],\n\nThank you for considering our Social Media Boost Package! Once you're ready to proceed, we'll send you the next steps to finalize your order and get started on creating engaging content for you. Please let me know if you have any questions.\n\nLooking forward to hearing from you soon!\n\nBest regards,\n[Your Name] \n[Your Company] \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
