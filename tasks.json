@@ -48123,6 +48123,64 @@
         "payment_template": "Subject: Payment Details for Your Social Media Growth Package\n\nDear [Name],\n\nThank you for expressing interest in our Social Media Growth Package! To proceed, we can discuss payment options and ensure we meet your needs. Please let me know a convenient time for you to talk, or feel free to reply if you have any questions or preferences.\n\nLooking forward to your response!\n\nBest regards,\n[Your Name]\n[Your Position] at Infinite Sauce\n\n*If you would prefer not to receive any further messages, please let me know.*",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796598513950",
+      "created_at": "2026-12-06T23:08:33.951003+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Accelerator Package",
+        "target_customer": "Small businesses and individual creators looking to enhance their social media engagement",
+        "customer_problem": "Struggling to create engaging short-form video content consistently, leading to low social media visibility and audience interaction.",
+        "solution": "A tailored content creation package that provides high-quality short-form video scripts and editing guidance, specifically designed for TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "5 short-form video scripts tailored to the brand's voice and audience",
+          "Editing tips and best practices for video production",
+          "Content calendar for posting schedule",
+          "Engagement strategies for maximizing reach"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Boost your social media presence with tailored content that resonates with your audience, driving engagement without the overwhelm of content creation.",
+        "sales_angle": "Transform your audience interaction and visibility with minimal time investment through expert-crafted video content.",
+        "organic_discovery_methods": [
+          "Social media advertising",
+          "Referral discounts",
+          "Content marketing through blog posts and newsletters"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or content creator",
+          "Existing social media presence with at least 100 followers",
+          "Willingness to implement feedback and collaboration"
+        ],
+        "next_action": "Contact via email to schedule a consultation and discuss your specific needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Introducing our Social Media Content Accelerator Package! Tailored for small businesses and creators, gain 5 engaging short-form video scripts, editing tips, and a content calendar—all designed to boost your visibility without the stress of consistent content creation. 💡✨ Two weeks in, and see the transformation! DM us for more info! #SocialMedia #ContentCreation #EngagementBoost",
+        "website_description": "Transform your social media presence with our Social Media Content Accelerator Package. Designed for small businesses and individual creators, this package delivers five tailored short-form video scripts, essential editing guidance, and a strategic content calendar—all crafted to boost engagement and visibility. Don’t let your social media efforts go unnoticed; enhance your audience interaction with expert guidance, all in just 10 days!",
+        "outreach_template": "Subject: Let's Boost Your Social Media Engagement!\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Social Media Content Accelerator Package, specifically designed for small businesses and creators like you. If you're struggling to create engaging short-form video content, our package offers tailored scripts, editing tips, and strategic guidance to enhance your social media presence. \n\nWould you be open to a brief consultation to discuss your specific needs? \n\nThank you for considering this opportunity. If you're not interested, please let me know, and I won't follow up.\n\nBest, \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific social media platforms do you focus on for engagement?",
+          "Have you previously created any video content? If so, what was your experience?",
+          "What challenges do you face when creating or posting short-form videos?",
+          "What type of audience are you trying to engage with your content?",
+          "Are you open to receiving feedback and collaborating on content ideas?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer Needs",
+          "Description of the Social Media Content Accelerator Package",
+          "Deliverables and Timeline",
+          "Value Proposition",
+          "Next Steps",
+          "Q&A Section",
+          "Conclusion"
+        ],
+        "call_to_action": "Contact us today via email to schedule your consultation and start enhancing your social media engagement!",
+        "payment_template": "Subject: Payment Information for Your Social Media Content Package\n\nHi [Name],\n\nThank you for your interest in our Social Media Content Accelerator Package! To move forward smoothly, could you please confirm your preferred payment method? This will allow us to get started on your custom content right away. \n\nIf you have any questions or need assistance, feel free to reach out.\n\nLooking forward to hearing from you!\n\nBest, \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
