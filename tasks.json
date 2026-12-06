@@ -48018,6 +48018,56 @@
         "payment_template": "Subject: Next Steps for Your Social Media Boost Package\n\nHi [Name],\n\nI hope you're doing well! I wanted to touch base regarding the Social Media Boost Package we discussed. Please let me know your preferred method of payment, and we can finalize the details together.\n\nIf you have any questions or need further information, feel free to reach out. \n\nLooking forward to hearing from you!\n\nBest,\n[Your Name]\n[Your Position]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796540004593",
+      "created_at": "2026-12-06T06:53:24.593822+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Kickstart Package",
+        "target_customer": "Small businesses or content creators looking to enhance their social media presence.",
+        "customer_problem": "Struggling to create engaging content that resonates with their target audience and drives engagement.",
+        "solution": "A tailored social media content package that includes short-form video scripts and strategy for consistent posting on TikTok and Instagram.",
+        "deliverables": [
+          "4 short-form video scripts (1 per week for a month)",
+          "Content calendar for TikTok and Instagram",
+          "Engaging captions for each video",
+          "Basic content strategy guidelines"
+        ],
+        "suggested_price_usd": 200,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Boost your online engagement with professional, targeted content designed specifically for your audience.",
+        "sales_angle": "Elevate your social media game without the stress of creating content from scratch.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Word of mouth",
+          "Online workshops or webinars about social media growth"
+        ],
+        "qualification_criteria": [
+          "Business or creator with at least 100 followers on any platform",
+          "Active on social media"
+        ],
+        "next_action": "Contact us to schedule a consultation and kickstart your social media journey."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media presence? Our Social Media Kickstart Package offers tailored video scripts and a content strategy to engage your audience effectively! 📈✨ DM us to learn how we can help you shine on TikTok and Instagram! #SocialMedia #BusinessGrowth #ContentCreation",
+        "website_description": "Enhance your social media presence with our Social Media Kickstart Package, designed for small businesses and content creators. Get 4 custom short-form video scripts, a content calendar for TikTok and Instagram, engaging captions, and basic strategy guidelines, all for just $200. Boost your engagement and take the stress out of content creation in just 10 days!",
+        "outreach_template": "Subject: Elevate Your Social Media Game\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I'm reaching out to share an exciting opportunity for small businesses and content creators looking to enhance their social media presence.\n\nOur Social Media Kickstart Package includes tailored video scripts and a comprehensive content strategy designed to drive engagement on TikTok and Instagram. \n\nWould you be open to a brief consultation to explore how this package can help you reach your goals?\n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nP.S. If this isn't the right time for you, please feel free to opt out of future communications.",
+        "discovery_questions": [
+          "What social media platforms are you currently active on?",
+          "How often do you post content on your social media channels?",
+          "What type of content resonates most with your audience?",
+          "What are your primary goals for enhancing your social media presence?",
+          "Have you previously worked with content creation services, and what was your experience?"
+        ],
+        "proposal_outline": [
+          "1. Introduction\n   - Brief overview of the client's current social media situation\n\n2. Understanding Client Needs\n   - Summary of discovery questions and their responses\n\n3. Proposed Solution\n   - Description of the Social Media Kickstart Package\n   - Details of deliverables\n\n4. Benefits\n   - Highlight value proposition and expected outcomes\n\n5. Pricing\n   - Clear outline of costs\n\n6. Next Steps\n   - Call to action for scheduling a consultation\n\n7. Conclusion\n   - Thankfulness for consideration"
+        ],
+        "call_to_action": "Contact us today to schedule your consultation and kickstart your social media journey!",
+        "payment_template": "Subject: Payment Information for Your Package\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Kickstart Package! To proceed, we can discuss the payment details and finalize the next steps. \n\nPlease let me know a convenient time for you to chat further!\n\nBest,\n[Your Name]\n[Your Contact Information]\n\nP.S. If you wish not to continue this conversation, feel free to let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
