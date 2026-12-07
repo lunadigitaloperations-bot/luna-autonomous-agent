@@ -48237,6 +48237,63 @@
         "payment_template": "Subject: Next Steps After Our Discussion  \n\nHi [Name],\n\nThank you for our recent conversation! As we move forward, please find the details regarding our agreement. Let me know your preferred method for processing the payment, and I'll provide the final details.\n\nLooking forward to hearing back from you! \n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Company]  \n\nP.S. If you prefer not to receive this type of message, just let me know!",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796679426660",
+      "created_at": "2026-12-07T21:37:06.661186+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Boost Package",
+        "target_customer": "Small businesses or creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging short-form video content that drives audience interaction and brand awareness.",
+        "solution": "A tailored content strategy with video scripts and ready-to-post social media content designed to enhance engagement and reach.",
+        "deliverables": [
+          "5 short-form video scripts (for TikTok & Instagram Reels)",
+          "5 optimized captions for each video",
+          "1 content strategy document outlining posting schedule and engagement tips",
+          "Access to a resource list for further learning"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Kickstart your online presence with professional video content that resonates with your audience.",
+        "sales_angle": "Transform your social media with engaging content tailored to your brand, made easy and effective.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Word of mouth",
+          "Local business networks"
+        ],
+        "qualification_criteria": [
+          "Must have a business or personal brand on social media",
+          "Open to implementing new strategies",
+          "Willingness to engage with defined content"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a free consultation and discuss your needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Our 30-Day Social Media Boost Package is here to help small businesses and creators create engaging short-form video content that drives interaction. 📈✨ Get tailored video scripts, optimized captions, and a complete content strategy to kickstart your online presence! Contact us for a free consultation today! #SocialMedia #Marketing #SmallBusiness #Creators",
+        "website_description": "Unlock the power of social media with our 30-Day Social Media Boost Package! Designed for small businesses and creators, this package offers a tailored content strategy, 5 engaging short-form video scripts, optimized captions, a comprehensive content strategy document, and access to valuable learning resources. All of this for just $300! Start enhancing your brand awareness and audience interaction today.",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce an exciting opportunity that can enhance your social media presence. Our 30-Day Social Media Boost Package offers tailored video scripts and a comprehensive strategy to help you engage your audience effectively.\n\nIf you're interested, I'd love to schedule a free consultation to discuss how we can meet your needs.\n\nBest regards,\n[Your Name]  \n[Your Contact Information]  \n\nIf you prefer not to receive further messages, please let me know.",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media content?",
+          "Who is your target audience, and what kind of content do they engage with the most?",
+          "Are there any brands or creators on social media that inspire you?",
+          "What platforms are you currently using for your business or personal brand?",
+          "How open are you to implementing new content strategies in your social media approach?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day Social Media Boost Package",
+          "Specific Deliverables",
+          "Value Proposition",
+          "Timeline for Delivery",
+          "Investment Details",
+          "Next Steps"
+        ],
+        "call_to_action": "Contact us via email or WhatsApp to schedule your free consultation today!",
+        "payment_template": "Subject: Payment Details\n\nHi [Name],\n\nThank you for considering our 30-Day Social Media Boost Package. To move forward, we will need to discuss the payment details. Please let me know a convenient time for you.\n\nLooking forward to working together,\n[Your Name]  \n[Your Contact Information]  \n\nIf you prefer not to receive further messages, please let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
