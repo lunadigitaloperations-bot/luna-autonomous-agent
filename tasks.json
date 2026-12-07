@@ -48181,6 +48181,62 @@
         "payment_template": "Subject: Payment Information for Your Social Media Content Package\n\nHi [Name],\n\nThank you for your interest in our Social Media Content Accelerator Package! To move forward smoothly, could you please confirm your preferred payment method? This will allow us to get started on your custom content right away. \n\nIf you have any questions or need assistance, feel free to reach out.\n\nLooking forward to hearing from you!\n\nBest, \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796628363640",
+      "created_at": "2026-12-07T07:26:03.640515+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Kickstart Package",
+        "target_customer": "Small businesses and content creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging video content for social media that resonates with their audience",
+        "solution": "A tailored package that provides specific video scripts and content ideas designed to boost engagement on TikTok and Instagram.",
+        "deliverables": [
+          "3 short-form video scripts (up to 60 seconds each)",
+          "3 content ideas tailored for TikTok and Instagram Reels",
+          "5 engaging captions for social media posts"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Enhance your social media engagement with professionally crafted video scripts and content ideas, driving more interaction and visibility.",
+        "sales_angle": "Kickstart your social media strategy without the overhead of hiring a full-time content creator—get everything you need delivered directly to you.",
+        "organic_discovery_methods": [
+          "Social media ads",
+          "Word of mouth",
+          "Networking events",
+          "Content marketing"
+        ],
+        "qualification_criteria": [
+          "Must have a social media account with some followers",
+          "Open to trying new content strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Struggling to create engaging content for your social media? Our Social Media Content Kickstart Package is here to help! Get 3 video scripts, 3 tailored content ideas, and 5 captivating captions—all designed to boost your engagement on TikTok and Instagram. Start transforming your social media presence today for just $150! 📈 Contact us to get started! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Elevate your social media presence with our Social Media Content Kickstart Package. Specifically designed for small businesses and content creators, this tailored solution offers 3 expertly crafted video scripts, 3 innovative content ideas for TikTok and Instagram, and 5 engaging captions. All delivered within 7 days for just $150. Don't let content creation stress you out—unlock your potential today!",
+        "outreach_template": "Subject: Let's Enhance Your Social Media Strategy! \n\nHi [Name],\n\nI hope this message finds you well! I wanted to introduce you to our Social Media Content Kickstart Package, specifically crafted for small businesses like yours. This package includes 3 short-form video scripts, 3 tailored content ideas, and 5 engaging captions, all designed to enhance your social media engagement. \n\nIf you're interested in discussing this further, please feel free to reply! \n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Company]  \n\nP.S. If you wish to opt out of future messages, just let me know!",
+        "discovery_questions": [
+          "What platforms do you currently use for your social media?",
+          "What type of content resonates most with your audience?",
+          "How often do you post on social media?",
+          "What challenges do you face in creating engaging video content?",
+          "Are you open to exploring new content strategies?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the Social Media Content Kickstart Package",
+          "Benefits of the package",
+          "Deliverables",
+          "Price and Delivery Time",
+          "Next steps",
+          "Contact information"
+        ],
+        "call_to_action": "Ready to elevate your social media presence? Contact us today to get started!",
+        "payment_template": "Subject: Next Steps After Our Discussion  \n\nHi [Name],\n\nThank you for our recent conversation! As we move forward, please find the details regarding our agreement. Let me know your preferred method for processing the payment, and I'll provide the final details.\n\nLooking forward to hearing back from you! \n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Company]  \n\nP.S. If you prefer not to receive this type of message, just let me know!",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
