@@ -48351,6 +48351,81 @@
         "payment_template": "Hi [Name],\n\nI hope you’re doing well! Thank you for considering our Short-Form Content Package. Please let me know if you have any questions or if you’d like to move forward.\n\nLooking forward to your reply!\n\nBest,\n[Luna]\n\nP.S. If this isn't of interest, feel free to let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796760604032",
+      "created_at": "2026-12-08T20:10:04.033554+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Video Content Package",
+        "target_customer": "Small businesses and solo creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content for social media that captures audience attention and promotes products/services effectively.",
+        "solution": "A tailored package to produce captivating short-form video scripts and content for TikTok, Instagram Reels, and YouTube Shorts that align with your brand voice and marketing goals.",
+        "deliverables": [
+          "Three customized short-form video scripts (up to 60 seconds each)",
+          "Editing suggestions for videos",
+          "Hashtag and caption recommendations for each video",
+          "A content strategy guide for posting schedule and engagement"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your brand's visibility with engaging video content designed to resonate with your target audience and drive engagement.",
+        "sales_angle": "Enhance your digital presence with professionally crafted video content that sets you apart from competitors without the hassle of production.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Referrals",
+          "Networking within local business communities",
+          "Content marketing through blogs and websites"
+        ],
+        "qualification_criteria": [
+          "Must have an existing social media presence",
+          "Open to creative collaboration and feedback",
+          "Willing to engage with their audience consistently"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started on your short-form video content package."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate Your Online Presence! 🌟 Our Short-Form Video Content Package is designed for small businesses and solo creators looking to engage their audience like never before! Get three customized scripts, editing suggestions, hashtags, and a content strategy guide—all for just $250! Let's make your brand shine on TikTok, Instagram, and YouTube! 📈✨ #VideoMarketing #ShortFormContent #SmallBusinessGrowth",
+        "website_description": "Transform your brand's online visibility with our Short-Form Video Content Package! Tailored for small businesses and solo creators, this package includes three captivating video scripts, editing suggestions, strategic hashtag and caption ideas, and a comprehensive content strategy guide—all aimed at enhancing audience engagement and promoting your products and services effectively. Start driving engagement today!",
+        "outreach_template": "Subject: Enhance Your Brand's Video Content\n\nHi [Recipient’s Name],\n\nI hope this message finds you well! I’m reaching out to share how our Short-Form Video Content Package can help elevate your online presence through engaging video content. We specialize in creating captivating scripts tailored to your brand voice that resonate with your target audience.\n\nWould you be open to a conversation about how we can support your video content needs? If you wish to opt-out of future messages, please let me know.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\n[Your Contact Information]",
+        "discovery_questions": [
+          "What social media platforms are you currently using?",
+          "What challenges are you facing with your current video content?",
+          "How often do you engage with your audience on social media?",
+          "What brand message do you wish to convey through your videos?",
+          "Are there any specific themes or topics you'd like to explore in your videos?"
+        ],
+        "proposal_outline": [
+          {
+            "title": "Introduction",
+            "description": "Brief overview of the proposal and its purpose."
+          },
+          {
+            "title": "Customer Needs",
+            "description": "Summary of the customer's challenges with video content."
+          },
+          {
+            "title": "Proposed Solution",
+            "description": "Overview of the Short-Form Video Content Package and its deliverables."
+          },
+          {
+            "title": "Project Timeline",
+            "description": "Estimated delivery and milestones."
+          },
+          {
+            "title": "Pricing",
+            "description": "Cost breakdown for the package."
+          },
+          {
+            "title": "Next Steps",
+            "description": "Call to action for moving forward with the proposal."
+          }
+        ],
+        "call_to_action": "Ready to boost your brand with captivating video content? Contact us today to discuss your needs!",
+        "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our Short-Form Video Content Package! As we prepare to get started, I wanted to discuss the next steps and secure your spot for our services. \n\nPlease let me know a convenient time for you to chat about the details.\n\nIf you prefer to opt-out, just let me know.\n\nBest,\n[Your Name]\n[Your Position]\nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
