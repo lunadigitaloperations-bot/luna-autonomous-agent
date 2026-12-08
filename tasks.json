@@ -48294,6 +48294,63 @@
         "payment_template": "Subject: Payment Details\n\nHi [Name],\n\nThank you for considering our 30-Day Social Media Boost Package. To move forward, we will need to discuss the payment details. Please let me know a convenient time for you.\n\nLooking forward to working together,\n[Your Name]  \n[Your Contact Information]  \n\nIf you prefer not to receive further messages, please let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796714972605",
+      "created_at": "2026-12-08T07:29:32.606278+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Content Package",
+        "target_customer": "Small businesses or content creators looking to increase engagement on social media.",
+        "customer_problem": "Struggling to create engaging short-form video content that captures their audience's attention.",
+        "solution": "A comprehensive package that includes tailored short-form video scripts and content strategy for platforms like TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "3 custom short-form video scripts (up to 60 seconds each)",
+          "Content strategy outline for 1 month",
+          "3 engaging captions for each video",
+          "Platform-specific posting guidelines"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your online presence with engaging content that resonates with your audience, driving interaction and brand visibility.",
+        "sales_angle": "Transform your social media strategy with expertly crafted short-form videos that are easy to produce and share.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Email newsletters"
+        ],
+        "qualification_criteria": [
+          "Business or creator must have an active social media presence",
+          "Willingness to implement recommended strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your social media game with our Short-Form Content Package! 🚀 Tired of struggling to create engaging videos? We’ve got you covered! Get 3 custom scripts tailored for TikTok, Instagram Reels, and YouTube Shorts, plus a month-long content strategy and more—all for just $150! Ready to transform your online presence? Contact us today! #ContentCreation #SocialMedia #SmallBusiness",
+        "website_description": "Unlock the potential of your social media with our Short-Form Content Package! Designed specifically for small businesses and content creators, this comprehensive solution helps you engage your audience like never before. Get 3 expertly crafted short-form video scripts, a month-long content strategy, engaging captions, and platform-specific guidelines. Start your journey to increased brand visibility for just $150. Let's make your content shine!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! I wanted to introduce you to our Short-Form Content Package, designed specifically for small businesses and content creators. It offers tailored video scripts, a content strategy, engaging captions, and much more to boost your social media engagement.\n\nIf you’re interested, I'd be happy to schedule a brief consultation to discuss how we can help you achieve your goals.\n\nBest,\n[Luna]\n\nP.S. If this isn't the right time, please feel free to opt out of future messages.",
+        "discovery_questions": [
+          "What social media platforms do you currently use?",
+          "What challenges are you facing in creating engaging video content?",
+          "Who is your target audience, and what content do they engage with most?",
+          "How often do you post on social media?",
+          "Are you open to implementing new strategies to boost your content's reach?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the Short-Form Content Package",
+          "Benefits of engaging short-form content",
+          "Deliverables Breakdown",
+          "Timeline and estimated delivery",
+          "Investment and pricing",
+          "Next Steps",
+          "Contact Information"
+        ],
+        "call_to_action": "Ready to take your social media to the next level? Contact us today to get started!",
+        "payment_template": "Hi [Name],\n\nI hope you’re doing well! Thank you for considering our Short-Form Content Package. Please let me know if you have any questions or if you’d like to move forward.\n\nLooking forward to your reply!\n\nBest,\n[Luna]\n\nP.S. If this isn't of interest, feel free to let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
