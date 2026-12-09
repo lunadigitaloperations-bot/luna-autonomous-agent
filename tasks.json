@@ -48484,6 +48484,62 @@
         "payment_template": "Subject: Next Steps for Your Content Boost Package\n\nHi [Recipient's Name],\n\nThank you for discussing the 30-Day Content Boost Package with us! To move forward, I’d like to confirm the details of our agreement. Once we finalize everything, I’ll provide instructions for the next steps.\n\nLooking forward to your response!\n\nBest,\nLuna",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796847815699",
+      "created_at": "2026-12-09T20:23:35.699907+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Boost Package",
+        "target_customer": "Small businesses looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content to connect with their audience and promote their products/services effectively.",
+        "solution": "A tailored package that includes short-form video scripts and content creation specifically designed for platforms like TikTok and Instagram Reels, enabling businesses to engage their target audience more effectively.",
+        "deliverables": [
+          "3 short-form video scripts (up to 60 seconds each)",
+          "3 completed short-form videos (TikTok/Instagram Reels format)",
+          "3 engaging captions for social media posts",
+          "Basic content strategy recommendations for video distribution"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Enhance your social media engagement with high-quality, custom videos that resonate with your target audience and promote your brand effectively.",
+        "sales_angle": "Transform your social media strategy with engaging video content tailored to your brand’s voice.",
+        "organic_discovery_methods": [
+          "Social media advertising (to promote video content)",
+          "Engaging with relevant online communities",
+          "Utilizing cross-promotion on other social platforms"
+        ],
+        "qualification_criteria": [
+          "Business must have a defined target audience",
+          "Willingness to engage with the content and provide feedback"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your unique business needs and start your video content journey."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your brand's social media game? Our Social Media Video Boost Package is designed specifically for small businesses like yours! Get engaging short-form videos that resonate with your audience and showcase your products. 🌟 Don't miss out - start connecting with your customers in a fun and impactful way! #SocialMedia #VideoMarketing #SmallBusiness #Engagement",
+        "website_description": "Unlock the potential of short-form video content with our Social Media Video Boost Package. Designed for small businesses eager to enhance their online presence, this package delivers 3 custom video scripts, completed videos for TikTok and Instagram Reels, captivating captions, and strategic recommendations for video distribution—all for just $300. Let’s elevate your engagement and promote your brand effectively!",
+        "outreach_template": "Subject: Elevate Your Social Media Engagement\n\nHi [Recipient Name],\n\nI hope this message finds you well! I wanted to reach out to share our Social Media Video Boost Package tailored for small businesses like yours. It includes engaging short-form video scripts and professionally created videos designed to connect with your audience effectively. I believe this could significantly enhance your online presence.\n\nIf you're interested, I’d love to discuss how we can meet your unique needs!\n\nThank you for your time, and feel free to opt-out of further messages if this isn't of interest.\n\nBest regards,\n[Your Name]",
+        "discovery_questions": [
+          "Who is your primary target audience, and what are their key interests?",
+          "What specific objectives do you aim to achieve with your social media content?",
+          "Have you previously used video content in your marketing efforts? If so, what type?",
+          "What platforms are you currently utilizing for your social media marketing?",
+          "How comfortable are you with providing feedback and collaborating on content creation?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Business Needs",
+          "Overview of the Social Media Video Boost Package",
+          "Deliverables Explained",
+          "Timeline and Pricing",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Contact us today via email or WhatsApp to start your video content journey and elevate your social media strategy!",
+        "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHi [Recipient Name],\n\nThank you for your interest in our Social Media Video Boost Package! To move forward, we can discuss the payment options and terms that work best for you.\n\nPlease let me know your preferred method of communication, and I look forward to connecting!\n\nBest regards,\n[Your Name]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
