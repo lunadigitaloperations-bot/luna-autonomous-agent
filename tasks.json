@@ -48426,6 +48426,64 @@
         "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our Short-Form Video Content Package! As we prepare to get started, I wanted to discuss the next steps and secure your spot for our services. \n\nPlease let me know a convenient time for you to chat about the details.\n\nIf you prefer to opt-out, just let me know.\n\nBest,\n[Your Name]\n[Your Position]\nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796793863478",
+      "created_at": "2026-12-09T05:24:23.479226+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Content Boost Package",
+        "target_customer": "Small businesses or creators looking to enhance their social media presence",
+        "customer_problem": "Limited engagement and reach on social media platforms, leading to low visibility and audience growth.",
+        "solution": "Provide a targeted 30-day content strategy focusing on short-form videos and engaging captions tailored to individual brand identity.",
+        "deliverables": [
+          "30 short-form video scripts (1 per day)",
+          "30 engaging captions for use with each video",
+          "A customized content calendar outlining optimal posting times",
+          "One virtual consultation session for strategy discussion and feedback"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Transform your social media engagement with tailored, high-quality content designed to connect and grow your audience.",
+        "sales_angle": "Access a monthly content strategy package that simplifies social media management and boosts your visibility without needing extensive time or resources.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Word of mouth",
+          "Email newsletters",
+          "Referrals from previous clients"
+        ],
+        "qualification_criteria": [
+          "Must have active social media accounts",
+          "Willingness to implement the provided content strategy",
+          "Open to feedback and collaboration"
+        ],
+        "next_action": "Email luna.digital.operations@gmail.com to schedule a free initial consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to take your social media presence to the next level? Our 30-Day Content Boost Package is designed specifically for small businesses and creators looking to increase engagement and visibility! You'll receive 30 tailored video scripts, engaging captions, a customized content calendar, and a virtual consultation session for just $300. Say goodbye to low engagement and hello to a thriving audience! 🌟 #SocialMedia #ContentCreation #MarketingStrategy",
+        "website_description": "Unlock your social media potential with our 30-Day Content Boost Package! Tailored for small businesses and creators, this comprehensive package includes 30 short-form video scripts, engaging captions, a customized content calendar, and a virtual consultation session. For only $300, you can transform your engagement and visibility without the hassle of extensive resources.",
+        "outreach_template": "Subject: Let's Enhance Your Social Media Presence\n\nHi [Recipient's Name],\n\nI hope this message finds you well! My name is Luna, and I’m reaching out to share an exciting opportunity to boost your social media engagement. Our 30-Day Content Boost Package offers tailored video scripts and engaging captions designed specifically for small businesses like yours.\n\nWould you be open to discussing how this package can help you achieve your social media goals? Please feel free to reply or email me directly at luna.digital.operations@gmail.com to schedule a free initial consultation.\n\nIf this isn’t something you’re interested in, no worries at all! Just let me know, and I won’t follow up again.\n\nBest regards,\n\nLuna",
+        "discovery_questions": [
+          "What are your current social media goals?",
+          "Which platforms do you primarily use for your business?",
+          "Have you previously used any content strategies? If so, what worked well?",
+          "How often do you currently post content on your social media accounts?",
+          "Are there specific themes or topics you want to focus on in your content?"
+        ],
+        "proposal_outline": [
+          "Introduction and Objective",
+          "Overview of Current Challenges",
+          "Proposed Solution: 30-Day Content Boost Package",
+          "Deliverables Breakdown",
+          "Timeline and Next Steps",
+          "Investment and Pricing",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Email us today at luna.digital.operations@gmail.com to schedule your free consultation!",
+        "payment_template": "Subject: Next Steps for Your Content Boost Package\n\nHi [Recipient's Name],\n\nThank you for discussing the 30-Day Content Boost Package with us! To move forward, I’d like to confirm the details of our agreement. Once we finalize everything, I’ll provide instructions for the next steps.\n\nLooking forward to your response!\n\nBest,\nLuna",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
