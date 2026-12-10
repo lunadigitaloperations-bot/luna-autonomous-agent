@@ -48540,6 +48540,61 @@
         "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHi [Recipient Name],\n\nThank you for your interest in our Social Media Video Boost Package! To move forward, we can discuss the payment options and terms that work best for you.\n\nPlease let me know your preferred method of communication, and I look forward to connecting!\n\nBest regards,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796894275426",
+      "created_at": "2026-12-10T09:17:55.426488+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Sprint Package",
+        "target_customer": "Small business owners and content creators looking to boost their online presence",
+        "customer_problem": "Struggling to consistently create engaging content for social media platforms, lacking the time or expertise to keep up with production schedules.",
+        "solution": "A focused, high-output content creation service that produces short-form video content tailored for platforms like TikTok, Instagram Reels, and YouTube Shorts, designed to enhance audience engagement without overwhelming the client.",
+        "deliverables": [
+          "3 short-form video scripts (up to 60 seconds each)",
+          "3 completed videos optimized for TikTok, Instagram Reels, and YouTube Shorts",
+          "Engaging captions for each video",
+          "A content strategy outline for the next month"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Maximize your online presence with tailored short-form videos while saving time and ensuring consistent engagement with your audience.",
+        "sales_angle": "Capture your audience's attention without the burnout—our Sprint Package delivers quality content in just days!",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word of mouth",
+          "Online community engagement"
+        ],
+        "qualification_criteria": [
+          "Small business or solo creator",
+          "Active on at least one social media platform",
+          "Basic understanding of social media trends"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a discovery call and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Our Social Media Content Sprint Package is designed especially for small business owners and content creators! Get 3 custom short-form videos within just 10 days, along with scripts, captions, and a content strategy outline. Maximize your online presence without the burnout. Contact us today to learn more! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Transform your online presence with our Social Media Content Sprint Package! Perfect for small business owners and content creators, this package delivers engaging short-form videos optimized for TikTok, Instagram Reels, and YouTube Shorts. In just 10 days, receive 3 video scripts, 3 completed videos, engaging captions, and a month-long content strategy—all for just $300. Start captivating your audience effortlessly!",
+        "outreach_template": "Subject: Let's Boost Your Social Media Presence!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to share an exciting opportunity that could help elevate your social media marketing efforts. Our Social Media Content Sprint Package is tailored specifically for small businesses and content creators like yourself who may be struggling to keep up with consistent, engaging content.\n\nWould you be available for a brief call to discuss how we can support your goals? \n\nLooking forward to hearing from you!\n\nBest,\n[Your Name]\n[Your Contact Information]\n\nIf you wish to opt-out of future communications, please let me know.",
+        "discovery_questions": [
+          "What specific social media platforms are you currently using?",
+          "What type of content resonates most with your audience?",
+          "How often are you currently posting on your social media?",
+          "What challenges are you facing in creating engaging content?",
+          "What are your main goals for your social media presence in the next month?"
+        ],
+        "proposal_outline": [
+          "Introduction: Brief overview of client's challenges and our proposed solution.",
+          "Scope of Work: Detailed description of deliverables including scripts, videos, captions, and content strategy.",
+          "Timeline: Estimated delivery time (10 days) and project milestones.",
+          "Investment: Pricing details for the Social Media Content Sprint Package.",
+          "Next Steps: Call to action to schedule a discovery call."
+        ],
+        "call_to_action": "Ready to boost your social media presence? Contact us today to schedule a call and get started!",
+        "payment_template": "Hi [Client's Name],\n\nI hope you're doing well! I wanted to check in regarding our discussion about the Social Media Content Sprint Package. If you have any questions or need further details, please feel free to reach out.\n\nLooking forward to your thoughts!\n\nBest,\n[Your Name]\n[Your Contact Information]\n\nIf you wish to opt-out of future communications, please let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
