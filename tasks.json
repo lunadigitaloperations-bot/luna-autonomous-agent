@@ -48651,6 +48651,65 @@
         "payment_template": "Subject: Payment Information for Your TikTok Package \n\nHi [Name],\n\nThank you for expressing interest in our 30-Day TikTok Content Boost Package! I wanted to provide you with the payment details to kickstart your journey. Please check the information below:\n\n[Payment Details]\n\nLet me know if you have any questions. Looking forward to getting started!\n\nBest, \n[Your Name]  \n[Your Position]  \nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797021448905",
+      "created_at": "2026-12-11T20:37:28.906151+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Weekly TikTok Content Boost Package",
+        "target_customer": "Small businesses and content creators looking to enhance their TikTok presence",
+        "customer_problem": "Struggling to consistently create engaging TikTok videos that attract and retain audience interest.",
+        "solution": "A structured service providing weekly scripts and content strategy for TikTok videos tailored to the customer's brand and target audience.",
+        "deliverables": [
+          "4 short-form TikTok video scripts (one per week)",
+          "Content calendar with posting schedule",
+          "Hashtag recommendations for each video",
+          "Tips for filming and editing to maximize engagement"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Save time and enhance your TikTok content strategy with expert scripts and insights tailored to connect with your audience.",
+        "sales_angle": "Transform your TikTok presence without the hassle—let us craft engaging content while you focus on your business.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Online community groups related to small businesses and creators"
+        ],
+        "qualification_criteria": [
+          "Must have a TikTok account set up",
+          "Willingness to actively engage with the audience",
+          "Desire to increase visibility and audience growth"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to schedule a consultation and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🌟 Elevate Your TikTok Game! 🌟 Calling all small businesses and content creators! Struggling to create engaging content? Our Weekly TikTok Content Boost Package will provide you with tailored scripts, a strategic content calendar, and expert tips to amplify your TikTok presence. Get started today for just $150! 📈✨ #TikTokMarketing #ContentCreation #SmallBusinessSuccess",
+        "website_description": "Unlock your TikTok potential with our Weekly TikTok Content Boost Package. Perfect for small businesses and content creators, this service offers weekly video scripts, a detailed content calendar, hashtag recommendations, and filming tips—everything you need to captivate your audience and grow your brand. Save time and elevate your TikTok strategy for just $150!",
+        "outreach_template": "Subject: Enhance Your TikTok Presence\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Weekly TikTok Content Boost Package, designed specifically for small businesses and content creators like yourself. If you're struggling to consistently engage your audience on TikTok, our service could be a game-changer for you.\n\nWe provide tailored scripts, a content calendar, hashtag recommendations, and expert tips to maximize your engagement. If this sounds interesting, I'd love to discuss how we can assist you further.\n\nPlease feel free to reach out if you have any questions or if you’re interested in scheduling a consultation. If this isn't the right fit for you at the moment, I completely understand and appreciate your time.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\nluna.digital.operations@gmail.com",
+        "discovery_questions": [
+          "What are your current goals for your TikTok presence?",
+          "How often do you currently post on TikTok?",
+          "What challenges do you face when creating content for TikTok?",
+          "Who is your target audience on TikTok?",
+          "What type of content tends to resonate most with your audience?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer's Current TikTok Presence",
+          "Identified Challenges",
+          "Proposed Solution: Weekly TikTok Content Boost Package",
+          "Deliverables",
+          "Timeline for Implementation",
+          "Pricing",
+          "Next Steps",
+          "Conclusion"
+        ],
+        "call_to_action": "Ready to transform your TikTok presence? Contact us at luna.digital.operations@gmail.com to get started!",
+        "payment_template": "Subject: Payment Options for Your TikTok Content Boost Package\n\nHi [Name],\n\nThank you for considering our Weekly TikTok Content Boost Package! To proceed, please let us know which payment method you prefer, and we can provide the details accordingly. If you have any questions or concerns, don’t hesitate to reach out.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\nluna.digital.operations@gmail.com",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
