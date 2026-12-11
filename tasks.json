@@ -48595,6 +48595,62 @@
         "payment_template": "Hi [Client's Name],\n\nI hope you're doing well! I wanted to check in regarding our discussion about the Social Media Content Sprint Package. If you have any questions or need further details, please feel free to reach out.\n\nLooking forward to your thoughts!\n\nBest,\n[Your Name]\n[Your Contact Information]\n\nIf you wish to opt-out of future communications, please let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1796958608304",
+      "created_at": "2026-12-11T03:10:08.304916+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day TikTok Content Boost Package",
+        "target_customer": "Small business owners and creators looking to enhance their TikTok presence",
+        "customer_problem": "Struggling to consistently create engaging TikTok content that attracts and retains followers.",
+        "solution": "A 30-day package providing tailored TikTok scripts and content strategy focused on trending topics specific to the client’s niche.",
+        "deliverables": [
+          "15 custom TikTok video scripts (1-page each)",
+          "Content calendar for 30 days",
+          "2 hours of strategy consultation via Zoom",
+          "Tips for optimizing videos for engagement"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Empower your brand with a steady stream of engaging content that resonates with your audience.",
+        "sales_angle": "Boost your TikTok game with professionally crafted scripts designed to elevate your content and increase follower engagement.",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Online business forums",
+          "Networking events"
+        ],
+        "qualification_criteria": [
+          "Client must have an active TikTok account",
+          "Client should provide insights into brand and target audience"
+        ],
+        "next_action": "Contact via email to schedule a consultation and kickstart your TikTok journey!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your TikTok game? Introducing our 30-Day TikTok Content Boost Package! 🎥 Tailored scripts, a strategic content calendar, and expert consultations designed to help small business owners and creators engage their audience like never before. Get started today for only $250! #TikTokGrowth #ContentCreation #SmallBusiness #TikTokTips",
+        "website_description": "Struggling to create engaging TikTok content? Our 30-Day TikTok Content Boost Package is here to help! For just $250, receive 15 custom video scripts, a complete content calendar, two hours of strategy consultation, and expert tips to optimize engagement. Empower your brand with tailored content that resonates with your audience. Delivered in just 7 days!",
+        "outreach_template": "Subject: Let's Boost Your TikTok Presence! \n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to introduce our 30-Day TikTok Content Boost Package designed specifically for business owners and creators looking to enhance their TikTok presence. \n\nWith tailored scripts, strategic planning, and expert consultations, we can help you create engaging content that attracts and retains followers. \n\nIf you're interested, I'd love to discuss this further and see how we can support your TikTok journey. \n\nWarm regards, \n[Your Name]  \n[Your Position]  \nInfinite Sauce \n\nP.S. If you're not interested, feel free to opt-out of future messages.",
+        "discovery_questions": [
+          "What specific challenges are you facing with your TikTok content?",
+          "Who is your target audience on TikTok?",
+          "What are your goals for your TikTok presence in the next 30 days?",
+          "Have you tried any content strategies that have worked or not worked for you?",
+          "What topics or themes resonate most with your audience based on your existing content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day TikTok Content Boost Package",
+          "Details of Deliverables (scripts, content calendar, consultations)",
+          "Value Proposition",
+          "Pricing and Payment Terms",
+          "Next Steps",
+          "Conclusion"
+        ],
+        "call_to_action": "Ready to transform your TikTok content? Contact us via email to schedule your consultation and get started today!",
+        "payment_template": "Subject: Payment Information for Your TikTok Package \n\nHi [Name],\n\nThank you for expressing interest in our 30-Day TikTok Content Boost Package! I wanted to provide you with the payment details to kickstart your journey. Please check the information below:\n\n[Payment Details]\n\nLet me know if you have any questions. Looking forward to getting started!\n\nBest, \n[Your Name]  \n[Your Position]  \nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
