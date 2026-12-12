@@ -48710,6 +48710,63 @@
         "payment_template": "Subject: Payment Options for Your TikTok Content Boost Package\n\nHi [Name],\n\nThank you for considering our Weekly TikTok Content Boost Package! To proceed, please let us know which payment method you prefer, and we can provide the details accordingly. If you have any questions or concerns, don’t hesitate to reach out.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\nluna.digital.operations@gmail.com",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797072898989",
+      "created_at": "2026-12-12T10:54:58.989859+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Strategy Package",
+        "target_customer": "Small business owners and content creators looking to enhance online presence",
+        "customer_problem": "Struggling to create engaging content consistently across social media platforms.",
+        "solution": "A comprehensive content strategy tailored to your brand that includes short-form video scripts, captions, and posting schedule to boost engagement.",
+        "deliverables": [
+          "Custom content calendar for one month",
+          "5 short-form video scripts for TikTok/Instagram Reels",
+          "10 engaging captions for various posts",
+          "Tips and best practices for engaging with your audience"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Streamline your social media efforts with a tailored strategy that saves you time and captivates your audience.",
+        "sales_angle": "Transform your social media presence without the overwhelm; enjoy a month’s worth of content ideas and scripts at an affordable price.",
+        "organic_discovery_methods": [
+          "Word of mouth",
+          "Social media promotions",
+          "Networking in local business communities"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Willingness to engage with the content and provide feedback"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our **Social Media Content Strategy Package**! Tailored specifically for small business owners and content creators, we provide a month’s worth of custom content, including video scripts and engaging captions. Let’s transform your social media without the overwhelm! 🌟 Contact us to learn more! #SocialMediaStrategy #ContentCreation #SmallBusinessGrowth",
+        "website_description": "Unlock your brand’s potential with our **Social Media Content Strategy Package**. Designed for small business owners and content creators, this package includes a custom content calendar, short-form video scripts, engaging captions, and expert tips to enhance your online engagement. Streamline your efforts and captivate your audience—all for just $250! Delivery within 7 days.",
+        "outreach_template": "Subject: Let's Boost Your Social Media Presence!\n\nHi [Recipient’s Name],\n\nI hope this message finds you well. I wanted to reach out to introduce our **Social Media Content Strategy Package** designed specifically for small business owners like you. Our service aims to tackle the challenges of consistent and engaging content creation with tailored solutions.\n\nIf you're interested, I’d love to discuss how we can support your social media goals. Please feel free to reply to this email or contact me via WhatsApp.\n\nLooking forward to hearing from you!\n\nBest regards,\n[Your Name]  \n[Your Position]  \nInfinite Sauce\n\nP.S. If you would prefer not to receive these messages, just let me know!",
+        "discovery_questions": [
+          "What specific goals do you have for your social media presence?",
+          "Which platforms are you currently using for your content?",
+          "How often do you post on your social media accounts?",
+          "What challenges are you facing with your current content strategy?",
+          "What type of content engages your audience the most?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Social Media Content Strategy Package",
+          "Deliverables Breakdown",
+          "Timeline for Delivery",
+          "Pricing Structure",
+          "Next Steps and Contact Information",
+          "Opt-out Option"
+        ],
+        "call_to_action": "Ready to transform your social media? Contact us today to get started!",
+        "payment_template": "Subject: Payment Details for Your Social Media Strategy\n\nHi [Recipient’s Name],\n\nThank you for considering our services! To proceed with the **Social Media Content Strategy Package**, please confirm that you’re ready to move forward, and I’ll provide you with the payment details.\n\nIf you have any questions or need further clarification, don’t hesitate to reach out!\n\nBest,  \n[Your Name]  \n[Your Position]  \nInfinite Sauce\n\nP.S. If you'd prefer not to receive these messages, just let me know!",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
