@@ -48822,6 +48822,63 @@
         "payment_template": "Subject: Invoice for Your Short-Form Video Content Package\n\nHi [Name],\n\nThank you for your decision to move forward with our Short-Form Video Content Package! We appreciate your trust in us to enhance your online presence.\n\nYou will receive an invoice shortly for the agreed amount. Please let us know if you have any questions. We’re excited to get started!\n\nBest regards,\n[Your Name]  \n[Your Position]  \nInfinite Sauce  \n[Your Contact Information]\n\nIf you'd prefer not to receive further messages, just let me know!",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797182176489",
+      "created_at": "2026-12-13T17:16:16.490128+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Growth Package",
+        "target_customer": "Small businesses or creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging content consistently that grows their audience and increases brand visibility.",
+        "solution": "A tailored content strategy and short-form video creation service to boost social media engagement over 30 days.",
+        "deliverables": [
+          "Custom content strategy plan for TikTok, Instagram Reels, and YouTube Shorts",
+          "10 short-form video scripts tailored to the brand's message and audience",
+          "5 fully edited short-form videos (max. 60 seconds) suitable for TikTok and Instagram Reels",
+          "Weekly performance feedback and content optimization tips"
+        ],
+        "suggested_price_usd": 400,
+        "estimated_delivery_days": 30,
+        "value_proposition": "Empower your online presence with strategic content creation and video production designed to resonate with your audience.",
+        "sales_angle": "Transform your social media with professionally crafted content that engages and grows your audience organically.",
+        "organic_discovery_methods": [
+          "Word of mouth",
+          "Social media promotions",
+          "Networking within local small business communities"
+        ],
+        "qualification_criteria": [
+          "Must be a small business owner or content creator",
+          "Active on at least one social media platform",
+          "Willing to commit to a 30-day engagement"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and get started."
+      },
+      "sales_assets": {
+        "social_post": "🌟 Ready to elevate your social media game? Our **30-Day Social Media Growth Package** is designed for small businesses and creators looking to engage their audience and boost their brand visibility. 🚀 Get a custom content strategy, tailored short-form video scripts, and fully edited videos to transform your online presence! 💼✨ DM us to schedule your consultation today! #SocialMediaGrowth #ContentCreation",
+        "website_description": "Unlock the potential of your social media with our **30-Day Social Media Growth Package**. Tailored specifically for small businesses and creators, this package includes a custom content strategy, engaging video scripts, and professionally edited short-form videos. Over the course of 30 days, enhance your audience engagement and increase brand visibility with our expert guidance and support.",
+        "outreach_template": "Subject: Let's Boost Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! As a small business owner/content creator, you understand the importance of a strong social media presence. We’re excited to introduce our **30-Day Social Media Growth Package**, a solution tailored to help businesses like yours grow their audience and enhance brand visibility through engaging content and short-form video strategies.\n\nIf you’re interested, I’d be happy to schedule a consultation to discuss how we can tailor our services to meet your needs. \n\nThank you, and if this doesn’t resonate with you, please feel free to let me know, and I’ll be happy to remove you from my outreach list.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What social media platforms are you currently using to promote your business?",
+          "What specific goals do you have for your social media presence in the next 30 days?",
+          "What challenges are you facing in creating engaging content?",
+          "Have you previously used any content strategies or video services? If so, what worked and what didn’t?",
+          "How do you currently measure success on your social media platforms?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day Social Media Growth Package",
+          "Detailed Deliverables",
+          "Timeline for Execution",
+          "Investment & Pricing",
+          "Next Steps & Call to Action",
+          "Q&A Section"
+        ],
+        "call_to_action": "Ready to enhance your social media presence? Contact us today to get started!",
+        "payment_template": "Subject: Payment Confirmation\n\nHi [Name],\n\nThank you for considering our services! To proceed, please confirm the payment arrangements. Once we have your confirmation, we can kick off the onboarding process. \n\nPlease let me know if you have any questions or need further information.\n\nLooking forward to hearing from you!\n[Your Name]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
