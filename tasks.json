@@ -48993,6 +48993,62 @@
         "payment_template": "Subject: Your Order Details\n\nHi [Recipient's Name],\n\nThank you for your interest in our Short-Form Video Content Package! I wanted to confirm the details of your order. Once you’re ready to proceed, please let us know how you would like to handle payment.\n\nFeel free to reach out if you have any questions before moving forward. We’re excited to work with you!\n\nBest,  \n[Your Name]  \nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797382696645",
+      "created_at": "2026-12-16T00:58:16.646189+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day TikTok Video Content Package",
+        "target_customer": "Small businesses or creators looking to enhance their TikTok presence",
+        "customer_problem": "Struggling to create engaging and consistent TikTok content that resonates with their target audience.",
+        "solution": "A 30-day content package that provides engaging TikTok video scripts and content ideas tailored to the customer's brand, helping them to maintain a consistent posting schedule.",
+        "deliverables": [
+          "30 short-form video scripts (up to 60 seconds each)",
+          "Content calendar with posting schedule",
+          "Tips for filming and editing",
+          "Branded hashtags and keywords for better reach"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your TikTok engagement and visibility with a month-long, ready-to-use content plan designed just for your brand.",
+        "sales_angle": "Unlock the potential of TikTok for your business without the stress of brainstorming daily content.",
+        "organic_discovery_methods": [
+          "Social media ads",
+          "Networking in creator communities",
+          "Cross-promotion on Instagram and YouTube"
+        ],
+        "qualification_criteria": [
+          "Must have a TikTok account with existing content",
+          "Willingness to engage and promote their brand on TikTok"
+        ],
+        "next_action": "Email luna.digital.operations@gmail.com to discuss your brand and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your TikTok game? Our 30-Day TikTok Video Content Package is designed for small businesses and creators looking to engage their audience effortlessly! Get 30 tailored video scripts, a content calendar, filming tips, and more for just $299! Let's enhance your TikTok presence together! 🌟 #TikTokMarketing #ContentCreation #SmallBusiness #InfiniteSauce",
+        "website_description": "Transform your TikTok presence with our 30-Day TikTok Video Content Package! Perfect for small businesses and creators, this package includes 30 engaging video scripts, a content calendar, filming and editing tips, plus branded hashtags and keywords. For just $299, unlock a month of strategic content designed to boost your engagement and visibility. Get your brand noticed on TikTok without the stress!",
+        "outreach_template": "Subject: Enhance Your TikTok Presence!\n\nHi [Recipient's Name],\n\nI hope this message finds you well. I wanted to share an exciting opportunity to boost your TikTok engagement through our 30-Day TikTok Video Content Package tailored specifically for small businesses and creators like yourself.\n\nWith engaging video scripts, a content calendar, and helpful tips, this package can make your TikTok experience more seamless and effective. \n\nIf this sounds interesting, I’d love to discuss how we can help your brand thrive on TikTok. \n\nPlease let me know if you’re open to chatting!\n\nBest regards,\n[Luna’s Name]  \nInfinite Sauce  \n[Contact Information]\n\nIf you're not interested, just let me know, and I won’t reach out again.",
+        "discovery_questions": [
+          "What type of content have you previously shared on TikTok?",
+          "Who is your target audience on TikTok?",
+          "What are your main objectives for your TikTok presence?",
+          "Have you worked with content creators or marketing packages before?",
+          "What challenges do you face in maintaining regular TikTok posts?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the 30-Day TikTok Video Content Package",
+          "Deliverables and Value Proposition",
+          "Estimated Timeline & Pricing",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Email us at luna.digital.operations@gmail.com to start your TikTok journey today!",
+        "payment_template": "Subject: Payment Details for Your TikTok Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day TikTok Video Content Package! To proceed, we would like to discuss the payment details at your convenience. \n\nPlease let us know a suitable time for you, and we will provide the next steps. \n\nLooking forward to supporting your TikTok growth!\n\nBest regards,\n[Luna’s Name]  \nInfinite Sauce  \n[Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
