@@ -49049,6 +49049,63 @@
         "payment_template": "Subject: Payment Details for Your TikTok Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day TikTok Video Content Package! To proceed, we would like to discuss the payment details at your convenience. \n\nPlease let us know a suitable time for you, and we will provide the next steps. \n\nLooking forward to supporting your TikTok growth!\n\nBest regards,\n[Luna’s Name]  \nInfinite Sauce  \n[Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797423268137",
+      "created_at": "2026-12-16T12:14:28.138261+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Video Content Package",
+        "target_customer": "Small business owners and creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging video content consistently for social media platforms",
+        "solution": "A tailored 30-day video content strategy that provides short-form video scripts, editing tips, and posting schedules",
+        "deliverables": [
+          "30 custom short-form video scripts (1 per day)",
+          "Content calendar with suggested posting times",
+          "Tips on how to film and edit video content effectively",
+          "Two 30-minute consultation calls to refine content strategy"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Boost your social media engagement and follower growth with a structured content plan optimized for your audience.",
+        "sales_angle": "Unlock the power of video marketing to differentiate your brand and connect authentically with your audience.",
+        "organic_discovery_methods": [
+          "Social media posting",
+          "Word-of-mouth referrals",
+          "Networking in online business communities"
+        ],
+        "qualification_criteria": [
+          "Must have basic smartphone or camera for content creation",
+          "Active on at least one major social media platform"
+        ],
+        "next_action": "Contact Luna at luna.digital.operations@gmail.com to schedule a discovery call."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our 30-Day Social Media Video Content Package! If you're a small business owner or creator struggling to make engaging video content, we've got you covered. With 30 tailored video scripts, a content calendar, and 2 consulting calls, you can easily connect with your audience. Let's unlock the power of video marketing together! 📈✨ #VideoMarketing #SocialMedia #BusinessGrowth",
+        "website_description": "Struggling to keep up with your social media video content? Our 30-Day Social Media Video Content Package is the solution you need! Designed for small business owners and creators, this package includes 30 custom short-form video scripts, a detailed content calendar, essential filming and editing tips, and two consultation calls to fine-tune your strategy. Boost your engagement and follower growth with a structured plan optimized for your audience! All for just $299.",
+        "outreach_template": "Subject: Let's Talk About Enhancing Your Social Media Presence!\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our 30-Day Social Media Video Content Package, designed specifically for small business owners like you who are looking to elevate their online presence and connect more authentically with their audience.\n\nIf you're interested in learning more or discussing how we can help you create engaging video content consistently, please let me know. I'm happy to schedule a time that works for you.\n\nThank you for your time, and if this isn't something you're interested in, just let me know, and I’ll ensure you don’t receive further messages.\n\nBest,  \nLuna\nluna.digital.operations@gmail.com",
+        "discovery_questions": [
+          "What are your main goals for your social media presence?",
+          "Which social media platforms do you currently use?",
+          "What type of content resonates most with your audience?",
+          "Have you previously used video content in your marketing? If so, what was your experience?",
+          "What challenges do you face when it comes to creating and posting video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day Social Media Video Content Package",
+          "Target Audience and Problem Statement",
+          "Solution and Deliverables",
+          "Value Proposition",
+          "Pricing Details",
+          "Next Steps",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Ready to boost your social media engagement? Contact Luna today at luna.digital.operations@gmail.com to schedule your discovery call!",
+        "payment_template": "Subject: Payment for Your 30-Day Package\n\nHi [Name],\n\nThank you for choosing the 30-Day Social Media Video Content Package! To move forward, please confirm how you would like to proceed with the payment process. If you have any questions or need assistance, feel free to reach out.\n\nI look forward to working together!\n\nBest,  \nLuna\nluna.digital.operations@gmail.com",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
