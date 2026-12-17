@@ -49333,6 +49333,63 @@
         "payment_template": "Subject: Payment Details for Your Package\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Growth Package! When you're ready to proceed, please let me know, and I will provide you with the payment details.\n\nFeel free to reach out with any questions you may have.\n\nBest,\n[Your Name]\n[Your Position] at Infinite Sauce\n",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797541242109",
+      "created_at": "2026-12-17T21:00:42.109086+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Growth Package",
+        "target_customer": "Small businesses or content creators in need of social media engagement",
+        "customer_problem": "Struggling to create consistent, engaging content for social media platforms, leading to low engagement and follower growth.",
+        "solution": "A tailored content strategy and execution plan that includes short-form video scripts for TikTok, Instagram Reels, and YouTube Shorts to enhance social media presence.",
+        "deliverables": [
+          "Content strategy outline (PDF)",
+          "3 short-form video scripts (one for each platform)",
+          "3 custom captions for posts",
+          "Guidelines for posting frequency and best practices"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your social media engagement with expertly crafted content that resonates with your audience.",
+        "sales_angle": "Transform your social media presence with unique content tailored to your brand, paving the way for organic audience growth.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Referrals",
+          "Online forums and communities"
+        ],
+        "qualification_criteria": [
+          "Business or creator with existing social media profiles",
+          "Willingness to invest in content marketing",
+          "Desire to grow engagement and audience"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your specific needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Our Social Media Growth Package is designed specifically for small businesses and content creators struggling with consistent engagement. 🌟 Get tailored video scripts and a solid content strategy to boost your presence! DM us to learn more! 📩 #SocialMediaGrowth #ContentCreators #Engagement",
+        "website_description": "Transform your social media presence with our Social Media Growth Package! Designed for small businesses and content creators, this package offers tailored content strategies and expert guidance to enhance engagement and follower growth. Get started today for just $150 and watch your online presence flourish!",
+        "outreach_template": "Subject: Elevate Your Social Media Engagement \n\nHi [Name], \n\nI hope this message finds you well! I'm reaching out to share an opportunity that could help elevate your social media presence. Our Social Media Growth Package is tailored for small businesses and content creators like yourself, providing a focused strategy to enhance engagement and attract followers. \n\nIf you're interested in learning more, I would love to discuss your specific needs! \n\nBest, \n[Your Name] \n[Your Position] \nInfinite Sauce \n\nP.S. If you prefer not to receive messages like this in the future, just let me know!",
+        "discovery_questions": [
+          "What specific goals do you have for your social media presence?",
+          "Which platforms are you currently using to reach your audience?",
+          "What type of content has resonated most with your audience in the past?",
+          "How often do you currently post on your social media profiles?",
+          "What challenges are you facing in creating engaging content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Client Needs Assessment",
+          "Proposed Content Strategy",
+          "Deliverables Breakdown",
+          "Timeline",
+          "Pricing",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Contact us today via email or WhatsApp to discuss how we can tailor our services to meet your social media needs!",
+        "payment_template": "Subject: Payment Information \n\nHi [Name], \n\nThank you for your interest in our Social Media Growth Package! To proceed, please let us know your preferred payment method and we'll provide the details for completing the transaction. \n\nLooking forward to working together! \n\nBest, \n[Your Name] \n[Your Position] \nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
