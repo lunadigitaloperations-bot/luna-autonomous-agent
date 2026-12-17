@@ -49277,6 +49277,62 @@
         "payment_template": "Subject: Payment Information for Your TikTok Package\n\nHi [Name],\n\nThank you for choosing our 30-Day TikTok Content Burst Package! To proceed, please let us know how you would like to handle the payment process. We can provide options to make it as smooth as possible for you. If you have any questions or need assistance, just let us know. \n\nLooking forward to working together! If this isn’t the right time for you, please feel free to opt-out.\n\nBest,\nLuna",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797524552271",
+      "created_at": "2026-12-17T16:22:32.272277+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Growth Package",
+        "target_customer": "Small local businesses looking to increase their online presence",
+        "customer_problem": "Struggling to create engaging content that captures attention on social media platforms and grows their audience.",
+        "solution": "Provide tailored short-form video scripts and content strategy to enhance their brand's visibility and engagement on platforms like TikTok and Instagram.",
+        "deliverables": [
+          "3 customized short-form video scripts per month",
+          "Content strategy document outlining posting schedule and engagement tips",
+          "1 personalized branding guidelines document"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Stand out in a crowded market with engaging content tailored specifically to your brand, helping you attract and retain customers.",
+        "sales_angle": "Enhance your social media presence without the hassle of figuring out what to post. Focus on your business while we create content that resonates.",
+        "organic_discovery_methods": [
+          "Social media ads",
+          "Word of mouth",
+          "Networking within local business groups"
+        ],
+        "qualification_criteria": [
+          "Must have a basic understanding of social media platforms",
+          "Commitment to implementing the provided content strategy"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a free consultation and discuss your specific needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Attention Small Business Owners! Struggling to capture attention on social media? Our Social Media Growth Package is here to help! Get tailored video scripts, a strategic content plan, and branding guidelines to boost your online presence. 🛠️✨ Message us to schedule a free consultation and make your brand stand out! #SocialMediaGrowth #SmallBusinessSupport #InfiniteSauce",
+        "website_description": "Transform your social media presence with our Social Media Growth Package! Designed for small local businesses, this service offers a comprehensive approach to enhancing your online visibility. Receive three tailored short-form video scripts each month, an actionable content strategy, and personalized branding guidelines. Let us handle the content creation while you focus on what you do best—running your business!",
+        "outreach_template": "Subject: Let's Elevate Your Social Media Game!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Social Media Growth Package, designed to help local businesses like yours create engaging content that grabs attention and engages audiences.\n\nWould you be open to discussing this further? We’d love to schedule a free consultation to explore how we can support your social media efforts and help you grow your online presence.\n\nThank you for your time, and if you’d prefer not to hear from us, just let us know!\n\nBest regards,\n[Your Name]\n[Your Position] at Infinite Sauce\n",
+        "discovery_questions": [
+          "What social media platforms are you currently using for your business?",
+          "What challenges are you facing with your current social media content?",
+          "What goals do you have for your social media presence in the next 3-6 months?",
+          "Have you tried any specific strategies to engage your audience on social media?",
+          "How comfortable are you with implementing a content strategy?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer Challenges",
+          "Proposed Solution: Social Media Growth Package",
+          "Deliverables",
+          "Timeline and Estimated Delivery",
+          "Investment Details",
+          "Next Steps",
+          "Closing Remarks"
+        ],
+        "call_to_action": "Ready to take your social media to the next level? Contact us today to schedule your FREE consultation!",
+        "payment_template": "Subject: Payment Details for Your Package\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Growth Package! When you're ready to proceed, please let me know, and I will provide you with the payment details.\n\nFeel free to reach out with any questions you may have.\n\nBest,\n[Your Name]\n[Your Position] at Infinite Sauce\n",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
