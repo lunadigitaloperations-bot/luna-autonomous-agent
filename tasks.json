@@ -49220,6 +49220,63 @@
         "payment_template": "Subject: Next Steps for Your Social Media Boost Package\n\nHi [Name],\n\nThank you for your interest in our Social Media Video Boost Package! Once we finalize the details, we'll discuss the payment process to get started on enhancing your social media presence.\n\nPlease let me know if you have any questions or if there's anything else you need. I'm here to help!\n\nBest,  \n[Your Name]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797499781965",
+      "created_at": "2026-12-17T09:29:41.965942+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day TikTok Content Burst Package",
+        "target_customer": "Small business owners and individual creators looking to enhance their TikTok presence.",
+        "customer_problem": "Struggling to create engaging TikTok content consistently, leading to low visibility and engagement on the platform.",
+        "solution": "A tailored content strategy and creation service that provides 30 unique TikTok video scripts designed to increase engagement and build a follower base.",
+        "deliverables": [
+          "30 custom TikTok video scripts (1 month's worth of content)",
+          "An actionable content calendar outlining posting schedule",
+          "Two rounds of feedback on the scripts",
+          "Tips for shooting and editing TikTok videos"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Consistent, engaging video content that resonates with your audience, crafted specifically for TikTok.",
+        "sales_angle": "Kickstart your TikTok growth with professionally-crafted content that reflects your brand's voice and attracts followers.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Email newsletter promotions",
+          "Word of mouth"
+        ],
+        "qualification_criteria": [
+          "Must have an existing TikTok account",
+          "Open to creative collaboration and feedback"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to get started on your TikTok content journey."
+      },
+      "sales_assets": {
+        "social_post": "🌟 Ready to elevate your TikTok game? Introducing our 30-Day TikTok Content Burst Package! 🚀 Get 30 custom video scripts tailored to your brand, an actionable content calendar, and tips for shooting & editing. Perfect for small business owners and creators looking to boost engagement! DM us to learn more! #TikTokGrowth #ContentCreation",
+        "website_description": "Unlock your TikTok potential with our 30-Day TikTok Content Burst Package! Designed specifically for small business owners and individual creators, this service offers 30 unique video scripts, a detailed content calendar, and expert tips to help you engage with your audience and grow your follower base. Start building your TikTok presence today!",
+        "outreach_template": "Subject: Enhance Your TikTok Presence\n\nHi [Name],\n\nI hope this message finds you well! My name is Luna, and I'm reaching out because we have a fantastic offering that could elevate your TikTok engagement. Our 30-Day TikTok Content Burst Package includes 30 tailored video scripts, a posting schedule, and essential tips for shooting. It’s perfect for those looking to enhance their content strategy. \n\nIf you’re interested, I’d love to discuss it further! Feel free to reply to this email or opt-out if you’re not interested.\n\nBest regards,\nLuna\nluna.digital.operations@gmail.com",
+        "discovery_questions": [
+          "What challenges are you currently facing in creating TikTok content?",
+          "What kind of engagement do you hope to achieve on TikTok?",
+          "How often do you currently post on TikTok?",
+          "What is the target audience you're aiming to reach on TikTok?",
+          "Are there any specific themes or topics you would like to focus on in your video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Current TikTok Strategy",
+          "Overview of the 30-Day TikTok Content Burst Package",
+          "Deliverables Explained",
+          "Timeline and Next Steps",
+          "Investment Details",
+          "Q&A",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Ready to kickstart your TikTok journey? Contact us at luna.digital.operations@gmail.com to get started!",
+        "payment_template": "Subject: Payment Information for Your TikTok Package\n\nHi [Name],\n\nThank you for choosing our 30-Day TikTok Content Burst Package! To proceed, please let us know how you would like to handle the payment process. We can provide options to make it as smooth as possible for you. If you have any questions or need assistance, just let us know. \n\nLooking forward to working together! If this isn’t the right time for you, please feel free to opt-out.\n\nBest,\nLuna",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
