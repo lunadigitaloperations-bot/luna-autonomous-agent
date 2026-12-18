@@ -49615,6 +49615,63 @@
         "payment_template": "Subject: Payment Information\n\nHi [Recipient's Name],\n\nWe’re excited to move forward with your order for the Social Media Content Boost Package! \n\nCould you please confirm your details so we can provide you with the next steps for processing payment? \n\nThank you, and let us know if you have any questions!\n\nBest,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797636492781",
+      "created_at": "2026-12-18T23:28:12.781557+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Package",
+        "target_customer": "Small businesses or creators looking to boost their online presence",
+        "customer_problem": "Struggling to create consistent and engaging video content for social media platforms",
+        "solution": "A tailored content package that includes short-form video scripts and editing for TikTok, Instagram Reels, and YouTube Shorts to help maintain a consistent posting schedule.",
+        "deliverables": [
+          "5 video scripts (15-60 seconds each)",
+          "5 edited video clips ready for upload",
+          "2 engaging captions for each video",
+          "Content strategy guide for best posting practices"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Save time and enhance your brand's digital presence with professionally crafted video content tailored to your audience.",
+        "sales_angle": "Get a complete content solution designed to engage your followers and increase visibility on social media.",
+        "organic_discovery_methods": [
+          "Social media advertising",
+          "Influencer collaborations",
+          "Content marketing"
+        ],
+        "qualification_criteria": [
+          "Business or creator must have an active social media presence",
+          "Willingness to engage with proposed content strategy"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and discuss your specific content needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our Social Media Content Package! 🎥✨ Tired of struggling to create engaging video content? We’ve got you covered! Get 5 tailored video scripts, edited clips, engaging captions, and a content strategy guide—all designed to keep your content fresh and consistent. Ready to shine on social media? Let’s chat! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Boost your brand’s visibility with our Social Media Content Package! Tailored for small businesses and creators, this package includes 5 short-form video scripts, professionally edited clips for TikTok, Instagram Reels, and YouTube Shorts, plus engaging captions and a content strategy guide. Save time while reaching your audience effortlessly! Delivered in 10 days for just $300.",
+        "outreach_template": "Subject: Let's Transform Your Social Media! \n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out as I've noticed your impressive work in [specific area]. We understand the challenges of creating consistent and engaging video content, which is why we are offering a Social Media Content Package tailored specifically for businesses like yours.\n\nWould you be open to discussing your content needs? I’d love to schedule a consultation and explore how we can assist you.\n\nBest regards,\n[Your Name]  \n[Your Position]  \nInfinite Sauce  \n[Your Contact Information]  \n**Opt-out: If you prefer not to receive future communications, please let me know.**",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media content?",
+          "Who is your target audience, and what types of video content do they engage with most?",
+          "How often would you like to post new video content on your platforms?",
+          "What platforms do you prioritize for your business (e.g., TikTok, Instagram, YouTube)?",
+          "Are there any specific themes or messages you'd like to convey through your video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Your Current Needs",
+          "Challenges in Content Creation",
+          "Proposed Solution: Social Media Content Package",
+          "Deliverables Breakdown",
+          "Timeline and Pricing",
+          "Next Steps",
+          "Q&A Section"
+        ],
+        "call_to_action": "Ready to enhance your digital presence? Contact us today to schedule your consultation!",
+        "payment_template": "Subject: Next Steps for Your Social Media Content Package \n\nHi [Name],\n\nThank you for your interest in our Social Media Content Package! To move forward, we can discuss the payment details at your convenience. Please let me know your preferred method, and we can finalize everything.\n\nLooking forward to your response!  \nBest,  \n[Your Name]  \n[Your Position]  \nInfinite Sauce  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
