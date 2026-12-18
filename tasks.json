@@ -49390,6 +49390,62 @@
         "payment_template": "Subject: Payment Information \n\nHi [Name], \n\nThank you for your interest in our Social Media Growth Package! To proceed, please let us know your preferred payment method and we'll provide the details for completing the transaction. \n\nLooking forward to working together! \n\nBest, \n[Your Name] \n[Your Position] \nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797556712903",
+      "created_at": "2026-12-18T01:18:32.903929+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Boost Package",
+        "target_customer": "Small businesses and content creators looking to enhance their online presence.",
+        "customer_problem": "Struggling to create engaging social media video content that captures attention and drives engagement.",
+        "solution": "A comprehensive package that provides tailored short-form video scripts and content ideas specifically designed for TikTok, Instagram Reels, or YouTube Shorts.",
+        "deliverables": [
+          "Three personalized short-form video scripts (up to 60 seconds each)",
+          "Three content ideas with guidance on filming and editing",
+          "Five catchy captions tailored to your brand style",
+          "Follow-up consultation (30 minutes) to refine content strategy"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Professional, engaging video content that resonates with your audience and boosts your social media activity without requiring advanced video skills.",
+        "sales_angle": "Revitalize your social media presence with tailored short-form video content that engages and inspires your audience.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word-of-mouth referrals",
+          "Business networking groups"
+        ],
+        "qualification_criteria": [
+          "Must have a social media presence",
+          "Open to incorporating video content into their strategy"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Boost your social media game with our Social Media Video Boost Package! 🎥 Whether you're a small business or a content creator, we provide personalized video scripts and ideas to enhance your online presence. Don't miss out—let's revitalize your content strategy today! #VideoMarketing #SocialMediaGrowth #ContentCreation",
+        "website_description": "Transform your social media presence with our Social Media Video Boost Package! Tailored for small businesses and content creators, this comprehensive package offers personalized short-form video scripts, creative filming ideas, and catchy captions that resonate with your audience. Elevate your engagement without advanced video skills. Start today!",
+        "outreach_template": "Subject: Let's Elevate Your Social Media Content!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I'm reaching out to share an exciting opportunity tailored for small businesses and content creators like yourself. Our Social Media Video Boost Package enhances your online presence with personalized video scripts, content ideas, and catchy captions.\n\nIf you're open to incorporating engaging video content into your strategy, I’d love to discuss how we can help. Please feel free to reach out!\n\nBest,\n[Your Name]  \n[Your Position]  \n[Your Contact Information]\n\nP.S. If you prefer not to receive messages like this, just let me know!",
+        "discovery_questions": [
+          "What social media platforms are you currently active on?",
+          "What types of video content have you tried or considered in the past?",
+          "How do you measure engagement and success with your current content?",
+          "What challenges have you faced in creating video content?",
+          "What is your primary goal for enhancing your social media presence?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Client's Needs",
+          "Proposed Solution: Social Media Video Boost Package",
+          "Deliverables Description",
+          "Pricing and Payment Terms",
+          "Timeline for Delivery",
+          "Conclusion and Next Steps"
+        ],
+        "call_to_action": "Ready to enhance your social media presence? Contact us today via email or WhatsApp to schedule your consultation!",
+        "payment_template": "Subject: Follow-Up on Our Recent Discussion\n\nHi [Recipient's Name],\n\nThank you for considering our Social Media Video Boost Package! I wanted to touch base to discuss the next steps regarding the package details and arrange payment options at your convenience. Please let me know a time that works for you!\n\nLooking forward to hearing from you.\n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
