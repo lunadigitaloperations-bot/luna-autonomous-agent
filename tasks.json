@@ -49914,6 +49914,62 @@
         "payment_template": "Dear [Recipient's Name],\n\nThank you for considering our Social Media Boost Package. Once you're ready to proceed, we'll provide you with payment details to finalize your order. \n\nLooking forward to working together!\n\nBest,\n[Your Name]\n[Your Position]\n\nIf you'd like to opt out of further messages, please let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797720766072",
+      "created_at": "2026-12-19T22:52:46.072628+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Video Content Package for Small Businesses",
+        "target_customer": "Small business owners and creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging video content that captures audience attention and drives interaction",
+        "solution": "A tailored package that provides high-quality short-form video scripts and content strategy to elevate social media engagement",
+        "deliverables": [
+          "Three original short-form video scripts optimized for TikTok, Instagram Reels, or YouTube Shorts",
+          "Content calendar for consistent posting",
+          "Customized captions for each video",
+          "One 30-minute strategy call to discuss content vision and goals"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 7,
+        "value_proposition": "High-impact video content designed to boost engagement and build a loyal audience base",
+        "sales_angle": "Transform your social media presence with engaging video content that connects with your audience and showcases your brand",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word of mouth",
+          "Online community forums"
+        ],
+        "qualification_criteria": [
+          "Must have an existing social media presence",
+          "Willingness to collaborate and provide feedback"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to schedule a consultation"
+      },
+      "sales_assets": {
+        "social_post": "🌟 Small Business Owners & Creators! 🌟 Are you struggling to capture your audience's attention with video? 📹 We have the perfect solution for you! Our Engaging Video Content Package offers original short-form video scripts tailored for TikTok, Instagram Reels, and YouTube Shorts. 📅 Plus, enjoy a content calendar and a 30-minute strategy call to elevate your social media presence! Transform your engagement today for just $299! ✨ DM us to learn more! #SmallBusiness #VideoMarketing #EngagementBoost",
+        "website_description": "Elevate your online presence with our Engaging Video Content Package designed specifically for small business owners and creators. This tailored package includes three high-quality short-form video scripts optimized for TikTok, Instagram Reels, or YouTube Shorts, a content calendar for consistent posting, customized captions, and a 30-minute strategy call to discuss your content vision. Transform how you connect with your audience for just $299!",
+        "outreach_template": "Subject: Let's Elevate Your Video Content! \n\nHi [Recipient's Name],\n\nI hope this message finds you well. I'm reaching out to share an exciting opportunity that can help enhance your online presence through engaging video content. Our Engaging Video Content Package is tailored for small business owners like you, providing high-quality video scripts and strategic insights designed to boost your social media engagement.\n\nWould you be open to discussing how our package can align with your goals? Please let me know your availability, and I’d be happy to set up a time.\n\nIf you're not interested at this time, please feel free to let me know, and I won’t reach out again.\n\nBest regards,\n[Luna]",
+        "discovery_questions": [
+          "What platforms are you currently using to promote your business?",
+          "What type of video content have you experimented with in the past?",
+          "What specific goals do you want to achieve with your video content?",
+          "How often do you currently post on social media?",
+          "What challenges do you face when creating video content?"
+        ],
+        "proposal_outline": [
+          "Introduction and Overview",
+          "Understanding Your Current Video Strategy",
+          "Tailored Video Content Package Details",
+          "Deliverables: Scripts, Calendar, Captions, Strategy Call",
+          "Pricing and Payment Terms",
+          "Next Steps and Timeline",
+          "Q&A Section"
+        ],
+        "call_to_action": "Ready to transform your social media presence? Contact us today to schedule your consultation!",
+        "payment_template": "Subject: Payment Details for Your Engagement \n\nHi [Recipient's Name],\n\nThank you for choosing our Engaging Video Content Package! We’re excited to get started on enhancing your content. Once you're ready, please let us know, and we can discuss the payment methods available.\n\nLooking forward to hearing from you soon! \n\nBest, \n[Luna]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
