@@ -49784,6 +49784,63 @@
         "payment_template": "Subject: Payment for TikTok Content Creation Package\n\nDear [Recipient's Name],\n\nThank you for choosing our TikTok Content Creation Package! To proceed, we kindly ask you to confirm the payment details at your earliest convenience. \n\nIf you have any questions or need further assistance, please feel free to reach out. \n\nBest regards,\n[Your Name]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797695089770",
+      "created_at": "2026-12-19T15:44:49.770536+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Kickstart Package",
+        "target_customer": "Small businesses and content creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging content consistently for social media platforms, leading to low visibility and engagement.",
+        "solution": "A tailored content creation package that provides short-form videos and captions designed specifically for TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "3 custom short-form video scripts",
+          "3 short-form videos optimized for TikTok, Instagram Reels, and YouTube Shorts",
+          "3 engaging captions to accompany the videos",
+          "A content strategy outline for two weeks"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Kickstart your social media presence with engaging and visually appealing content that resonates with your audience, all crafted remotely to fit your unique brand voice.",
+        "sales_angle": "Enhancing your social media engagement without the stress of content creation—focus on your business while we handle the creative side.",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word of mouth",
+          "Online business communities"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Open to working collaboratively on content ideas",
+          "Willingness to invest in content creation"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to discuss your content needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🌟 Ready to elevate your social media game? 🚀 Introducing our *Social Media Content Kickstart Package*! 🎥📱 Get tailored short-form videos and captions designed to boost your visibility and engagement on platforms like TikTok, Instagram Reels, and YouTube Shorts! For just $299, let's create content that resonates with your audience. DM us to kickstart your journey! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Transform your social media presence with our *Social Media Content Kickstart Package*! Designed for small businesses and content creators, this package provides you with 3 custom short-form video scripts, 3 optimized videos for TikTok, Instagram Reels, and YouTube Shorts, along with 3 engaging captions and a strategic content outline for two weeks. All for only $299! Focus on your business while we handle the content creation.",
+        "outreach_template": "Subject: Let's Enhance Your Social Media Presence!  \nHi [Name],  \nI hope this message finds you well! My name is Luna, and I'm reaching out to share an exciting opportunity tailored for small businesses like yours. If you've been struggling to create engaging content consistently for your social media platforms, our *Social Media Content Kickstart Package* might be just what you need.  \nCurious? I'd love to discuss how we can collaborate to elevate your social media engagement. Please feel free to reach out if you'd like to chat or if you prefer not to receive further messages!  \nBest regards,  \nLuna  \n[luna.digital.operations@gmail.com]",
+        "discovery_questions": [
+          "What are your current challenges with social media content creation?",
+          "Which platforms are you focusing on for your business?",
+          "How do you currently measure engagement and success on your social channels?",
+          "What type of content has resonated with your audience in the past?",
+          "Are there specific themes or messages you'd like to convey through your content?"
+        ],
+        "proposal_outline": [
+          "1. Introduction",
+          "2. Understanding Your Needs",
+          "3. Overview of the Social Media Content Kickstart Package",
+          "4. Deliverables",
+          "5. Timeline and Pricing",
+          "6. Next Steps",
+          "7. Questions & Answers"
+        ],
+        "call_to_action": "Ready to kickstart your social media presence? Contact us at luna.digital.operations@gmail.com!",
+        "payment_template": "Subject: Payment Information for Your Order  \nHi [Name],  \nThank you for your interest in our *Social Media Content Kickstart Package*! To proceed, we just need to discuss the payment process with you. Please let me know your preferred method of payment, and I can guide you through the next steps. If you have any questions, I’m here to help! Also, feel free to opt out of further communications if you prefer.  \nBest,  \nLuna  \n[luna.digital.operations@gmail.com]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
