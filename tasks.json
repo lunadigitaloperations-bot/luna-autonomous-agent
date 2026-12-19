@@ -49672,6 +49672,62 @@
         "payment_template": "Subject: Next Steps for Your Social Media Content Package \n\nHi [Name],\n\nThank you for your interest in our Social Media Content Package! To move forward, we can discuss the payment details at your convenience. Please let me know your preferred method, and we can finalize everything.\n\nLooking forward to your response!  \nBest,  \n[Your Name]  \n[Your Position]  \nInfinite Sauce  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797655283114",
+      "created_at": "2026-12-19T04:41:23.114289+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Mini-Boost Package",
+        "target_customer": "Small business owners and creators looking to increase engagement on social media platforms.",
+        "customer_problem": "Struggling to create engaging content consistently that captures the attention of their audience.",
+        "solution": "A tailored content strategy with three short-form video scripts designed for TikTok, Instagram Reels, or YouTube Shorts, along with personalized captions and hashtags to enhance visibility.",
+        "deliverables": [
+          "Three short-form video scripts (15-30 seconds each)",
+          "Three engaging captions tailored to the business/creator's brand voice",
+          "Curated hashtag suggestions for each video"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your social media engagement with tailored, high-impact video content that resonates with your target audience.",
+        "sales_angle": "Unlock the potential of your social media with engaging, customized content without the need for extensive production resources.",
+        "organic_discovery_methods": [
+          "Word of mouth",
+          "Social media posts",
+          "Networking in local business communities"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Open to creative collaboration",
+          "Willing to provide brand guidelines and target audience insights"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your social media game with our Social Media Mini-Boost Package! 🌟 Get three tailored short-form video scripts, catchy captions, and curated hashtags to engage your audience like never before! Perfect for small business owners and creators ready to shine! 💡✨ DM us to learn more! #SocialMedia #ContentCreation #EngagementBoost",
+        "website_description": "Struggling to create engaging social media content? Our Social Media Mini-Boost Package is designed for small business owners and creators like you! For just $150, receive three customized short-form video scripts, personalized captions, and expert-curated hashtags, all delivered in just 7 days. Boost your social media engagement effortlessly and connect with your audience. Start your journey to higher visibility today!",
+        "outreach_template": "Subject: Let's Boost Your Social Media Engagement!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to introduce you to our Social Media Mini-Boost Package, specifically designed for small business owners and creators looking to enhance their social media presence. \n\nThis package includes tailored video scripts, engaging captions, and curated hashtags—all crafted to resonate with your audience. It could be a great fit for your brand! \n\nIf you’re interested, I would love to chat about how we can help you achieve your social media goals. \n\nLooking forward to your thoughts! \n\nBest, \n[Your Name] \n[Your Contact Information]\n\nP.S. If this isn’t of interest, feel free to let me know, and I’ll make sure not to reach out again.",
+        "discovery_questions": [
+          "What are your current goals for engaging your audience on social media?",
+          "Which platforms do you primarily use to connect with your audience?",
+          "Can you describe your brand voice and style preference?",
+          "What types of content have you found to be most engaging for your audience in the past?",
+          "Are there specific themes or topics you’d like to explore in your video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the customer's challenges",
+          "Explanation of the Social Media Mini-Boost Package",
+          "Detailed deliverables (short-form videos, captions, hashtags)",
+          "Timeline for delivery",
+          "Pricing information",
+          "Next steps and call to action"
+        ],
+        "call_to_action": "Ready to boost your social media engagement? Contact us today to get started!",
+        "payment_template": "Subject: Confirmation of Your Social Media Mini-Boost Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our Social Media Mini-Boost Package! To move forward, please let us know your preferred payment method.\n\nOnce we finalize the details, we can begin crafting your tailored content strategy. \n\nLooking forward to your response! \n\nBest, \n[Your Name] \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
