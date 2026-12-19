@@ -49728,6 +49728,62 @@
         "payment_template": "Subject: Confirmation of Your Social Media Mini-Boost Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our Social Media Mini-Boost Package! To move forward, please let us know your preferred payment method.\n\nOnce we finalize the details, we can begin crafting your tailored content strategy. \n\nLooking forward to your response! \n\nBest, \n[Your Name] \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797676358880",
+      "created_at": "2026-12-19T10:32:38.880925+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "TikTok Content Creation Package",
+        "target_customer": "Small businesses and content creators looking to enhance their TikTok presence.",
+        "customer_problem": "Struggling to create engaging short-form video content that resonates with the TikTok audience.",
+        "solution": "A dedicated service to create tailored TikTok video scripts and storyboards that are aligned with the brand’s messaging and target audience.",
+        "deliverables": [
+          "Three customized TikTok video scripts",
+          "Three corresponding storyboards with visual concepts",
+          "A list of suggested audio tracks and hashtags for each video"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Enhance your TikTok engagement with custom, creative content that captures your brand's voice without the hassle of planning and scripting.",
+        "sales_angle": "Focused on creative insights that attract views and followers, turning casual viewers into loyal customers.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Online portfolio or website showcase"
+        ],
+        "qualification_criteria": [
+          "Must provide a brief overview of the brand and target audience",
+          "Existing social media presence on TikTok or intent to start"
+        ],
+        "next_action": "Contact us through email or WhatsApp to schedule a consultation and discuss your unique needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your TikTok game with our TikTok Content Creation Package! 🌟 Tailored video scripts and storyboards designed to resonate with your audience. Get started today and watch your engagement soar! 📈 #TikTokMarketing #ContentCreation #SmallBusinessSupport",
+        "website_description": "Transform your TikTok presence with our TikTok Content Creation Package. Designed for small businesses and content creators, this service provides customized video scripts, storyboards, and recommended audio tracks to enhance your brand's messaging and engagement. Let us take the hassle out of content creation while you focus on your business!",
+        "outreach_template": "Subject: Enhance Your TikTok Presence\n\nDear [Recipient's Name],\n\nI hope this message finds you well. I wanted to share an opportunity that could help you enhance your TikTok presence through tailored video scripts and storyboards. This package is designed specifically for small businesses looking to engage their audience effectively.\n\nIf you're interested, I’d love to schedule a consultation to discuss your unique needs. \n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nP.S. If you're not interested, please let me know, and I won't reach out again.",
+        "discovery_questions": [
+          "Can you describe your brand and its core mission?",
+          "Who is your target audience on TikTok?",
+          "What kind of content have you found resonates most with your audience so far?",
+          "What specific goals do you wish to achieve with TikTok content?",
+          "Are you currently utilizing any specific hashtags or audio tracks in your TikTok videos?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of TikTok Content Creation Package",
+          "Description of Deliverables",
+          "Value Proposition",
+          "Pricing and Payment Terms",
+          "Delivery Timeline",
+          "Next Steps",
+          "Contact Information"
+        ],
+        "call_to_action": "Ready to boost your TikTok engagement? Contact us today to discuss your needs!",
+        "payment_template": "Subject: Payment for TikTok Content Creation Package\n\nDear [Recipient's Name],\n\nThank you for choosing our TikTok Content Creation Package! To proceed, we kindly ask you to confirm the payment details at your earliest convenience. \n\nIf you have any questions or need further assistance, please feel free to reach out. \n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
