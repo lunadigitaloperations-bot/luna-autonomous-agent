@@ -49970,6 +49970,65 @@
         "payment_template": "Subject: Payment Details for Your Engagement \n\nHi [Recipient's Name],\n\nThank you for choosing our Engaging Video Content Package! We’re excited to get started on enhancing your content. Once you're ready, please let us know, and we can discuss the payment methods available.\n\nLooking forward to hearing from you soon! \n\nBest, \n[Luna]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797731091962",
+      "created_at": "2026-12-20T01:44:51.962683+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day TikTok Growth Accelerator Package",
+        "target_customer": "Small businesses and individual creators looking to enhance their TikTok presence",
+        "customer_problem": "Lack of engaging content and strategy to attract followers and drive brand awareness on TikTok",
+        "solution": "A tailored content strategy and a series of engaging short-form video scripts designed for TikTok to maximize audience engagement and growth.",
+        "deliverables": [
+          "Initial consultation to understand business goals and target audience",
+          "Customized TikTok content strategy outline",
+          "Five engaging short-form video scripts (up to 60 seconds each)",
+          "Content posting schedule for one month",
+          "One feedback session to refine future content plans"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Boost your TikTok presence with tailored content that speaks directly to your audience's interests.",
+        "sales_angle": "Unlock the potential of TikTok to connect with new customers and grow your brand organically.",
+        "organic_discovery_methods": [
+          "Word of mouth",
+          "Social media marketing",
+          "Online community forums"
+        ],
+        "qualification_criteria": [
+          "Must have an existing TikTok account",
+          "Open to experimenting with new content styles"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule your initial consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to take your TikTok game to the next level? Our 30-Day TikTok Growth Accelerator Package is designed just for small businesses and creators like you! Get personalized content strategies, engaging video scripts, and a one-month posting schedule to help boost your brand organically. 🌟 Let’s unlock your TikTok potential! #TikTokGrowth #SmallBusiness #SocialMediaStrategy",
+        "website_description": "Transform your TikTok presence with our 30-Day TikTok Growth Accelerator Package! Designed for small businesses and individual creators, this package offers a customized content strategy, engaging video scripts, and a month-long content calendar. Discover how tailored content can enhance audience engagement and drive brand awareness. Get started today!",
+        "outreach_template": "Subject: Elevate Your TikTok Presence\n\nHi [Name],\n\nI hope this message finds you well. I wanted to introduce you to our 30-Day TikTok Growth Accelerator Package, tailored for small businesses and individual creators aiming to enhance their TikTok presence. This package includes personalized strategies and scripts to engage your audience and help you grow organically.\n\nWould you be available for a quick chat to discuss this further? \n\nIf this isn't of interest to you, no worries—just let me know, and I'll keep my distance.\n\nBest,\n[Your Name]",
+        "discovery_questions": [
+          "What are your current goals for your TikTok account?",
+          "Who is your target audience on TikTok?",
+          "What type of content have you posted previously, and what has worked well?",
+          "Are there any brands or creators on TikTok that inspire you?",
+          "How open are you to experimenting with different content styles on TikTok?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Client's Current TikTok Presence",
+          "Identification of Challenges",
+          "Proposed Solution: 30-Day TikTok Growth Accelerator Package",
+          "Deliverables",
+          "Timeline",
+          "Investment",
+          "Next Steps",
+          "Closing Remarks"
+        ],
+        "call_to_action": "Ready to boost your TikTok presence? Contact us now to schedule your initial consultation!",
+        "payment_template": "Subject: Payment Information for Your TikTok Growth Package\n\nHi [Name],\n\nThank you for your interest in our 30-Day TikTok Growth Accelerator Package! To proceed, please let me know your preferred payment method. I’ll provide you with the necessary details to complete the transaction. If you have any questions or need further information, feel free to reach out.\n\nLooking forward to hearing from you!\n\nBest,\n[Your Name]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
