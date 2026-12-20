@@ -50029,6 +50029,62 @@
         "payment_template": "Subject: Payment Information for Your TikTok Growth Package\n\nHi [Name],\n\nThank you for your interest in our 30-Day TikTok Growth Accelerator Package! To proceed, please let me know your preferred payment method. I’ll provide you with the necessary details to complete the transaction. If you have any questions or need further information, feel free to reach out.\n\nLooking forward to hearing from you!\n\nBest,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797752909210",
+      "created_at": "2026-12-20T07:48:29.210761+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Video Content Package",
+        "target_customer": "Small businesses and content creators looking to boost their social media presence",
+        "customer_problem": "Struggling to create engaging short-form video content that captures attention and drives interaction",
+        "solution": "A tailored package that delivers impactful short-form video scripts and editing guidance to enhance social media engagement",
+        "deliverables": [
+          "Three original short-form video scripts (15-60 seconds each)",
+          "One video editing guide tailored to platform of choice (TikTok, Instagram Reels, or YouTube Shorts)",
+          "One hour of consultation to brainstorm content ideas and strategies",
+          "Custom captions for each video"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Elevate your social media presence with professionally crafted video content designed to engage your audience and enhance brand visibility.",
+        "sales_angle": "Unlock your potential! Gain the skills and content needed to stand out in today’s social media landscape without the overwhelm.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Referrals from satisfied clients",
+          "Online content creation communities"
+        ],
+        "qualification_criteria": [
+          "Must have a basic understanding of social media platforms",
+          "Should be motivated to improve online engagement"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com or via WhatsApp at +14735341956 to get started on enhancing your social media presence!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Unlock your potential with our Short-Form Video Content Package! 🎥✨ Are you a small business or content creator struggling to engage your audience on social media? We've got you covered! Gain impactful video scripts, a tailored editing guide, and a consultation to boost your online presence. Let's create content that stands out! 💡 Contact us today to elevate your social media game! #ShortFormVideo #SocialMediaSuccess #EngagementBoost",
+        "website_description": "Enhance your social media presence with our Short-Form Video Content Package tailored for small businesses and content creators. This comprehensive package includes three original short-form video scripts, a personalized video editing guide, and an hour of strategic consultation. Designed to drive engagement, our service empowers you to create captivating content effortlessly. Get started today!",
+        "outreach_template": "Subject: Elevate Your Social Media Impact\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Short-Form Video Content Package specifically designed for small businesses and content creators.\n\nAre you interested in enhancing your online engagement with professionally crafted video content? This package includes tailored scripts, an editing guide, and strategy consultations.\n\nIf you'd like to learn more, please feel free to reach out!\n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nP.S. If this isn't something you're interested in, just let me know, and I’ll refrain from any further outreach.",
+        "discovery_questions": [
+          "What social media platforms do you currently use for your business?",
+          "Have you previously created short-form videos? If so, what challenges did you face?",
+          "What specific goals do you hope to achieve with your short-form video content?",
+          "How often do you post video content on your social media channels?",
+          "What type of audience are you looking to engage with your video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the Short-Form Video Content Package",
+          "Deliverables (including scripts, editing guide, consultation)",
+          "Timeline for delivery",
+          "Pricing details",
+          "Next steps",
+          "Q&A"
+        ],
+        "call_to_action": "Contact us at luna.digital.operations@gmail.com or via WhatsApp at +14735341956 to get started on enhancing your social media presence!",
+        "payment_template": "Subject: Payment Information\n\nHi [Recipient's Name],\n\nThank you for your interest in enhancing your social media presence with our services! To proceed with the next steps, please confirm your preferred payment method. Once we receive your confirmation, we can finalize the arrangements.\n\nLooking forward to hearing from you soon!\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
