@@ -50370,6 +50370,64 @@
         "payment_template": "Subject: Payment Process for Your Video Boost Package\n\nDear [Recipient's Name],\n\nThank you for expressing interest in our Social Media Video Boost Package. To proceed with the next steps, we kindly ask you to confirm your preferred payment method. Once we receive your confirmation, we’ll provide further instructions.\n\nIf you have any questions or need assistance, feel free to reach out! \n\nThank you for considering us to help you enhance your online presence.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797888891910",
+      "created_at": "2026-12-21T21:34:51.910128+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Monthly Short-Form Video Content Package",
+        "target_customer": "Small business owners or creators seeking to enhance their social media presence.",
+        "customer_problem": "Struggling to consistently create engaging short-form video content for platforms like TikTok and Instagram.",
+        "solution": "A package that provides tailored scripts and content ideas for short-form videos, helping businesses stay relevant and connected with their audience.",
+        "deliverables": [
+          "4 short-form video scripts (one per week)",
+          "Guidelines for filming and editing",
+          "Tips for maximizing engagement on social media",
+          "Monthly content calendar"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Consistent, high-quality video content ideas that save time and keep your audience engaged.",
+        "sales_angle": "Empower your brand with engaging content without the hassle of brainstorming or scripting.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Word of mouth",
+          "Collaborations with influencers"
+        ],
+        "qualification_criteria": [
+          "Has an active social media presence",
+          "Willing to implement suggested video strategies",
+          "Values engaging and modern content formats"
+        ],
+        "next_action": "Contact via email or WhatsApp to discuss your needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🌟 Elevate your social media game with our Monthly Short-Form Video Content Package! 📹✨ Perfect for small business owners and creators struggling to create engaging content for TikTok and Instagram. Get 4 custom scripts, filming guidelines, and a content calendar—all for just $150/month! Ready to stay connected with your audience? 🔗 DM us to learn more! #ShortFormVideo #ContentCreation #SmallBusinessSupport",
+        "website_description": "Transform your social media presence with our Monthly Short-Form Video Content Package! Designed for small business owners and creators, this package offers tailored video scripts, filming guidelines, and engagement tips. Save time and enhance your audience connection—all for just $150 per month. Let's create engaging, modern content together!",
+        "outreach_template": "Subject: Unlock Engaging Video Content for Your Brand!\n\nHi [Name],\n\nI hope this message finds you well! I wanted to introduce our Monthly Short-Form Video Content Package, designed specifically for small business owners like yourself to help you consistently create engaging content for TikTok and Instagram.\n\nThis package includes:\n- 4 tailored short-form video scripts (one per week)\n- Comprehensive filming and editing guidelines\n- Tips for maximizing your social media engagement\n- A monthly content calendar\n\nIf you're interested in learning more, please don't hesitate to reach out!\n\nBest regards,\n[Your Name]  \n[Your Position]  \n[Your Contact Information]\n\nIf this isn't something you're interested in, just let me know, and I'll respect your inbox.",
+        "discovery_questions": [
+          "What challenges are you currently facing in creating video content?",
+          "Which platforms do you prioritize for your social media strategy?",
+          "How often do you post video content on your social media?",
+          "What type of audience engagement are you hoping to achieve?",
+          "Are there any specific themes or topics you want to explore in your video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer's Current Challenges",
+          "Proposed Solution: Monthly Short-Form Video Content Package",
+          "Details of Deliverables",
+          "Benefits and Value Proposition",
+          "Investment and Pricing",
+          "Next Steps",
+          "Closing Remarks"
+        ],
+        "call_to_action": "Want to enhance your content strategy? Contact us today to get started!",
+        "payment_template": "Subject: Payment Details for Your Monthly Video Package\n\nHi [Name],\n\nThank you for our recent conversation regarding the Monthly Short-Form Video Content Package. To get started, please let me know your preferred payment method.\n\nLooking forward to creating amazing content together!\n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
