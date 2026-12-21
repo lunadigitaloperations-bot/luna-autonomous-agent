@@ -50313,6 +50313,63 @@
         "payment_template": "Subject: Payment Details for Your Upcoming Package\n\nHi [Name],\n\nThank you for your interest in our Social Media Content Boost Package! Once you're ready, we can discuss the payment details to secure your order. Please let me know if you have any questions or if there's a convenient time for us to chat. \n\nAs always, if you’d prefer not to receive further communications, please feel free to opt-out.\n\nBest,\n[Your Name]\n[Your Position]\nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797857424153",
+      "created_at": "2026-12-21T12:50:24.153024+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Boost Package",
+        "target_customer": "Small businesses and creators looking to enhance their online presence through engaging short-form video content.",
+        "customer_problem": "Struggling to create engaging video content that captures audience attention and promotes brand visibility.",
+        "solution": "Develop a tailored content strategy and produce a series of short-form video scripts optimized for TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "A comprehensive content strategy document (PDF)",
+          "5 unique short-form video scripts (one for each platform)",
+          "2 sets of catchy captions for the videos",
+          "Consultation session via video call to discuss strategy and script ideas"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Transform your social media presence with captivating short-form videos tailored to your brand, saving you time and enhancing engagement.",
+        "sales_angle": "Stand out in the crowded digital space with custom video scripts that resonate with your audience and elevate your brand.",
+        "organic_discovery_methods": [
+          "Social media engagement",
+          "Word of mouth",
+          "Online forums and communities"
+        ],
+        "qualification_criteria": [
+          "Business or creator with an active social media account",
+          "Interest in using video content for marketing",
+          "Commitment to implementing the proposed strategy"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and kickstart your video content journey."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our Social Media Video Boost Package! Perfect for small businesses and creators in need of engaging video content. Get tailored strategies, unique scripts, catchy captions, and a consultation session—all designed to help you shine on TikTok, Instagram Reels, and YouTube Shorts. 📈✨ Ready to transform your social media game? Contact us today! #VideoMarketing #SocialMediaSuccess #SmallBusinessGrowth",
+        "website_description": "Unlock the potential of your brand with our Social Media Video Boost Package! Designed for small businesses and creators, this package offers a comprehensive content strategy and expertly crafted short-form video scripts tailored for TikTok, Instagram Reels, and YouTube Shorts. Enhance your online presence, attract engagement, and stand out in the crowded digital landscape—all for just $299. Let's create captivating content together!",
+        "outreach_template": "Subject: Enhance Your Online Presence with Video Marketing\n\nDear [Recipient's Name],\n\nI hope this message finds you well. I wanted to reach out to introduce our Social Media Video Boost Package, designed specifically for small businesses and creators looking to enhance their online presence. Our package includes tailored content strategies and custom short-form video scripts optimized for TikTok, Instagram Reels, and YouTube Shorts.\n\nIf you’re interested in exploring how this can benefit your brand, please feel free to reply. I’d be more than happy to schedule a consultation session at your convenience.\n\nIf this isn’t something you’re looking for, you can simply opt out of future communications. \n\nThank you for your time!\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific goals are you hoping to achieve with your video content?",
+          "Which platforms do you currently use for promoting your brand?",
+          "Have you tried video content before? If so, what was your experience?",
+          "What challenges do you face in creating engaging video content?",
+          "How do you currently measure the effectiveness of your social media efforts?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Goals",
+          "Proposed Content Strategy",
+          "Deliverables Overview",
+          "Timeline and Pricing",
+          "Next Steps",
+          "Q&A Session"
+        ],
+        "call_to_action": "Ready to take your video content to the next level? Contact us today to schedule your consultation!",
+        "payment_template": "Subject: Payment Process for Your Video Boost Package\n\nDear [Recipient's Name],\n\nThank you for expressing interest in our Social Media Video Boost Package. To proceed with the next steps, we kindly ask you to confirm your preferred payment method. Once we receive your confirmation, we’ll provide further instructions.\n\nIf you have any questions or need assistance, feel free to reach out! \n\nThank you for considering us to help you enhance your online presence.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
