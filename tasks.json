@@ -50428,6 +50428,63 @@
         "payment_template": "Subject: Payment Details for Your Monthly Video Package\n\nHi [Name],\n\nThank you for our recent conversation regarding the Monthly Short-Form Video Content Package. To get started, please let me know your preferred payment method.\n\nLooking forward to creating amazing content together!\n\nBest,  \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1797909038994",
+      "created_at": "2026-12-22T03:10:38.994855+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Booster Package",
+        "target_customer": "Small businesses and creators looking to enhance their social media presence.",
+        "customer_problem": "Struggling to create engaging and consistent content for social media platforms, leading to decreased visibility and audience engagement.",
+        "solution": "A tailored social media content strategy with specific short-form video scripts and 10 customized video ideas to enhance engagement across TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "Content strategy document",
+          "10 short-form video scripts",
+          "5 Instagram Reels captions",
+          "5 TikTok content ideas"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Increase your social media engagement with a focused content strategy and ready-to-use scripts designed specifically for your brand.",
+        "sales_angle": "Transform your social media presence and captivate your audience with expertly crafted content that aligns with your brand identity.",
+        "organic_discovery_methods": [
+          "Social media promotions",
+          "Word of mouth",
+          "Online business forums"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media profile",
+          "Looking to improve content consistency"
+        ],
+        "next_action": "Contact us via email or WhatsApp to get started on boosting your social media content!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to amplify your social media game? Introducing our Social Media Content Booster Package! Tailored strategies and engaging short-form video scripts will transform your online presence. Let's captivate your audience! 🌟 Contact us to get started! #SocialMedia #ContentCreation #SmallBusiness #Creators",
+        "website_description": "Enhance your social media presence with our Social Media Content Booster Package! Designed specifically for small businesses and creators, this package includes a tailored content strategy, 10 short-form video scripts, and captivating captions to drive engagement across platforms like TikTok, Instagram Reels, and YouTube Shorts. Get ready to captivate your audience!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nDear [Recipient's Name],\n\nI hope this message finds you well! I wanted to share a unique opportunity to enhance your social media presence through our Social Media Content Booster Package. This tailored package includes a comprehensive content strategy and engaging video ideas that resonate with your brand identity.\n\nIf you're interested in elevating your content and engagement, I'd be happy to discuss further.\n\nRespectfully,\n[Your Name]  \n[Your Contact Information]  \nP.S. If this isn't of interest to you, feel free to let me know!",
+        "discovery_questions": [
+          "What challenges are you currently facing in your social media content creation?",
+          "Which social media platforms are you most active on?",
+          "How often do you post on your social media channels?",
+          "What type of content has resonated most with your audience in the past?",
+          "Are there specific goals you aim to achieve with your social media presence?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Current Situation",
+          "Identified Needs",
+          "Proposed Solution",
+          "Deliverables",
+          "Timeline",
+          "Investment",
+          "Conclusion and Next Steps"
+        ],
+        "call_to_action": "Contact us today to kickstart your journey towards a more engaging social media presence!",
+        "payment_template": "Subject: Next Steps for Our Collaboration\n\nHi [Recipient's Name],\n\nThank you for your interest in our Social Media Content Booster Package! Please let me know how you would like to proceed, and I’ll provide the details for moving forward. I'm excited to help you elevate your social media presence!\n\nBest regards,\n[Your Name]  \n[Your Contact Information]  \nP.S. If you prefer not to receive any further messages, just let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
