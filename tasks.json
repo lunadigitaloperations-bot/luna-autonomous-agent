@@ -50655,6 +50655,62 @@
         "payment_template": "Hi [Name],\n\nThank you for your interest in our Social Media Boost Package! To proceed, we typically handle payment before moving forward. Could you please let me know your preferred payment method, or if you have any questions?\n\nLooking forward to your response!\n\nBest,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798004128415",
+      "created_at": "2026-12-23T05:35:28.416039+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Video Content Package",
+        "target_customer": "Small business owners and creators looking to boost their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that resonates with their audience",
+        "solution": "A tailored package that includes scripting and producing 3 short-form videos optimized for platforms like TikTok and Instagram to attract new followers and drive engagement.",
+        "deliverables": [
+          "Three 30-60 second video scripts tailored to the brand",
+          "Three edited video files ready for upload",
+          "One set of engaging captions for each video",
+          "Suggestions for optimal posting times and trending hashtags"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "High-quality, engaging video content designed to enhance online visibility and connect with target audiences.",
+        "sales_angle": "Unlock the potential of short-form video to increase your brand's engagement without the hassle of creating it yourself.",
+        "organic_discovery_methods": [
+          "Social media word of mouth",
+          "Referrals from satisfied customers",
+          "Content sharing on social media platforms"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or creator",
+          "Have an active social media presence"
+        ],
+        "next_action": "Contact us via email or WhatsApp to get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Boost your online presence with our Engaging Video Content Package! 📹✨ Perfect for small business owners and creators looking to connect with their audience through captivating short-form videos. Get 3 tailored videos for just $150! Let’s take your brand to the next level. 💪 #VideoMarketing #SmallBusiness #Engagement",
+        "website_description": "Transform your online presence with our Engaging Video Content Package! For just $150, we’ll script and produce three 30-60 second videos tailored to your brand, designed to captivate your audience on platforms like TikTok and Instagram. Enhance your visibility and drive engagement with our expert deliverables—including edited video files, engaging captions, and posting suggestions. Get started in just 7 days!",
+        "outreach_template": "Subject: Elevate Your Online Presence with Engaging Video Content\n\nHi [Name],\n\nI hope this message finds you well! My name is [Your Name], and I’m reaching out to share an exciting opportunity for small business owners and creators like yourself. Our Engaging Video Content Package is designed to help you create captivating short-form videos that resonate with your audience.\n\nThis tailored package includes:\n- Three 30-60 second video scripts\n- Three edited video files ready for upload\n- Engaging captions and hashtag suggestions\n\nWe would love to collaborate with you and unlock the potential of video content for your brand. If you're interested, please let me know, and we can discuss this further!\n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nIf you prefer not to receive further messages from us, please let me know and I will remove you from our list.",
+        "discovery_questions": [
+          "What social media platforms are you currently using to promote your business?",
+          "How often do you create video content for your online presence?",
+          "What challenges are you facing in engaging your audience with video?",
+          "What is your target demographic for your content?",
+          "What specific goals do you have for your video marketing strategy?"
+        ],
+        "proposal_outline": [
+          "Introduction: Overview of the Engaging Video Content Package",
+          "Understanding Your Needs: Discussion on the client’s goals and challenges",
+          "Deliverables: Detailed explanation of the three video scripts, edited videos, captions, and posting strategies",
+          "Timeline: Estimated delivery time of 7 days",
+          "Pricing: Breakdown of the $150 price point",
+          "Next Steps: How to proceed if they wish to move forward",
+          "Q&A: Address any questions or concerns"
+        ],
+        "call_to_action": "Ready to elevate your brand’s engagement with video? Contact us today via email or WhatsApp to get started!",
+        "payment_template": "Subject: Payment Confirmation\n\nHi [Name],\n\nThank you for your interest in our Engaging Video Content Package. We’re excited to work with you! Please confirm your preferred payment method, and once everything is set, we’ll begin the process.\n\nIf you have any questions or need further assistance, feel free to reach out.\n\nBest,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
