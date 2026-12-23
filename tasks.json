@@ -50711,6 +50711,61 @@
         "payment_template": "Subject: Payment Confirmation\n\nHi [Name],\n\nThank you for your interest in our Engaging Video Content Package. We’re excited to work with you! Please confirm your preferred payment method, and once everything is set, we’ll begin the process.\n\nIf you have any questions or need further assistance, feel free to reach out.\n\nBest,\n[Your Name]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798032484536",
+      "created_at": "2026-12-23T13:28:04.536541+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Pack",
+        "target_customer": "Small businesses and content creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content for social media platforms, leading to low audience engagement.",
+        "solution": "A tailored social media video pack that includes captivating scripts, video ideas, and editing guidelines for TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "3 Short-form video scripts (30-60 seconds each) tailored to the customer's niche",
+          "5 Video ideas with trending formats and hashtags",
+          "Editing guidelines for each script to facilitate easy video production"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Enhance your online engagement with no hassle – get professionally crafted scripts and ideas that resonate with your audience.",
+        "sales_angle": "Unlock the power of video content and increase your social media presence effortlessly.",
+        "organic_discovery_methods": [
+          "Social media posts showcasing video success stories",
+          "Word of mouth through satisfied customers",
+          "Free webinars on effective video marketing strategies"
+        ],
+        "qualification_criteria": [
+          "Must currently have an active social media presence",
+          "Willing to implement the provided video ideas and scripts"
+        ],
+        "next_action": "Contact Luna via email or WhatsApp to schedule a consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Unlock your social media potential with our Social Media Video Pack! 🎥 Tailored scripts, trending video ideas, and easy editing guidelines await small businesses and content creators. Ready to enhance your online engagement? 👉 DM us for more info! #SocialMedia #VideoMarketing #EngagementBoost",
+        "website_description": "Introducing our Social Media Video Pack – designed specifically for small businesses and content creators! Struggling to create engaging short-form videos for TikTok, Instagram Reels, and YouTube Shorts? Our pack includes tailored scripts, innovative video ideas, and editing guidelines to help elevate your online engagement effortlessly. Get started today and see the difference!",
+        "outreach_template": "Subject: Enhance Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to share an exciting opportunity tailored for small businesses and content creators like you. Our Social Media Video Pack provides captivating scripts, trending video ideas, and editing guidelines to help boost your audience engagement effortlessly.\n\nIf you're interested in learning more, please let me know, and we can schedule a consultation at your convenience. \n\nBest regards,\n[Your Name]\n\nP.S. If this isn't the right time for you, feel free to opt-out of further communications.",
+        "discovery_questions": [
+          "What challenges are you currently facing with your social media video content?",
+          "Which platforms do you primarily use for sharing your video content?",
+          "Have you experimented with short-form videos like TikTok or Instagram Reels?",
+          "What type of audience are you trying to engage with your videos?",
+          "Are you open to implementing new video ideas and strategies?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the Social Media Video Pack",
+          "Detailed breakdown of deliverables",
+          "Value proposition",
+          "Suggested price and payment terms",
+          "Timeline for delivery",
+          "Next steps and contact information"
+        ],
+        "call_to_action": "Ready to elevate your social media presence? Contact us today to get started!",
+        "payment_template": "Subject: Payment Confirmation\n\nHi [Name],\n\nThank you for your interest in our Social Media Video Pack! We would love to help you create engaging video content. To proceed, please follow the payment instructions provided in the earlier communication. \n\nIf you have any questions or need assistance, feel free to reach out. \n\nWarm regards,\n[Your Name]\n\nP.S. If this isn’t the right time for you, please let us know if you’d prefer not to receive further updates.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
