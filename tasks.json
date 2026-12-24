@@ -50877,6 +50877,61 @@
         "payment_template": "Subject: Payment Information\n\nHi [Name],\n\nThank you for your interest in our Social Media Content Boost Package. We can discuss the payment details and methods to proceed when you're ready.\n\nLooking forward to working with you!\n\nBest regards,\nLuna\n[Your Company Contact Information]\n\n*If you wish not to continue this conversation, please let me know.*",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798096404601",
+      "created_at": "2026-12-24T07:13:24.601332+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Video Content Package",
+        "target_customer": "Small businesses and content creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content consistently for social media, leading to reduced visibility and audience engagement.",
+        "solution": "A tailored package for producing high-quality short-form video scripts and content ideas that resonate with the target audience and encourage social sharing.",
+        "deliverables": [
+          "3 short-form video scripts (up to 60 seconds each)",
+          "3 Instagram Reels/TikTok ideas and outlines",
+          "30 compelling captions tailored to the videos",
+          "A content posting schedule for optimal engagement"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your online presence with engaging video content that drives interaction without the stress of content creation.",
+        "sales_angle": "Unlock the power of short-form videos to captivate your audience and boost your brand visibility.",
+        "organic_discovery_methods": [
+          "Social media promotions",
+          "Word-of-mouth referrals",
+          "Direct outreach on creative platforms"
+        ],
+        "qualification_criteria": [
+          "Small business or content creator with an active social media presence",
+          "Willingness to implement video content on platforms like Instagram and TikTok"
+        ],
+        "next_action": "Reach out via email or WhatsApp to schedule a free consultation and discuss your video content needs."
+      },
+      "sales_assets": {
+        "social_post": "🎥✨ Small Businesses & Creators! Struggling to keep your social media fresh? Our Short-Form Video Content Package is here to help! Elevate your online presence with 3 tailored video scripts, engaging TikTok & Instagram ideas, and captions designed for maximum interaction. All for just $150! DM us or email for a free consultation to discuss your video content needs! 💡🌟 #VideoMarketing #SocialMedia #SmallBusiness #ContentCreation",
+        "website_description": "Unlock the potential of short-form videos with our exclusive Short-Form Video Content Package designed for small businesses and content creators. This package includes 3 engaging video scripts, 3 creative ideas for Instagram Reels and TikTok, compelling captions, and a content posting schedule—all tailored to enhance your online visibility. Don’t let the stress of content creation hold you back. Elevate your brand and captivate your audience starting at just $150.",
+        "outreach_template": "Subject: Elevate Your Online Presence with Engaging Video Content\n\nHello [Recipient's Name],\n\nI hope this message finds you well. I’m reaching out to share an exciting opportunity for small businesses and content creators looking to enhance their social media impact. \n\nWe offer a Short-Form Video Content Package tailored to help you create engaging videos consistently. If this sounds interesting, I’d love to schedule a free consultation to discuss your specific needs. \n\nPlease let me know if you’d be open to a chat, or feel free to opt out of further communication.\n\nBest,\n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What social media platforms are you currently using?",
+          "How often do you post video content?",
+          "What challenges do you face in creating engaging video content?",
+          "Who is your target audience, and what type of content resonates with them?",
+          "Are there specific themes or messages you want to convey through your videos?"
+        ],
+        "proposal_outline": [
+          "Introduction to the Short-Form Video Content Package",
+          "Understanding Your Business Needs",
+          "Deliverables Overview",
+          "Timeline and Estimate",
+          "Benefits of Engaging Video Content",
+          "Next Steps and Contact Information"
+        ],
+        "call_to_action": "Ready to elevate your online presence? Reach out today for a free consultation!",
+        "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHello [Recipient's Name],\n\nThank you for your interest in our Short-Form Video Content Package! To proceed, we can discuss payment options at your convenience. Please let me know a suitable time for you. \n\nIf you’re not interested, feel free to opt out of further communication. \n\nBest,\n[Your Name]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
