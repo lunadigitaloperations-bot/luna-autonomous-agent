@@ -51056,6 +51056,65 @@
         "payment_template": "Subject: Next Steps for Your Video Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our Short-Form Video Content Package! To proceed, we can discuss the details and finalize your order. Once everything is confirmed, I'll send over the payment details for your convenience.\n\nLet me know if you have any questions in the meantime!\n\nBest,\n[Your Name]\n[Your Contact Information]\n\n*If you prefer not to receive further messages, please let me know.*",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798165058669",
+      "created_at": "2026-12-25T02:17:38.669771+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Elevated Engagement Package",
+        "target_customer": "Small business owners and content creators on social media",
+        "customer_problem": "Struggling to create engaging short-form video content that stands out and attracts followers",
+        "solution": "A comprehensive short-form video content strategy and creation service that focuses on TikTok and Instagram Reels, tailored to the brand’s voice and audience.",
+        "deliverables": [
+          "3 short-form video scripts tailored to the client's brand",
+          "1 TikTok video (up to 60 seconds) fully produced and edited",
+          "1 Instagram Reel (up to 60 seconds) fully produced and edited",
+          "Captions for all videos provided",
+          "Content strategy document outlining future content ideas"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Boost your social media engagement with professional and tailored short-form video content that resonates with your audience.",
+        "sales_angle": "Stand out in the crowded social media space with engaging videos that reflect your unique brand identity.",
+        "organic_discovery_methods": [
+          "Social media posts",
+          "Word of mouth",
+          "Online community forums",
+          "Collaborations with influencers"
+        ],
+        "qualification_criteria": [
+          "Must have an established social media presence",
+          "Willing to engage in collaboration and provide feedback",
+          "Open to implementing suggested strategies"
+        ],
+        "next_action": "Email luna.digital.operations@gmail.com to schedule a consultation and discuss your content needs."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to take your social media game to the next level? Introducing our **Elevated Engagement Package**! 🎥✨ Tailored short-form video content for TikTok and Instagram Reels that truly resonates with your audience. Get 3 custom scripts and 2 fully edited videos for only $299! 📈💡 Email us to learn more and elevate your brand today! #SocialMedia #VideoContent #EngagementBoost",
+        "website_description": "Struggling to create engaging short-form videos that attract followers? Our **Elevated Engagement Package** is designed for small business owners and content creators looking for that perfect strategy! Receive tailored video scripts, fully produced TikTok and Instagram Reels, and a comprehensive content strategy—all for $299. Elevate your social media presence and engage your audience effectively!",
+        "outreach_template": "Subject: Elevate Your Social Media Engagement\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to share an exciting opportunity to enhance your social media content. Our **Elevated Engagement Package** offers personalized short-form video strategies designed to help small business owners and content creators like you stand out. \n\nIf you’re interested in learning more, please let me know! I would love to discuss how we can tailor this package to meet your specific needs.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\n\nP.S. If this isn’t of interest to you, feel free to let me know, and I’ll ensure you don’t receive further emails about this.",
+        "discovery_questions": [
+          "What specific social media platforms are you currently using?",
+          "What type of content have you found to be most engaging with your audience?",
+          "How frequently do you post short-form video content?",
+          "What are your primary goals with your social media presence?",
+          "Are there specific brands or creators you admire in terms of video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Elevated Engagement Package",
+          "Deliverables and Timeline",
+          "Investment Details",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Ready to elevate your social media engagement? Email us at luna.digital.operations@gmail.com to schedule a consultation!",
+        "payment_template": "Subject: Next Steps for Your Elevated Engagement Package\n\nHi [Name],\n\nThank you for your interest in our **Elevated Engagement Package**! To proceed, we’ll need to confirm your agreement on the proposal details. Once ready, we can discuss the payment process to kick off your project.\n\nLooking forward to your response!\n\nBest, \n[Your Name]\n[Your Position]\nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
