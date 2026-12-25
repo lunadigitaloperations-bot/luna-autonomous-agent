@@ -51173,6 +51173,60 @@
         "payment_template": "Subject: Next Steps for Your 30-Day Social Media Growth Package\n\nHi [Name],\n\nThank you for your interest in our 30-Day Social Media Growth Package! We're excited to work with you. \n\nTo proceed, we will need to discuss the next steps regarding the investment and your preferred payment method. Please let us know when you're available for a brief conversation!\n\nLooking forward to your response.\n\nBest,\n\n[Your Name]\n[Your Position]\n[Your Company]\n\nP.S. If you'd like to opt-out of further communications, just let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798219980571",
+      "created_at": "2026-12-25T17:33:00.571277+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Boost Package",
+        "target_customer": "Small businesses and content creators looking to increase their social media presence.",
+        "customer_problem": "Struggling to create engaging content that resonates with their audience and drives interaction, leading to stagnant growth.",
+        "solution": "A tailored content creation package that provides short-form video scripts and captions designed to engage and attract the target audience.",
+        "deliverables": [
+          "3 short-form video scripts (60 seconds each)",
+          "3 engaging captions for social media posts",
+          "Content strategy guideline for optimal posting times and frequency"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Enhance your social media presence with engaging and tailored content that speaks to your audience.",
+        "sales_angle": "Drive interaction and grow your audience with professional content crafted specifically for your brand.",
+        "organic_discovery_methods": [
+          "Social media engagement",
+          "Word of mouth",
+          "Online communities and forums"
+        ],
+        "qualification_criteria": [
+          "Small business or content creator with an existing social media presence",
+          "Desire to improve engagement and growth"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your brand's needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🌟 Unlock Your Social Media Potential! 🌟 Struggling to create content that resonates with your audience? Our Social Media Boost Package offers tailored scripts and captions to uplift your engagement. Perfect for small businesses and content creators eager to grow! 🚀✨ DM us to learn more! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Elevate your social media presence with our Social Media Boost Package! This tailored content creation service is designed specifically for small businesses and content creators looking to engage their audience with captivating short-form video scripts and engaging captions. With a content strategy guideline included, you'll know exactly when and how to post for optimal impact. Join us today to see real engagement growth!",
+        "outreach_template": "Subject: Let's Enhance Your Social Media Together! \n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce you to our Social Media Boost Package, designed for small businesses and content creators like yourself. Our goal is to help you elevate your social media presence with engaging content tailored specifically for your audience.\n\nAre you struggling with content creation or looking to increase your engagement?\n\nIf you’d like to have a chat about how we can assist in growing your brand, please let me know a good time for you.\n\nThank you! \n\nBest regards, \n[Your Name] \n[Your Contact Information] \n*If you'd prefer not to receive future messages, just let me know.*",
+        "discovery_questions": [
+          "What specific social media platforms are you currently using?",
+          "What types of content do you believe resonate best with your audience?",
+          "Have you previously tried any content strategies to boost engagement?",
+          "What are your primary goals for your social media presence?",
+          "How often do you currently post on social media?"
+        ],
+        "proposal_outline": [
+          "Introduction to the Social Media Boost Package",
+          "Understanding client needs and goals",
+          "Overview of deliverables",
+          "Timeline for delivery",
+          "Discuss pricing and payment options",
+          "Next steps and how to get started"
+        ],
+        "call_to_action": "Ready to enhance your social media presence? Contact us today to discuss your unique needs and let's get started!",
+        "payment_template": "Subject: Next Steps for Your Order \n\nHi [Name],\n\nThank you for your interest in our Social Media Boost Package! To proceed, we would need to finalize the payment process.\n\nOnce we receive your confirmation, I’ll provide further details on how we can get started on enhancing your content strategy. Please let me know if you have any questions!\n\nBest, \n[Your Name] \n[Your Contact Information] \n*If you'd like to opt out from further communications, just let me know.*",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
