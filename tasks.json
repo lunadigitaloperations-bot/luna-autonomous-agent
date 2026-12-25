@@ -51115,6 +51115,64 @@
         "payment_template": "Subject: Next Steps for Your Elevated Engagement Package\n\nHi [Name],\n\nThank you for your interest in our **Elevated Engagement Package**! To proceed, we’ll need to confirm your agreement on the proposal details. Once ready, we can discuss the payment process to kick off your project.\n\nLooking forward to your response!\n\nBest, \n[Your Name]\n[Your Position]\nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798193076783",
+      "created_at": "2026-12-25T10:04:36.783423+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Growth Package",
+        "target_customer": "Small business owners and content creators looking to boost their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that effectively promotes their brand and connects with their audience.",
+        "solution": "A personalized video content strategy that includes scripted short-form video ideas, tailored for TikTok, Instagram Reels, and YouTube Shorts, designed to enhance engagement and attract new followers.",
+        "deliverables": [
+          "Video content strategy document outlining 10 unique video ideas",
+          "5 short-form video scripts (up to 60 seconds each)",
+          "3 custom captions for each video idea",
+          "1 digital product recommendation for improving video editing skills"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Elevate your social media presence with engaging video content crafted specifically for your brand's voice and target audience.",
+        "sales_angle": "Unlock the potential of short-form video to increase your visibility and connect with your audience in just 30 days!",
+        "organic_discovery_methods": [
+          "Social media advertising",
+          "Collaborations with influencers",
+          "Hashtags research and optimization",
+          "Organic content sharing strategies"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or creator with a defined brand identity",
+          "Willing to implement video content consistently for 30 days",
+          "Open to trying new content formats and strategies"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to schedule a consultation and discuss your specific needs!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your brand with our 30-Day Social Media Growth Package! 📈 Struggling to create engaging short-form videos? We've got you covered! With personalized video strategies tailored for TikTok, Instagram Reels, and YouTube Shorts, you'll connect with your audience like never before. 💡 DM us to learn more! #SocialMediaGrowth #VideoContent #SmallBusinessSuccess",
+        "website_description": "Boost your online presence with our 30-Day Social Media Growth Package! Designed for small business owners and content creators, we provide a tailored video content strategy that includes unique video ideas and scripts for TikTok, Instagram Reels, and YouTube Shorts. Elevate your engagement and attract new followers with our expert guidance. Let's unlock your potential together!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our 30-Day Social Media Growth Package, which is designed for small business owners and content creators like yourself. If you're looking to enhance your online presence through engaging short-form video content, we can help!\n\nWould you be open to scheduling a consultation to discuss how we can tailor our services to fit your specific needs? \n\nBest regards,\n\n[Your Name]\n[Your Position]\n[Your Company]\n\nP.S. If you'd prefer not to receive further messages, just let me know!",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media presence?",
+          "Have you experimented with short-form video content before? If so, what was your experience?",
+          "What platforms do you primarily use for your content (TikTok, Instagram, YouTube)?",
+          "What is your target audience, and how do you currently engage with them?",
+          "Are you open to trying new content formats and strategies for growth?"
+        ],
+        "proposal_outline": [
+          "Introduction and Background",
+          "Overview of the Client's Needs",
+          "Proposed Solution: 30-Day Social Media Growth Package",
+          "Deliverables Breakdown",
+          "Timeline and Next Steps",
+          "Investment Overview",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Ready to elevate your social media presence? Contact us today to schedule your consultation!",
+        "payment_template": "Subject: Next Steps for Your 30-Day Social Media Growth Package\n\nHi [Name],\n\nThank you for your interest in our 30-Day Social Media Growth Package! We're excited to work with you. \n\nTo proceed, we will need to discuss the next steps regarding the investment and your preferred payment method. Please let us know when you're available for a brief conversation!\n\nLooking forward to your response.\n\nBest,\n\n[Your Name]\n[Your Position]\n[Your Company]\n\nP.S. If you'd like to opt-out of further communications, just let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
