@@ -51341,6 +51341,62 @@
         "payment_template": "Subject: Payment Details for Your 30-Day Social Media Boost Package\n\nHi [Name],\n\nThank you for your interest in our 30-Day Social Media Boost Package! To proceed, we’d like to discuss the payment details and next steps with you. Please let us know when you would be available for a quick discussion.\n\nIf you have any questions or would like to opt-out, feel free to let us know. \n\nBest,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798277847828",
+      "created_at": "2026-12-26T09:37:27.828085+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Monthly Video Content Package for Creators",
+        "target_customer": "Small business owners and content creators on social media",
+        "customer_problem": "Struggling to consistently produce engaging video content that captures audience attention",
+        "solution": "A monthly service that generates short-form video scripts and content for TikTok, Instagram Reels, and YouTube Shorts, tailored to reflect the brand's voice.",
+        "deliverables": [
+          "4 short-form video scripts (one per week)",
+          "1 content strategy session via video call",
+          "Social media caption ideas for each video",
+          "Branding guidelines document for video content"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Help enhance your brand's visibility and engagement with professionally crafted video content, saving you time and creativity.",
+        "sales_angle": "Unlock the potential of your social media presence with consistent, engaging video content that resonates with your audience.",
+        "organic_discovery_methods": [
+          "Word of mouth",
+          "Social media advertising",
+          "Content marketing via blog posts"
+        ],
+        "qualification_criteria": [
+          "Small business or creator actively using social media",
+          "Willingness to collaborate and share brand insights"
+        ],
+        "next_action": "Contact via email or WhatsApp to schedule a consultation"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Unlock your social media potential! 🚀 Tired of struggling to create engaging video content? Our Monthly Video Content Package for Creators is here to help! Get 4 tailor-made short-form video scripts, a strategy session, social media captions, and branding guidelines—all for just $300! Start captivating your audience today! 💡✨ #VideoMarketing #ContentCreation #SmallBusiness #SocialMediaSuccess",
+        "website_description": "Enhance your brand's visibility and engagement with our Monthly Video Content Package for Creators. Designed for small business owners and content creators, this service includes 4 custom short-form video scripts, a content strategy session, social media caption ideas, and a branding guidelines document. All tailored to reflect your brand's unique voice. Unlock the potential of your social media presence today!",
+        "outreach_template": "Subject: Elevate Your Social Media Content\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Monthly Video Content Package designed specifically for small business owners and content creators struggling to produce engaging video content. \n\nThis package includes 4 tailored short-form video scripts, a strategy session, social media captions, and branding guidelines.\n\nI'd love to discuss how we can help enhance your brand visibility and engagement. Would you be open to a quick call?\n\nBest regards,\n[Your Name]\n\n*If you're not interested, feel free to let me know, and I won't reach out again.*",
+        "discovery_questions": [
+          "What types of video content have you tried creating in the past?",
+          "What social media platforms do you focus on the most?",
+          "Can you describe your brand's voice and target audience?",
+          "How often do you currently post video content?",
+          "What goals do you hope to achieve with your social media video content?"
+        ],
+        "proposal_outline": [
+          "1. Introduction",
+          "2. Overview of service - Monthly Video Content Package",
+          "3. Target audience and problem statement",
+          "4. Proposed deliverables",
+          "5. Value proposition and benefits",
+          "6. Pricing and estimated delivery time",
+          "7. Next steps and contact information"
+        ],
+        "call_to_action": "Ready to elevate your video content? Contact us today to schedule your consultation!",
+        "payment_template": "Subject: Payment Information\n\nHi [Name],\n\nThank you for your interest in our services! As we discussed, the cost for the Monthly Video Content Package is $300. Please let me know if you have any questions regarding the process, and I will be happy to assist you.\n\nLooking forward to working together!\n\nBest,\n[Your Name]\n\n*If this offer isn't a fit for you, just let me know, and I won't reach out again.*",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
