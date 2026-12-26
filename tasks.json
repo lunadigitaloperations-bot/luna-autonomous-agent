@@ -51397,6 +51397,62 @@
         "payment_template": "Subject: Payment Information\n\nHi [Name],\n\nThank you for your interest in our services! As we discussed, the cost for the Monthly Video Content Package is $300. Please let me know if you have any questions regarding the process, and I will be happy to assist you.\n\nLooking forward to working together!\n\nBest,\n[Your Name]\n\n*If this offer isn't a fit for you, just let me know, and I won't reach out again.*",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798301325313",
+      "created_at": "2026-12-26T16:08:45.313244+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Boost Package",
+        "target_customer": "Small businesses and content creators looking to enhance their social media presence.",
+        "customer_problem": "Struggling to create engaging short-form video content consistently for TikTok and Instagram, leading to low engagement and reach.",
+        "solution": "Provide a tailored social media content package focused on producing engaging short-form videos and captions to increase audience interaction.",
+        "deliverables": [
+          "Three 30-second TikTok scripts",
+          "Three 30-second Instagram Reel scripts",
+          "Five engaging captions for posts",
+          "A content strategy outline for one month"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Engage your audience with professionally crafted video content that resonates and boosts your brand's online presence.",
+        "sales_angle": "Unlock your brand's potential with creative content that drives engagement without the hassle!",
+        "organic_discovery_methods": [
+          "Social media referrals",
+          "Word of mouth",
+          "Online communities and forums"
+        ],
+        "qualification_criteria": [
+          "Business or creator actively using social media platforms",
+          "Willingness to engage in a brief consultation to tailor the content"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to schedule a free consultation."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your social media game with our Social Media Content Boost Package! 🎥✨ Perfect for small businesses and content creators looking to enhance their presence. Get tailored TikTok and Instagram content to drive engagement. Let's craft your story together! 👇 #SocialMediaMarketing #ContentCreation #EngageYourAudience\n\n📩 Contact: luna.digital.operations@gmail.com for a free consultation!",
+        "website_description": "Unlock your brand's potential with our Social Media Content Boost Package! Designed for small businesses and content creators, this package provides you with engaging TikTok and Instagram content that drives audience interaction. With three tailored video scripts, five captivating captions, and a strategic content outline, you can enhance your social media presence without the hassle. Get started today for just $150, with a delivery time of 7 days.",
+        "outreach_template": "Subject: Let's Boost Your Social Media Content!\n\nHi [Recipient's Name],\n\nI hope this message finds you well. I'm reaching out to share our Social Media Content Boost Package, designed specifically for small businesses and content creators like you who are looking to enhance their online presence. \n\nOur package includes tailored TikTok and Instagram content to help you engage your audience effectively. If you're interested, I’d love to chat more about how we can support your efforts!\n\nFeel free to reply, or you can reach out directly at luna.digital.operations@gmail.com. If this isn’t of interest, simply let me know, and I won’t follow up again.\n\nBest,  \n[Your Name]  \nInfinite Sauce",
+        "discovery_questions": [
+          "What social media platforms are you currently using for your business?",
+          "How consistently are you creating short-form video content right now?",
+          "What specific challenges are you facing with your social media engagement?",
+          "Have you experimented with any strategies for TikTok or Instagram before?",
+          "What goals do you have for your social media presence in the next month?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the Client's Current Social Media Situation",
+          "Proposed Solutions",
+          "Deliverables Breakdown",
+          "Timeline for Delivery",
+          "Pricing Details",
+          "Next Steps"
+        ],
+        "call_to_action": "Ready to boost your social media presence? Contact us today for a free consultation!",
+        "payment_template": "Subject: Follow-Up on Consultation\n\nHi [Recipient's Name],\n\nThank you for choosing to engage with our Social Media Content Boost Package! I wanted to discuss the next steps regarding the payment. Please let me know if you have any questions or need assistance with the process.\n\nLooking forward to working together!  \nBest,  \n[Your Name]  \nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
