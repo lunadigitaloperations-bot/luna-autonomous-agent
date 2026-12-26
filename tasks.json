@@ -51453,6 +51453,65 @@
         "payment_template": "Subject: Follow-Up on Consultation\n\nHi [Recipient's Name],\n\nThank you for choosing to engage with our Social Media Content Boost Package! I wanted to discuss the next steps regarding the payment. Please let me know if you have any questions or need assistance with the process.\n\nLooking forward to working together!  \nBest,  \n[Your Name]  \nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798317765536",
+      "created_at": "2026-12-26T20:42:45.536257+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Reels & Shorts Content Boost Package",
+        "target_customer": "Small businesses and creators looking to enhance their online presence through short video content.",
+        "customer_problem": "Struggling to consistently produce engaging short-form video content for platforms like TikTok and Instagram, which could elevate brand visibility and audience engagement.",
+        "solution": "A comprehensive content strategy and scriptwriting service that automates the creative process, providing clients with ready-to-use short-form video scripts tailored to their brand and goals.",
+        "deliverables": [
+          "12 short-form video scripts (30-60 seconds each) for TikTok/Instagram Reels",
+          "Content calendar outlining posting schedule",
+          "Captions for each video",
+          "Two rounds of revisions to ensure alignment with the client's vision"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 14,
+        "value_proposition": "Unlock the potential of your short-form video content with a tailored strategy, allowing you to focus on filming and engagement while we take care of the scriptwriting.",
+        "sales_angle": "Invest in your online presence with our 30-day package and start driving engagement without the overwhelm of content creation.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Online workshops/webinars",
+          "Networking in relevant communities"
+        ],
+        "qualification_criteria": [
+          "Must have a clear target audience",
+          "Willingness to engage in a collaborative content process",
+          "Basic understanding of using social media platforms effectively"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and kick off your content journey!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our 30-Day Reels & Shorts Content Boost Package! 🎥 Perfect for small businesses and creators, this package delivers 12 tailored video scripts, a comprehensive content calendar, captions, and two revision rounds to connect with your audience. Don't let content creation overwhelm you — focus on engagement while we handle the rest! 💡✨ Contact us today to kickstart your journey! #ShortFormContent #SocialMedia #ContentCreation",
+        "website_description": "Transform your brand's online visibility with our 30-Day Reels & Shorts Content Boost Package! Designed for small businesses and creators, this offer includes 12 custom video scripts, a structured content calendar, and caption support. Experience the ease of a collaborative approach, allowing you to focus on filming while we manage your short-form content strategy. Let us help you drive engagement effortlessly.",
+        "outreach_template": "Subject: Elevate Your Content Strategy\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our 30-Day Reels & Shorts Content Boost Package specifically tailored for small businesses and creators like you. If you're struggling with short-form video content, we can offer a complete solution that automates the scriptwriting process and aligns with your brand goals.\n\nWould you be open to discussing this further? Your insights would be invaluable as we tailor our approach!\n\nBest regards,\n[Your Name]  \n[Your Contact Information]  \nP.S. If you’re not interested, please let me know and I’ll ensure not to follow up again.",
+        "discovery_questions": [
+          "What challenges are you currently facing with your short-form video content?",
+          "Who is your target audience, and what platforms do they engage on?",
+          "What goals do you have for your video content in the next month?",
+          "How often do you currently post short-form videos?",
+          "What themes or messages are most important for your brand to convey?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding the Client's Needs",
+          "Overview of the 30-Day Reels & Shorts Content Boost Package",
+          "Deliverables",
+          "Timeline and Process",
+          "Investment Details",
+          "Next Steps",
+          "Conclusion"
+        ],
+        "call_to_action": "Ready to elevate your content strategy? Contact us today to start your journey!",
+        "payment_template": "Subject: Payment Information for Your Recent Order\n\nHi [Name],\n\nThank you for your interest in our 30-Day Reels & Shorts Content Boost Package! To proceed, we will first need to confirm the details discussed. Once everything is finalized, we will provide the payment instructions.\n\nLooking forward to your response!\n\nBest,  \n[Your Name]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
