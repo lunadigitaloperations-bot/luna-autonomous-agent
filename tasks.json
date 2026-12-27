@@ -51569,6 +51569,62 @@
         "payment_template": "Subject: Next Steps for Your Order\n\nHi [Name],\n\nThank you for expressing interest in our Social Media Content Boost Package! To proceed, please let us know how you'd like to handle the payment details, and we'll send you the necessary instructions. If you have any questions or prefer to opt-out, just let us know!\n\nLooking forward to working with you,\n[Your Name]\n[Your Position]  \nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798354652756",
+      "created_at": "2026-12-27T06:57:32.756990+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Short-Form Content Package",
+        "target_customer": "Small businesses and content creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging short-form content that resonates with their audience and increases brand visibility",
+        "solution": "A tailored content package that provides high-quality scripts and ideas for short-form videos (TikTok, Instagram Reels, YouTube Shorts) that align with the brand's voice and goals.",
+        "deliverables": [
+          "5 original short-form video scripts tailored to the brand",
+          "5 engaging captions for each script",
+          "A content posting schedule with optimal timings",
+          "A brief content strategy guide for future video ideas"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Maximize your social media engagement with custom short-form content that saves you time and aligns with your brand vision.",
+        "sales_angle": "Unlock the potential of your social media channels with compelling content designed for your audience. Elevate your online presence without the hassle!",
+        "organic_discovery_methods": [
+          "Social media promotions",
+          "Networking in small business forums",
+          "Word of mouth from satisfied clients"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Open to creative input and collaboration"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your specific needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your social media game with our Engaging Short-Form Content Package! 🎥 Get 5 tailor-made video scripts, engaging captions, and a content strategy guide to captivate your audience. Perfect for small businesses and content creators looking to boost brand visibility. Ready to transform your social presence? Contact us today! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Unlock the full potential of your social media channels with our Engaging Short-Form Content Package. Designed for small businesses and content creators, this package includes 5 original video scripts, captivating captions, a content posting schedule, and a strategic guide to keep your content fresh and engaging. Priced at just $250, you'll save time while maximizing engagement with material that aligns perfectly with your brand voice. Delivery in just 7 days!",
+        "outreach_template": "Subject: Elevate Your Social Media Content\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to share an exciting opportunity to enhance your social media presence. At Infinite Sauce, we offer an Engaging Short-Form Content Package tailored specifically for small businesses and content creators.\n\nThis package includes high-quality scripts and ideas designed to resonate with your audience and boost your brand visibility. If you're open to creative input and collaboration, I’d love to discuss how we can tailor our services to your specific needs.\n\nFeel free to reply to this email or message me on WhatsApp. If this isn’t the right fit for you, please let me know so I can respect your preferences.\n\nBest regards,\n[Your Name]",
+        "discovery_questions": [
+          "What challenges are you currently facing with your social media content?",
+          "Which platforms do you primarily use for engaging your audience?",
+          "How do you envision your brand's voice in your content?",
+          "Are there specific goals you’re trying to achieve with your social media presence?",
+          "How open are you to receiving creative input for your content strategy?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Client Needs",
+          "Overview of the Engaging Short-Form Content Package",
+          "Deliverables and Timeline",
+          "Pricing Details",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Ready to elevate your social media presence? Contact us today to get started!",
+        "payment_template": "Subject: Next Steps for Your Content Package\n\nHi [Name],\n\nThank you for your interest in our Engaging Short-Form Content Package! To proceed, we can discuss the payment details at your convenience. Please let me know a suitable time for you to chat. If you wish to opt-out at this time, just let me know, and I’ll respect your decision.\n\nLooking forward to your response!\n\nBest,\n[Your Name]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
