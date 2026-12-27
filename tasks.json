@@ -51512,6 +51512,63 @@
         "payment_template": "Subject: Payment Information for Your Recent Order\n\nHi [Name],\n\nThank you for your interest in our 30-Day Reels & Shorts Content Boost Package! To proceed, we will first need to confirm the details discussed. Once everything is finalized, we will provide the payment instructions.\n\nLooking forward to your response!\n\nBest,  \n[Your Name]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798331300550",
+      "created_at": "2026-12-27T00:28:20.550696+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Boost Package",
+        "target_customer": "Small business owners or creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging short-form video content consistently for platforms like TikTok and Instagram Reels",
+        "solution": "A comprehensive social media content package that provides tailored video scripts and posting strategies to boost engagement and brand awareness.",
+        "deliverables": [
+          "Three short-form video scripts tailored for TikTok and Instagram",
+          "One personalized posting schedule for the month",
+          "Five engaging captions optimized for each video",
+          "One digital content strategy guide outlining best practices"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your social media game with tailored content that resonates with your audience, driving organic engagement and growth.",
+        "sales_angle": "Unlock the potential of your social media with creative, tailored content that saves you time and boosts engagement.",
+        "organic_discovery_methods": [
+          "Social media promotions",
+          "Word of mouth",
+          "Networking in local business groups"
+        ],
+        "qualification_criteria": [
+          "Must be an active small business owner or creator",
+          "Willingness to implement suggested content strategies",
+          "Basic knowledge of using social media platforms"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and kickstart your content journey."
+      },
+      "sales_assets": {
+        "social_post": "📈 Boost your social media presence with our Social Media Content Boost Package! 🌟 Tailored for small business owners and creators, this package equips you with three captivating video scripts, a personalized posting schedule, and expert strategies to enhance your engagement. Ready to elevate your content game? Contact us today! 🚀 #SocialMedia #BusinessGrowth #ContentCreation",
+        "website_description": "Transform your social media strategy with our Social Media Content Boost Package! Designed for small business owners and creators, this all-in-one solution includes three short-form video scripts tailored for platforms like TikTok and Instagram, an optimized posting schedule, engaging captions, and a digital content strategy guide. Elevate your brand and connect with your audience authentically in just 7 days!",
+        "outreach_template": "Subject: Elevate Your Social Media Strategy\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to share an exciting opportunity to enhance your social media presence. We offer a Social Media Content Boost Package tailored specifically for small business owners like you. It includes engaging video scripts, a personalized posting schedule, and expert strategies to drive organic growth.\n\nIf you're interested, I'd love to schedule a consultation to discuss how we can support your goals. If not, feel free to opt-out from future messages.\n\nBest regards,\n[Your Name]\n[Your Position]  \nInfinite Sauce",
+        "discovery_questions": [
+          "What specific goals do you have for your social media presence?",
+          "Have you tried creating short-form video content before? If so, what challenges did you face?",
+          "Which platforms are you currently using to promote your business?",
+          "How often do you post on social media, and what types of content perform best for you?",
+          "Are you familiar with scheduling and optimizing your posts for engagement?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Social Media Content Boost Package",
+          "Detailed Breakdown of Deliverables",
+          "Timeline and Estimated Delivery",
+          "Pricing Overview",
+          "Next Steps and Call to Action"
+        ],
+        "call_to_action": "Ready to take the next step? Contact us today to schedule your consultation and start transforming your content strategy!",
+        "payment_template": "Subject: Next Steps for Your Order\n\nHi [Name],\n\nThank you for expressing interest in our Social Media Content Boost Package! To proceed, please let us know how you'd like to handle the payment details, and we'll send you the necessary instructions. If you have any questions or prefer to opt-out, just let us know!\n\nLooking forward to working with you,\n[Your Name]\n[Your Position]  \nInfinite Sauce",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
