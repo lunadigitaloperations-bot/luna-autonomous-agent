@@ -51789,6 +51789,62 @@
         "payment_template": "Subject: Payment Information for Your Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our **Social Media Video Boost Package**! To proceed with the next steps, please find below the payment details:\n\n[Insert Payment Information]\n\nFeel free to reach out if you have any questions or need assistance with the payment process. I'm here to help!\n\nIf you would prefer not to receive further messages, please let me know.\n\nWarm regards,\n[Your Name]\n[Your Position]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798436550426",
+      "created_at": "2026-12-28T05:42:30.426130+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Reels & Shorts Content Package",
+        "target_customer": "Small businesses and content creators looking to boost their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that retains viewer attention and promotes brand awareness.",
+        "solution": "A tailored content package that includes scriptwriting, video ideas, and editing tips for Instagram Reels and YouTube Shorts, increasing audience engagement.",
+        "deliverables": [
+          "3 unique video scripts tailored to the customer's brand",
+          "Visual storyboard ideas for each script",
+          "Tips for filming and editing the videos effectively"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your social media presence with captivating short-form video content designed specifically for your brand.",
+        "sales_angle": "Create buzz around your brand with engaging videos that capture attention.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Word of mouth",
+          "Networking with local businesses"
+        ],
+        "qualification_criteria": [
+          "Business or creator has an active social media presence",
+          "Willingness to implement the provided content strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your video content needs and get started."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Unlock your brand's potential! Struggling to create engaging video content? Our Engaging Reels & Shorts Content Package is designed for small businesses and creators like you! Get tailored scripts, visual storyboards, and editing tips to boost your online presence. Elevate your social media game today! 💡✨ #ContentCreation #SocialMediaMarketing #VideoContent #BrandAwareness",
+        "website_description": "Boost your online presence with our Engaging Reels & Shorts Content Package! Designed for small businesses and content creators, this package includes customized video scripts, visual storyboard ideas, and expert tips for filming and editing. Elevate your brand with captivating short-form video content today!",
+        "outreach_template": "Subject: Elevate Your Brand with Short-Form Video Content\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to introduce our Engaging Reels & Shorts Content Package, designed especially for small businesses and content creators like you. We understand the challenges of creating captivating video content that resonates with your audience.\n\nOur package provides tailored scripts, visual storyboards, and effective filming tips to help amplify your brand's visibility. I'd love to discuss how we can assist you in boosting your online presence.\n\nIf you're interested, please feel free to reach out. If this isn't the right fit for you at the moment, no worries at all!\n\nBest regards,\n[Your Name]  \n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific goals do you have for your video content?",
+          "Which platforms are you currently using to share your video content?",
+          "What type of audience do you aim to engage with your videos?",
+          "Have you previously experimented with short-form video content?",
+          "What challenges do you face in creating engaging videos?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Customer's Needs and Challenges",
+          "Overview of the Engaging Reels & Shorts Content Package",
+          "Deliverables Details",
+          "Estimated Timeline",
+          "Pricing Information",
+          "Next Steps",
+          "Conclusion"
+        ],
+        "call_to_action": "Ready to elevate your video content? Contact us via email or WhatsApp to get started today!",
+        "payment_template": "Subject: Follow-up on Our Discussion\n\nHi [Name],\n\nI wanted to follow up regarding our recent conversation about the Engaging Reels & Shorts Content Package. If you have any questions or need further clarification, I'm here to help!\n\nOnce we’re ready to proceed, we can discuss the payment arrangements to kick things off.\n\nFeel free to reach out anytime!\n\nBest,\n[Your Name]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
