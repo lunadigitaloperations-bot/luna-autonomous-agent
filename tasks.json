@@ -51845,6 +51845,64 @@
         "payment_template": "Subject: Follow-up on Our Discussion\n\nHi [Name],\n\nI wanted to follow up regarding our recent conversation about the Engaging Reels & Shorts Content Package. If you have any questions or need further clarification, I'm here to help!\n\nOnce we’re ready to proceed, we can discuss the payment arrangements to kick things off.\n\nFeel free to reach out anytime!\n\nBest,\n[Your Name]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798473673105",
+      "created_at": "2026-12-28T16:01:13.105898+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Short-Form Video Content Package",
+        "target_customer": "Small businesses and creators looking to boost online engagement",
+        "customer_problem": "Struggling to create eye-catching short-form videos that connect with their audience and drive engagement.",
+        "solution": "A tailored package of captivating short-form video scripts and content strategies designed to enhance viewer engagement across TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "3 unique short-form video scripts (up to 60 seconds each)",
+          "Content strategy outline to maximize reach and engagement",
+          "3 tailored captions for each video",
+          "1 consultation call (30 minutes) to discuss your brand's vision and audience"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Transform your online presence with tailored video content that resonates with your audience and enhances engagement.",
+        "sales_angle": "Stand out in a crowded digital marketplace with professional, engaging video content crafted specifically for your brand.",
+        "organic_discovery_methods": [
+          "Social media outreach",
+          "Networking in niche communities",
+          "Content-driven blog posts"
+        ],
+        "qualification_criteria": [
+          "Small business or creator with a clear brand identity",
+          "Active on one or more social media platforms",
+          "Open to experimenting with new content strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a discovery call and discuss your needs!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online presence with our Engaging Short-Form Video Content Package! 🎥✨ Perfect for small businesses and creators looking to captivate their audience on TikTok, Instagram Reels, and YouTube Shorts. Get ready to boost your engagement! Contact us for a discovery call today! #ShortFormVideo #ContentCreation #EngagementBoost",
+        "website_description": "Transform your online presence with our Engaging Short-Form Video Content Package! Designed specifically for small businesses and creators, this tailored package includes unique video scripts, a content strategy outline, and personalized captions to enhance viewer engagement. Schedule your consultation today and stand out in a crowded digital marketplace!",
+        "outreach_template": "Subject: Let's Boost Your Online Engagement! \n\nHi [Name],\n\nI hope this message finds you well! My name is [Your Name], and I specialize in helping small businesses and creators enhance their online engagement through captivating short-form video content. Our Engaging Short-Form Video Content Package offers tailored scripts, content strategies, and more to connect with your audience effectively. \n\nWould you be available for a discovery call to discuss how we can elevate your brand's presence? If you're not interested, that's absolutely fine—please let me know! \n\nLooking forward to hearing from you!\n\nBest regards,\n[Your Name] \n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific goals do you have for your online engagement?",
+          "Which social media platforms are you currently using?",
+          "What type of content resonates most with your audience?",
+          "Have you previously used short-form video content in your marketing?",
+          "What challenges are you facing in creating engaging video content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Brand",
+          "Package Overview",
+          "Deliverables",
+          "Timeline",
+          "Pricing",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Ready to enhance your engagement? Contact us today to schedule your discovery call!",
+        "payment_template": "Subject: Payment Confirmation \n\nHi [Name],\n\nThank you for choosing our Engaging Short-Form Video Content Package! We look forward to working with you. Please let us know if you have any questions regarding the next steps. \n\nBest regards, \n[Your Name] \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
