@@ -51960,6 +51960,62 @@
         "payment_template": "Subject: Quick Reminder - Payment Status\n\nHi [Name],\n\nI hope you’re doing well! I wanted to follow up regarding the payment for our Engaging Social Media Content Package. Please let me know if you have any questions or need any assistance completing the transaction.\n\nThank you, and looking forward to your response.\n\nBest,\nLuna\nluna.digital.operations@gmail.com\n",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798531139567",
+      "created_at": "2026-12-29T07:58:59.567485+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Kickstart Package",
+        "target_customer": "Small business owners and content creators struggling with social media presence.",
+        "customer_problem": "Many small businesses and creators find it challenging to create engaging content consistently, leading to low visibility and engagement on social platforms.",
+        "solution": "A comprehensive social media content strategy that includes tailored short-form video scripts and captions for TikTok, Instagram Reels, and YouTube Shorts to enhance brand visibility.",
+        "deliverables": [
+          "3 short-form video scripts (each 30-60 seconds)",
+          "3 sets of tailored captions for each video",
+          "Content strategy guide for posting schedule and engagement tips"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Jumpstart your social media presence with engaging content that resonates with your audience and increases visibility.",
+        "sales_angle": "Transform your social media strategy with well-crafted video scripts and captions that help capture your unique brand voice.",
+        "organic_discovery_methods": [
+          "Social media posts showcasing project examples",
+          "Referral partnerships with local businesses and creators",
+          "Joining online community forums focused on small business growth"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or content creator with active social media accounts",
+          "Willingness to invest in improving online presence"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your social media needs and how we can help you grow."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to transform your social media presence? 🌟 Introducing our Social Media Kickstart Package! Tailored short-form video scripts and engaging captions designed just for you. 📹💬 Let's make your brand shine online! Contact us to get started! #SocialMedia #ContentCreation #SmallBusiness #EngagementBoost",
+        "website_description": "Unlock your brand's potential with our Social Media Kickstart Package! Ideal for small business owners and content creators, this package offers a tailored strategy complete with short-form video scripts, captivating captions, and essential engagement tips—all designed to elevate your online presence and increase visibility. Start your journey to social media success today!",
+        "outreach_template": "Subject: Elevate Your Social Media Presence\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to discuss an exciting opportunity for small business owners and content creators like yourself. Our Social Media Kickstart Package is designed to enhance your online visibility with tailored video scripts and captions.\n\nIf you’re interested, I’d love to chat about how we can support your social media goals. If this isn't the right time for you, please feel free to opt-out of our messages.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media strategy?",
+          "What social media platforms are you currently using, and which do you find most effective?",
+          "Can you share your target audience and what type of content resonates with them?",
+          "How often are you currently posting content on your social media channels?",
+          "What are your primary goals for your social media presence?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Current Social Media Challenges",
+          "Overview of the Social Media Kickstart Package",
+          "Deliverables Breakdown",
+          "Timeline and Estimated Delivery",
+          "Investment Details",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Contact us today to kickstart your social media journey and engage your audience like never before!",
+        "payment_template": "Subject: Payment Details for Your Social Media Kickstart Package\n\nHi [Name],\n\nThank you for choosing our Social Media Kickstart Package! We appreciate your trust in us. To proceed, please confirm your preferred payment method, and we’ll send you the details for processing.\n\nIf you have any questions or need further assistance, feel free to reach out. We’re here to help!\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
