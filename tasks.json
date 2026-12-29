@@ -52073,6 +52073,64 @@
         "payment_template": "Subject: Payment Details for Your Instagram Reels Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day Instagram Reels Content Package! To proceed, please let me know how you'd like to handle the payment. Once we finalize the details, I will ensure a smooth start to your project.\n\nLooking forward to your response!\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\n\nP.S. If you prefer not to continue with our offer, just let me know, and I’ll remove you from further communications.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798583900799",
+      "created_at": "2026-12-29T22:38:20.799189+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Social Media Boost Package",
+        "target_customer": "Small business owners and content creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging short-form video content that attracts and retains followers",
+        "solution": "A comprehensive 30-day content strategy focusing on TikTok and Instagram Reels, designed to increase engagement and visibility",
+        "deliverables": [
+          "A tailored 30-day content plan outlining daily short-form video ideas",
+          "5 customized short-form video scripts for TikTok and Instagram Reels",
+          "10 engaging captions to accompany social media posts",
+          "1 personalized content performance review and optimization tips at the end of the 30 days"
+        ],
+        "suggested_price_usd": 199,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Transform your social media presence with tailored short-form video content designed to engage and grow your audience",
+        "sales_angle": "Enhance your brand visibility without the hassle; let us handle your content strategy while you focus on your business",
+        "organic_discovery_methods": [
+          "Social media platforms",
+          "Word of mouth",
+          "Email newsletters",
+          "Online communities (forums, groups)"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Willingness to commit to a 30-day plan",
+          "Open to implementing suggested strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to schedule a consultation and kickstart your social media journey"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Our 30-Day Social Media Boost Package is designed for small business owners and content creators who want to create engaging TikTok and Instagram Reels without the hassle! Get a tailored content plan, custom video scripts, and optimization tips. Let us help you grow your audience while you focus on your business! 💪✨ #SocialMediaMarketing #ContentCreation #SmallBusinessGrowth",
+        "website_description": "Introducing the 30-Day Social Media Boost Package—a complete solution for small business owners and content creators eager to enhance their social media presence. This package includes a personalized 30-day content strategy focusing on TikTok and Instagram Reels. With engaging video ideas, custom scripts, and performance reviews, we help you transform your social media without the stress. Get ready to boost your engagement and visibility at an unbeatable price of $199!",
+        "outreach_template": "Subject: Enhance Your Social Media Presence\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to reach out because I believe our 30-Day Social Media Boost Package could be a game-changer for your business. Many small business owners and content creators struggle with social media engagement, but our tailored content strategy focuses on creating compelling short-form videos specifically for TikTok and Instagram Reels.\n\nIf you’re interested, I’d love to schedule a consultation to discuss how we can help elevate your online presence.\n\nPlease feel free to reach out, or let me know if you’d prefer to opt-out of such communications.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media strategy?",
+          "How do you currently create content for your social media channels?",
+          "Which platform (TikTok or Instagram) do you find more challenging for engaging your audience?",
+          "What are your goals for improving your social media presence over the next 30 days?",
+          "Are you open to implementing new strategies or trying new content formats?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day Social Media Boost Package",
+          "Detailed Deliverables",
+          "Timeline for Delivery",
+          "Investment and Payment Terms",
+          "Next Steps",
+          "Conclusion and Call to Action"
+        ],
+        "call_to_action": "Contact us today via email or WhatsApp to schedule your consultation and kickstart your social media journey!",
+        "payment_template": "Subject: Your recent order\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to touch base regarding your order for our 30-Day Social Media Boost Package. If you have any questions or concerns regarding the payment process or details about the package, please let me know. I'm here to assist you!\n\nLooking forward to your response,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
