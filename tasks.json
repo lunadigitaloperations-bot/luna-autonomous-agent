@@ -51903,6 +51903,63 @@
         "payment_template": "Subject: Payment Confirmation \n\nHi [Name],\n\nThank you for choosing our Engaging Short-Form Video Content Package! We look forward to working with you. Please let us know if you have any questions regarding the next steps. \n\nBest regards, \n[Your Name] \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798505592822",
+      "created_at": "2026-12-29T00:53:12.822952+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Engaging Social Media Content Package",
+        "target_customer": "Small business owners and content creators looking to enhance their online presence.",
+        "customer_problem": "Struggling to create consistent, high-quality social media content that engages their audience and boosts brand visibility.",
+        "solution": "A tailored content package that includes scripts and video concepts for short-form content across popular platforms, tailored to the customer's unique brand voice and goals.",
+        "deliverables": [
+          "5 short-form video scripts (up to 60 seconds each) for TikTok and Instagram Reels",
+          "1 Instagram carousel post idea with captions",
+          "1 YouTube Shorts script",
+          "30 engaging captions for various posts"
+        ],
+        "suggested_price_usd": 250,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Elevate your social media engagement with professional, tailored content that resonates with your audience.",
+        "sales_angle": "Stand out in the crowded digital landscape with unique scripts and content strategy designed specifically for your brand, all delivered remotely.",
+        "organic_discovery_methods": [
+          "Social media advertisements targeting small business owners",
+          "Networking with local business organizations and groups",
+          "Guest blogging on small business websites"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Open to exploring new content strategies"
+        ],
+        "next_action": "Contact Luna at luna.digital.operations@gmail.com to get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your social media game with our Engaging Social Media Content Package! 🎥✨ Perfect for small business owners and content creators, this tailored package includes scripts and concepts for irresistible short-form videos, eye-catching Instagram carousels, and engaging captions to boost your brand visibility! Ready to stand out? Contact us today! #SocialMediaMarketing #ContentCreation #SmallBusinessGrowth",
+        "website_description": "Transform your online presence with our Engaging Social Media Content Package! Designed for small business owners and content creators, this comprehensive solution delivers 5 short-form video scripts, an Instagram carousel idea, a YouTube Shorts script, and 30 captivating captions. Elevate your engagement and resonate with your audience today for just $250. Let us help you shine in a crowded digital landscape!",
+        "outreach_template": "Subject: Let's Enhance Your Social Media Engagement\n\nHi [Name],\n\nI hope this message finds you well! My name is Luna, and I specialize in helping small business owners like yourself elevate their online presence through tailored content strategies.\n\nI wanted to introduce our Engaging Social Media Content Package, designed specifically to create high-quality, engaging social media content that resonates with your audience. If you’re interested in discussing this further, I would love to connect.\n\nIf this isn’t something you’re looking for right now, no problem at all! Just let me know, and I won’t reach out again.\n\nBest regards,\nLuna\nluna.digital.operations@gmail.com\n",
+        "discovery_questions": [
+          "What specific challenges are you facing with your current social media content?",
+          "Which platforms are most important for your brand's online presence?",
+          "How often do you currently post on social media, and what's the response like?",
+          "What type of content do you feel resonates most with your audience?",
+          "Are you open to experimenting with new content formats or strategies?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Current Challenges",
+          "Proposed Solutions",
+          "Details of Deliverables",
+          "Timeline for Delivery",
+          "Pricing",
+          "Call to Action",
+          "Closing Remarks"
+        ],
+        "call_to_action": "Ready to boost your brand's visibility? Contact Luna today to get started on your tailored content package!",
+        "payment_template": "Subject: Quick Reminder - Payment Status\n\nHi [Name],\n\nI hope you’re doing well! I wanted to follow up regarding the payment for our Engaging Social Media Content Package. Please let me know if you have any questions or need any assistance completing the transaction.\n\nThank you, and looking forward to your response.\n\nBest,\nLuna\nluna.digital.operations@gmail.com\n",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
