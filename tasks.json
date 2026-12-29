@@ -52016,6 +52016,63 @@
         "payment_template": "Subject: Payment Details for Your Social Media Kickstart Package\n\nHi [Name],\n\nThank you for choosing our Social Media Kickstart Package! We appreciate your trust in us. To proceed, please confirm your preferred payment method, and we’ll send you the details for processing.\n\nIf you have any questions or need further assistance, feel free to reach out. We’re here to help!\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798561585611",
+      "created_at": "2026-12-29T16:26:25.611591+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "30-Day Instagram Reels Content Package",
+        "target_customer": "Small businesses or creators looking to enhance their social media presence",
+        "customer_problem": "Struggling to create engaging content that captures their audience's attention and increases brand visibility on Instagram.",
+        "solution": "A tailored 30-day content package focusing on Instagram Reels that provides fun, relevant, and engaging short-form video scripts along with optimized posting strategies.",
+        "deliverables": [
+          "30 short-form video scripts (1-minute each) tailored to the business's brand and audience",
+          "Content calendar with suggested posting schedule",
+          "Basic hashtags and captions for each reel",
+          "Tips for filming and editing the reels to maximize engagement"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Boost your brand's visibility and audience engagement on Instagram with fun, easy-to-create Reels that resonate with your target audience.",
+        "sales_angle": "Stand out on Instagram with tailored content that connects with your audience, making it easier for them to discover and engage with your brand.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Online ads targeting content creators or small business owners"
+        ],
+        "qualification_criteria": [
+          "Small business or content creator actively using Instagram",
+          "Willingness to implement recommended strategies and content"
+        ],
+        "next_action": "Contact Luna at luna.digital.operations@gmail.com to schedule a consultation and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your Instagram game? 📈 Our 30-Day Instagram Reels Content Package delivers 30 engaging, tailored scripts and a comprehensive content calendar to help small businesses and creators shine on social media. Boost your brand visibility and connect with your audience effortlessly! 💡✨ Contact us to get started! #InstagramReels #SocialMedia #ContentCreation",
+        "website_description": "Are you a small business or creator struggling to capture your audience's attention on Instagram? Our 30-Day Instagram Reels Content Package is your solution! Get 30 tailored short-form video scripts, a content calendar, hashtags, captions, and essential filming tips—all designed to boost your brand's visibility and engagement. Priced at just $299, with a quick delivery time of 7 days, these fun and relevant Reels will resonate with your target audience and make discovering your brand easier than ever!",
+        "outreach_template": "Subject: Helping You Elevate Your Instagram Presence\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I’m reaching out to introduce you to our 30-Day Instagram Reels Content Package, designed specifically for small businesses and creators like yourself. This package offers tailored video scripts and strategies to engage your audience effectively.\n\nIf you’re interested, I’d love to schedule a brief consultation to discuss how we can enhance your social media presence together.\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\n\nP.S. If you’d prefer not to receive further communications, just let me know!",
+        "discovery_questions": [
+          "What specific goals do you have for your Instagram presence?",
+          "Who is your target audience, and what type of content do they engage with?",
+          "Have you previously used video content on your social media platforms?",
+          "What challenges are you currently facing with your Instagram strategy?",
+          "Are you open to implementing recommended content strategies to boost engagement?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of the 30-Day Instagram Reels Content Package",
+          "Details of Deliverables",
+          "Pricing Structure",
+          "Estimated Delivery Timeline",
+          "Value Proposition",
+          "Next Steps",
+          "Q&A Section"
+        ],
+        "call_to_action": "Contact Luna at luna.digital.operations@gmail.com to schedule your consultation and start creating engaging Instagram Reels today!",
+        "payment_template": "Subject: Payment Details for Your Instagram Reels Package\n\nHi [Recipient's Name],\n\nThank you for your interest in our 30-Day Instagram Reels Content Package! To proceed, please let me know how you'd like to handle the payment. Once we finalize the details, I will ensure a smooth start to your project.\n\nLooking forward to your response!\n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce\n\nP.S. If you prefer not to continue with our offer, just let me know, and I’ll remove you from further communications.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
