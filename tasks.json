@@ -52189,6 +52189,62 @@
         "payment_template": "Subject: Payment Information\n\nHi [Name],\n\nThank you for choosing our Short-Form Video Content Package! We’re excited to get started. \n\nTo proceed, please confirm the following details for the payment process, and I’ll guide you on how to complete it. \n\nLooking forward to hearing from you!\n\nBest,  \n[Your Name]  \nInfinite Sauce  \n[Your Contact Information]  \n\nIf you’d prefer not to receive further messages, just let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798630833472",
+      "created_at": "2026-12-30T11:40:33.472533+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Growth Package",
+        "target_customer": "Small business owners and content creators looking to increase their online presence.",
+        "customer_problem": "Struggling to create engaging short-form video content that captures the audience’s attention and increases followers.",
+        "solution": "A comprehensive service providing tailored short-form video scripts and optimized content for TikTok and Instagram Reels to help enhance engagement and grow followers.",
+        "deliverables": [
+          "3 customized short-form video scripts (up to 60 seconds each)",
+          "Editing tips for optimal engagement",
+          "3 optimized captions for each video",
+          "Content strategy overview for best posting practices"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Effectively boost your social media presence with engaging video content designed to attract followers and drive engagement.",
+        "sales_angle": "Stand out in a crowded marketplace with creative video content that resonates with your audience.",
+        "organic_discovery_methods": [
+          "Social media posts showcasing client success stories",
+          "Collaborations with online content creators",
+          "Networking in small business forums or groups"
+        ],
+        "qualification_criteria": [
+          "Must be a small business or content creator with an active social media presence.",
+          "Willingness to provide information on target audience and brand voice."
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your online presence? Our Social Media Growth Package offers tailored short-form video scripts and optimized content for TikTok and Instagram Reels! 📈 Boost engagement and attract followers with custom strategies designed just for you. DM us to learn more! #SocialMediaGrowth #ContentCreators #SmallBusiness",
+        "website_description": "Unlock your social media potential with our Social Media Growth Package! Designed for small business owners and content creators, this service includes customized short-form video scripts, engaging editing tips, and a strategic content overview. Start captivating your audience and growing your followers today!",
+        "outreach_template": "Subject: Let's Boost Your Social Media Engagement!\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out to see if you’re experiencing challenges in creating engaging video content for your social media. Our Social Media Growth Package is designed specifically for small business owners and content creators like you to help enhance engagement and grow your followers through tailored short-form videos.\n\nIf you’re interested, I’d love to schedule a time to discuss how we can support your goals. \n\nBest regards,\n[Your Name]\n\nP.S. If you’re not interested, just let me know and I won’t reach out again.",
+        "discovery_questions": [
+          "What specific goals do you have for your social media presence?",
+          "What challenges are you currently facing with your video content?",
+          "Who is your target audience, and what kind of content resonates with them?",
+          "What is your brand voice and message?",
+          "What social media platforms are most important for your business?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Proposed Solution",
+          "Deliverables Overview",
+          "Timeline for Delivery",
+          "Investment Summary",
+          "Next Steps"
+        ],
+        "call_to_action": "Contact us today via email or WhatsApp to explore how we can transform your social media strategy!",
+        "payment_template": "Subject: Next Steps for Your Social Media Growth Package\n\nHi [Name],\n\nThank you for discussing your interest in our Social Media Growth Package! To get started, we’ll need to finalize the details and discuss the payment options. Please let me know a convenient time for you.\n\nLooking forward to working together!\n\nBest, \n[Your Name]\n\nP.S. If you’re not interested, feel free to let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
