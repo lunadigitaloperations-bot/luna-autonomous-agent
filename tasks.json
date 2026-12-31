@@ -52303,6 +52303,63 @@
         "payment_template": "Subject: Payment Information\n\nHi [Name],\n\nThank you for considering our Weekly Social Media Content Package. When you're ready to move forward, please let us know your preferred payment method and we'll guide you through the process. Your satisfaction is our top priority.\n\nLooking forward to working together!\n\nBest,\n[Your Name]\n[Your Position]\nInfinite Sauce",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798678617867",
+      "created_at": "2026-12-31T00:56:57.867476+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Video Strategy Package",
+        "target_customer": "Small business owners and content creators looking to grow their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that resonates with their audience and increases brand visibility.",
+        "solution": "This package provides a comprehensive short-form video strategy that includes scripting, content direction, and platform-specific tips to help boost engagement.",
+        "deliverables": [
+          "Three custom short-form video scripts tailored to the client's brand and audience",
+          "A one-page content strategy guide for TikTok, Instagram Reels, and YouTube Shorts",
+          "Platform-specific engagement tips and best practices",
+          "One revision per script based on client feedback"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your brand's visibility and engagement with tailored video content designed for today's digital landscape.",
+        "sales_angle": "Transform your audience engagement with expert video content that stands out and drives interaction.",
+        "organic_discovery_methods": [
+          "Social media promotion",
+          "Referral from satisfied customers",
+          "Networking within small business communities"
+        ],
+        "qualification_criteria": [
+          "Client must have a business or personal brand",
+          "Willingness to collaborate and provide feedback on scripts",
+          "Active on at least one social media platform"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your video content needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Small Business Owners & Content Creators! Are you struggling to create engaging short-form videos? Our Short-Form Video Strategy Package is here to help! Get customized scripts, content direction, and tips for TikTok, Instagram Reels, and YouTube Shorts—all in just 7 days! Elevate your brand's visibility and start driving engagement today. Contact us to get started! 📩 #VideoMarketing #ContentCreation #EngagementBoost",
+        "website_description": "Unlock your brand’s potential with our Short-Form Video Strategy Package! Designed for small business owners and content creators, this comprehensive package includes three tailored video scripts and a one-page content strategy guide. In just a week, you’ll have the tools you need to create engaging short-form content that resonates with your audience. Turn your ideas into impactful videos that elevate your brand's visibility and boost audience interaction!",
+        "outreach_template": "Subject: Let's Elevate Your Video Content!\n\nHi [Client's Name],\n\nI hope this message finds you well! I'm reaching out to share our Short-Form Video Strategy Package, specifically designed for small business owners and content creators like yourself. Our goal is to help you create engaging video content that resonates with your audience.\n\nIf you're interested, I would love to discuss how we can tailor our services to meet your needs.\n\nLooking forward to hearing from you!\n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nP.S. If this isn’t the right fit for you, please feel free to let me know!",
+        "discovery_questions": [
+          "What challenges are you facing in creating video content?",
+          "Which social media platform do you primarily use for your brand?",
+          "How do you currently engage with your audience through video?",
+          "What type of content resonates most with your audience?",
+          "Is there a specific goal you have in mind for your short-form videos?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Client Needs Assessment",
+          "Overview of the Short-Form Video Strategy Package",
+          "Deliverables and Timeline",
+          "Qualifications and Collaboration Details",
+          "Investment and Pricing",
+          "Next Steps"
+        ],
+        "call_to_action": "Ready to elevate your brand visibility? Contact us today to discuss your short-form video needs!",
+        "payment_template": "Subject: Next Steps for Your Video Strategy Package\n\nHi [Client's Name],\n\nThank you for expressing interest in our Short-Form Video Strategy Package! To get started, please let me know if you have any questions or if you'd like to proceed with the next steps. I’m here to assist you in any way necessary.\n\nLooking forward to your response!\n\nBest,\n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
