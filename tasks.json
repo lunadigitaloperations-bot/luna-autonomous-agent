@@ -52416,6 +52416,64 @@
         "payment_template": "Subject: Confirmation of Engagement\n\nHi [Name],\n\nThank you for considering our Social Media Content Boost Package! Once you're ready to proceed, we can discuss payment options to kickstart your project. Please let me know when you’re available for a brief call.\n\nLooking forward to hearing from you!\n\nBest,  \n[Your Name]  \n[Your Contact Information]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798733439946",
+      "created_at": "2026-12-31T16:10:39.946024+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Video Content Package",
+        "target_customer": "Small businesses and creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that captures attention on social media",
+        "solution": "A tailored video content package designed to produce high-quality TikTok, Instagram Reels, or YouTube Shorts that resonate with your audience.",
+        "deliverables": [
+          "3 unique video scripts tailored for your brand",
+          "3 completed short-form videos (up to 60 seconds each)",
+          "3 engaging captions for social media posts",
+          "Content strategy guidance for video distribution",
+          "1 revision round for each video"
+        ],
+        "suggested_price_usd": 300,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Boost your brand's visibility and engagement through compelling video content that fits your unique style and messaging.",
+        "sales_angle": "Transform your social media presence with effective video content that drives engagement and growth.",
+        "organic_discovery_methods": [
+          "Social media sharing",
+          "User-generated content",
+          "Collaborations with other creators"
+        ],
+        "qualification_criteria": [
+          "Business or creator has an active social media presence",
+          "Willingness to provide brand guidelines and target audience information"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and secure your package."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Introducing our Social Media Video Content Package! 🎥 Get 3 bespoke video scripts, 3 stunning short-form videos, and expert strategy guidance—all tailored to enhance your brand's online presence! DM us to learn more! #VideoContent #SocialMediaGrowth #SmallBusinessSupport",
+        "website_description": "Enhance your online presence with our Social Media Video Content Package, designed specifically for small businesses and creators. Struggling with engaging video content? Let us provide you with 3 unique video scripts, completed videos, engaging captions, and strategic guidance—all to drive your brand's growth. Transform your social media presence today!",
+        "outreach_template": "Subject: Transform Your Social Media Presence!\n\nHi [Name],\n\nI hope this message finds you well! I'm reaching out to discuss how our Social Media Video Content Package can help enhance your online presence. We specialize in creating engaging short-form videos tailored to your brand. Would you be open to a chat to explore this further?\n\nLooking forward to your thoughts!\n\nBest regards,\n[Your Name]  \n[Your Contact Information]\n\nP.S. If this isn't of interest, feel free to let me know, and I'll ensure you don't hear from me again!",
+        "discovery_questions": [
+          "What social media platforms do you currently use?",
+          "Who is your target audience?",
+          "Do you have any brand guidelines or existing content style?",
+          "What goals are you hoping to achieve with video content?",
+          "Are there any specific themes or messages you want to convey in your videos?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Overview of Customer's Needs",
+          "Proposed Solution",
+          "Details of Deliverables",
+          "Project Timeline",
+          "Pricing",
+          "Next Steps",
+          "Q&A"
+        ],
+        "call_to_action": "Contact us via email or WhatsApp to discuss your video content needs and secure your package today!",
+        "payment_template": "Subject: Next Steps for Your Video Content Package\n\nHi [Name],\n\nThank you for your interest in our Social Media Video Content Package! To proceed, please let me know your preferred payment method, and I will provide the necessary details to complete the transaction.\n\nLooking forward to working together!\n\nBest,  \n[Your Name]  \n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
