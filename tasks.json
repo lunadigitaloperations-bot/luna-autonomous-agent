@@ -52591,6 +52591,63 @@
         "payment_template": "Subject: Payment Details for Your Order\n\nHi [Client's Name],\n\nThank you for choosing our Short-Form Video Content Package! We’re excited to get started on your project. \n\nTo proceed, please send the payment of $150 at your earliest convenience. If you have any questions or need assistance, feel free to reach out. \n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce \nOpt-out: If you prefer not to receive further messages, please let me know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798806305673",
+      "created_at": "2027-01-01T12:25:05.673504+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Booster Package",
+        "target_customer": "Small businesses or creators looking to enhance their online presence.",
+        "customer_problem": "Struggling to create engaging video content that captures audience attention and drives engagement on social media.",
+        "solution": "A tailored package that includes short-form video scripts and social media video content designed to resonate with your target audience.",
+        "deliverables": [
+          "Three short-form video scripts (30-60 seconds each)",
+          "Three optimized TikTok/Instagram Reels video concepts",
+          "Three engaging captions for social media posts",
+          "Content strategy outline for the next month"
+        ],
+        "suggested_price_usd": 299,
+        "estimated_delivery_days": 10,
+        "value_proposition": "Empower your online presence with expertly crafted video content that engages your audience without the stress of content creation.",
+        "sales_angle": "Stand out in the crowded social media landscape with videos that speak directly to your audience's interests and needs.",
+        "organic_discovery_methods": [
+          "Social media platforms (Instagram, TikTok)",
+          "Referrals from existing clients",
+          "Word of mouth"
+        ],
+        "qualification_criteria": [
+          "Small business or individual creator with an active social media presence",
+          "Willingness to engage in a brief consultation to discuss goals",
+          "Budget to invest in content creation"
+        ],
+        "next_action": "Contact us to schedule a consultation and discuss how we can elevate your content strategy."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Introducing our *Social Media Content Booster Package*! 🌟 Whether you're a small business or a creative individual, we've crafted the perfect solution to engage your audience and boost your online presence. 📈✨ Get 3 tailored video scripts, concepts, and a month-long content strategy—all designed with your brand in mind. Let's make content creation stress-free! 💡 DM us for more info or to schedule a consultation! #SocialMedia #ContentCreation #SmallBusiness",
+        "website_description": "Transform your online presence with our *Social Media Content Booster Package*! Designed specifically for small businesses and creators, this package provides expertly crafted short-form video scripts, optimized social media concepts, and engaging captions. In just 10 days, you’ll receive three video scripts, tailored to resonate with your audience, along with a comprehensive content strategy for the next month. Say goodbye to the stress of content creation and hello to engaging video content that stands out! Price: $299.",
+        "outreach_template": "Subject: Elevate Your Content Strategy\n\nHi [Name],\n\nI hope this message finds you well! I wanted to reach out because I believe your brand could benefit from our *Social Media Content Booster Package*. It’s tailored specifically for small businesses and creators struggling to produce engaging video content. In just 10 days, you’ll receive three custom video scripts, video concepts, captions, and a content strategy outline.\n\nIf you’re open to discussing how we can enhance your online presence, I’d love to schedule a brief consultation. \n\nLooking forward to hearing from you! \n\nBest regards, \n[Your Name]\n[Your Contact Information]\n\nP.S. If you’d prefer not to receive further messages, please let me know!",
+        "discovery_questions": [
+          "What specific goals do you have for your social media content?",
+          "Who is your target audience, and what are their interests?",
+          "What challenges do you face with your current content strategy?",
+          "Are there specific platforms where you want to focus your efforts?",
+          "How do you currently measure the success of your social media content?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Proposed Solution Overview",
+          "Deliverables Breakdown",
+          "Timeline and Milestones",
+          "Pricing",
+          "Next Steps"
+        ],
+        "call_to_action": "Contact us today to schedule your consultation and transform your content strategy!",
+        "payment_template": "Subject: Following Up on Your Order\n\nHi [Name],\n\nThank you for choosing our *Social Media Content Booster Package*! We’re excited to get started on enhancing your online presence. \n\nPlease confirm if you would like to proceed with the next steps, and we can discuss the details further. \n\nLooking forward to your reply! \n\nBest regards, \n[Your Name] \n[Your Contact Information]\n\nP.S. If you’re not interested anymore, just let me know, and I’ll update my records accordingly.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
