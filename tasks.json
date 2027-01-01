@@ -52532,6 +52532,65 @@
         "payment_template": "Subject: Confirmation of Your Order\n\nHi [Name],\n\nThank you for choosing our **Social Media Content Boost Package**! To proceed with the next steps, let us know your preferred payment method. We're here to assist you with any questions you may have!\n\nLooking forward to your response!  \n\nBest regards,  \n[Your Name]  \n\nP.S. If you’d prefer not to engage at this time, please feel free to let us know.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798774775819",
+      "created_at": "2027-01-01T03:39:35.819843+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Short-Form Video Content Package",
+        "target_customer": "Small businesses and content creators looking to boost online engagement.",
+        "customer_problem": "Struggling to create consistent and engaging short-form video content that resonates with their target audience.",
+        "solution": "A tailored short-form video content package that provides creative scripts and editing guidelines to help clients produce engaging TikTok, Instagram Reels, and YouTube Shorts.",
+        "deliverables": [
+          "3 original short-form video scripts tailored to the client's brand",
+          "Concept ideas for video execution including props and settings",
+          "Editing guidelines to ensure impactful presentation",
+          "Captions for each video to enhance engagement",
+          "A content strategy outline for future posts"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Transform your online presence with engaging video content designed specifically for your audience's tastes.",
+        "sales_angle": "Unlock the potential of short-form video content to connect with your audience and elevate your brand.",
+        "organic_discovery_methods": [
+          "Social media marketing",
+          "Word of mouth",
+          "Networking within local business groups"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence",
+          "Open to experimenting with video content",
+          "Interested in enhancing online engagement"
+        ],
+        "next_action": "Contact us at luna.digital.operations@gmail.com to get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Elevate your online game with our Short-Form Video Content Package! 🎥 Perfect for small businesses and creators looking to engage better with their audience. Get 3 tailored video scripts, execution concepts, editing guidelines, and a content strategy outline—all for just $150! Ready to stand out? 📈 #VideoMarketing #ContentCreation #SmallBusiness",
+        "website_description": "Struggling to create engaging short-form video content? Our Short-Form Video Content Package is designed for small businesses and content creators like you! For just $150, you’ll receive three custom video scripts, execution concepts, editing guidelines, and captions tailored to your brand. Boost your online presence in just 7 days and connect with your audience effectively!",
+        "outreach_template": "Subject: Unlock Your Video Content Potential\n\nHi [Name],\n\nI hope this message finds you well! I’m reaching out to share an exciting opportunity for small businesses and content creators looking to enhance their online engagement through short-form video content.\n\nOur Short-Form Video Content Package includes tailored scripts, execution ideas, editing guidelines, and more to help you connect effectively with your audience. \n\nWould you be open to discussing how we can help you elevate your brand? \n\nLooking forward to hearing from you!\n\nBest, \n[Your Name]\n[Your Position]\nInfinite Sauce \nOpt-out: If you prefer not to receive further messages, please let me know.",
+        "discovery_questions": [
+          "What challenges are you currently facing with your video content?",
+          "How often do you post on social media, and what types of content do you usually use?",
+          "Who is your target audience, and what do you believe resonates with them?",
+          "Are you currently experimenting with short-form video content? If so, what platforms are you using?",
+          "What are your goals for your social media presence in the next few months?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding Your Needs",
+          "Overview of the Short-Form Video Content Package",
+          "Deliverables Breakdown",
+          "Timeline and Next Steps",
+          "Pricing",
+          "Q&A",
+          "Conclusion"
+        ],
+        "call_to_action": "Ready to transform your online content? Contact us today at luna.digital.operations@gmail.com!",
+        "payment_template": "Subject: Payment Details for Your Order\n\nHi [Client's Name],\n\nThank you for choosing our Short-Form Video Content Package! We’re excited to get started on your project. \n\nTo proceed, please send the payment of $150 at your earliest convenience. If you have any questions or need assistance, feel free to reach out. \n\nBest regards,\n[Your Name]\n[Your Position]\nInfinite Sauce \nOpt-out: If you prefer not to receive further messages, please let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
