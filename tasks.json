@@ -52648,6 +52648,62 @@
         "payment_template": "Subject: Following Up on Your Order\n\nHi [Name],\n\nThank you for choosing our *Social Media Content Booster Package*! We’re excited to get started on enhancing your online presence. \n\nPlease confirm if you would like to proceed with the next steps, and we can discuss the details further. \n\nLooking forward to your reply! \n\nBest regards, \n[Your Name] \n[Your Contact Information]\n\nP.S. If you’re not interested anymore, just let me know, and I’ll update my records accordingly.",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798836284858",
+      "created_at": "2027-01-01T20:44:44.858514+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Content Starter Package",
+        "target_customer": "Small businesses and content creators looking to increase their online presence",
+        "customer_problem": "Limited time and expertise to create engaging video content for social media platforms, leading to missed growth opportunities.",
+        "solution": "A comprehensive content package that provides scripts, captions, and ideas for short-form video content tailored to the client's brand.",
+        "deliverables": [
+          "3 short-form video scripts (TikTok, Instagram Reels, YouTube Shorts)",
+          "3 customized captions for each video",
+          "Content strategy document outlining best practices and posting schedule"
+        ],
+        "suggested_price_usd": 149,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Save time and boost engagement with professionally crafted video scripts and captions that resonate with your audience.",
+        "sales_angle": "Leverage the power of short-form video content to grow your brand without the hassle of content creation.",
+        "organic_discovery_methods": [
+          "Social media advertising",
+          "Word of mouth",
+          "Networking with local business groups"
+        ],
+        "qualification_criteria": [
+          "Client must have an existing social media presence",
+          "Client should be open to implementing suggested content strategies"
+        ],
+        "next_action": "Contact us via email or WhatsApp to discuss your needs and get started!"
+      },
+      "sales_assets": {
+        "social_post": "🚀 Small businesses and content creators! Struggling to create engaging social media videos? Our Social Media Content Starter Package is here to help! Get 3 tailored short-form video scripts, captions, and a strategic content plan—all for just $149! Elevate your online presence without the hassle. Ready to level up? Contact us today! 📈✨ #SocialMedia #ContentCreation #VideoMarketing",
+        "website_description": "Unlock your brand's potential with our Social Media Content Starter Package! Designed for small businesses and content creators, this package includes 3 custom short-form video scripts and captions, along with a comprehensive content strategy document. Save time and engage your audience effectively—all for just $149. Get started today to boost your online presence!",
+        "outreach_template": "Subject: Let's Elevate Your Social Media Game!\n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to reach out and share an exciting opportunity for small businesses and content creators looking to enhance their online presence.\n\nOur Social Media Content Starter Package offers tailored video scripts and captions designed to engage your audience effectively.\n\nIf this sounds interesting, I would love to discuss it further with you. Please let me know a convenient time for a quick chat.\n\nBest regards,\n[Your Name]\n[Your Contact Information]\n\nIf you wish to opt-out of future communications, please let me know.",
+        "discovery_questions": [
+          "What social media platforms are you currently using to promote your business?",
+          "How often do you post video content on your social media channels?",
+          "Have you experimented with short-form videos like TikTok or Instagram Reels?",
+          "What challenges do you face when creating video content?",
+          "What are your main goals for increasing your online presence?"
+        ],
+        "proposal_outline": [
+          "Introduction",
+          "Understanding the Client's Needs",
+          "Overview of the Social Media Content Starter Package",
+          "Deliverables",
+          "Timeline for Delivery",
+          "Suggested Pricing",
+          "Next Steps for engagement",
+          "Conclusion and Questions"
+        ],
+        "call_to_action": "Ready to enhance your social media strategy? Contact us today for your Social Media Content Starter Package!",
+        "payment_template": "Subject: Next Steps for Your Content Package\n\nHi [Client's Name],\n\nThank you for discussing our Social Media Content Starter Package with us! To proceed, please let us know the preferred payment method. Once we’ve finalized everything, we’ll start working on your content right away!\n\nLooking forward to your reply!\n\nBest, \n[Your Name]\n[Your Contact Information]\n\nIf you wish to opt-out of future communications, please let me know.",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
