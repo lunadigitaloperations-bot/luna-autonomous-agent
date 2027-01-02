@@ -52819,6 +52819,63 @@
         "payment_template": "Subject: Payment Details for Your 30-Day Social Media Video Boost Package\n\nHi [Name],\n\nThank you for your interest in our package! To proceed, please let me know how you'd like to make the payment. We offer various payment options for your convenience.\n\nLooking forward to your response!\n\nBest regards,\n[Your Name]",
         "requires_human_approval": true
       }
+    },
+    {
+      "id": "task-1798905987573",
+      "created_at": "2027-01-02T16:06:27.573322+00:00",
+      "type": "business_growth",
+      "status": "pending_human_review",
+      "offer": {
+        "title": "Social Media Growth Package",
+        "target_customer": "Small businesses and content creators looking to enhance their online presence",
+        "customer_problem": "Struggling to create engaging short-form video content that resonates with their target audience and drives engagement",
+        "solution": "A tailored package focused on creating high-quality short-form video scripts and content ideas specifically designed for TikTok and Instagram Reels to boost visibility and engagement.",
+        "deliverables": [
+          "3 short-form video scripts (up to 60 seconds each)",
+          "Content strategy document outlining themes and posting schedule for 4 weeks",
+          "10 catchy captions optimized for engagement",
+          "30-minute consultation call to discuss content direction and audience targeting"
+        ],
+        "suggested_price_usd": 150,
+        "estimated_delivery_days": 7,
+        "value_proposition": "Elevate your brand with custom-crafted video content that resonates, designed to increase your online visibility without the guesswork.",
+        "sales_angle": "Unlock the potential of your social media with engaging content tailored to your audience—no prior experience required!",
+        "organic_discovery_methods": [
+          "Social media posts",
+          "Word of mouth",
+          "Networking in local community groups"
+        ],
+        "qualification_criteria": [
+          "Must have an active social media presence on TikTok or Instagram",
+          "Willingness to collaborate and provide feedback during the creation process"
+        ],
+        "next_action": "Contact us via email or WhatsApp to get started on transforming your social media presence."
+      },
+      "sales_assets": {
+        "social_post": "🚀 Ready to elevate your social media game? Our Social Media Growth Package is designed for small businesses and content creators just like you! 🎥✨ Get tailored short-form video scripts, engaging captions, and a content strategy that boosts your visibility on TikTok and Instagram. Let’s create content that resonates with your audience! 💡 Contact us today to get started! #SocialMediaGrowth #VideoContent #SmallBusiness",
+        "website_description": "Introducing our Social Media Growth Package, the ultimate solution for small businesses and content creators struggling to engage their audience! This tailored package includes high-quality short-form video scripts, a comprehensive content strategy, catchy captions, and a personalized consultation to ensure your social media presence truly shines. Boost your visibility on TikTok and Instagram with custom-crafted content that speaks directly to your target audience. Get started today!",
+        "outreach_template": "Subject: Let's Boost Your Social Media Presence! \n\nHi [Recipient's Name],\n\nI hope this message finds you well! I wanted to reach out because we offer a unique Social Media Growth Package designed to help small businesses and content creators enhance their online presence. \n\nIf you're struggling to create engaging video content that resonates with your audience, I believe our tailored solution could be a great fit for you. Would you be open to discussing how we can help elevate your brand? \n\nFeel free to reply, and if you're not interested, just let me know, and I'll make sure to respect your choice. \n\nBest regards, \n[Your Name]\n[Your Contact Information]",
+        "discovery_questions": [
+          "What social media platforms are you currently using?",
+          "What type of content do you believe resonates best with your audience?",
+          "Have you previously created short-form video content? If so, how was the experience?",
+          "What are your primary goals for your social media presence?",
+          "How do you currently measure engagement and success on social media?"
+        ],
+        "proposal_outline": [
+          "Introduction to Our Services",
+          "Identifying Your Needs",
+          "Overview of the Social Media Growth Package",
+          "Deliverables Explained",
+          "Timeline for Delivery",
+          "Investment and Pricing",
+          "Next Steps and Communication",
+          "Q&A Section"
+        ],
+        "call_to_action": "Contact us today to transform your social media presence! Let's make your content engaging and impactful!",
+        "payment_template": "Subject: Your Payment Details \n\nHi [Recipient’s Name],\n\nThank you for considering our Social Media Growth Package! To proceed, please provide the preferred payment method so we can confirm your order. If you have any questions or need further information, feel free to ask!\n\nBest regards, \n[Your Name]\n[Your Contact Information]",
+        "requires_human_approval": true
+      }
     }
   ],
   "completed": []
